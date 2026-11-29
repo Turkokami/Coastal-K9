@@ -19,9 +19,9 @@ export const SITE = {
     { label: 'Sunday', value: 'Closed', days: [], opens: '', closes: '' },
   ],
   rating: { value: '5.0', count: '22+' },
-  // Google reviews: Kim's Coastal K9 Google Maps listing (Nov 26 2026). Optionally replace leaveReviewUrl with the Google Business Profile "Ask for reviews" link (g.page/r/...) when Kim sends it.
+  // Google reviews: Kim's Coastal K9 Google Maps listing (Nov 26 2026). leaveReviewUrl = Kim's Google Business Profile "Ask for reviews" link (sent Nov 29 2026).
   readReviewsUrl: 'https://maps.app.goo.gl/abhGg5SKBbWFE7726',
-  leaveReviewUrl: 'https://maps.app.goo.gl/abhGg5SKBbWFE7726',
+  leaveReviewUrl: 'https://g.page/r/CRcfoVO_d_WOEBE/review',
   founder: {
     name: 'Kimberly Camera',
     jobTitle: 'Founder & Operations Field Director',
