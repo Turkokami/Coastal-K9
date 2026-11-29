@@ -33,7 +33,7 @@ export const SITE = {
     sameAs: ['https://www.linkedin.com/in/kimberly-camera-7bb49b259/', 'https://www.facebook.com/share/1Dp7K8SPGU/'],
   },
   social: [
-    { name: 'Facebook', url: 'https://www.facebook.com/share/19jsuB4sPb/' },
+    { name: 'Facebook', url: 'https://www.facebook.com/Ck9ps' },
     { name: 'Instagram', url: 'https://www.instagram.com/ucpaws.k9.rodent.detection/' },
     { name: 'LinkedIn', url: 'https://www.linkedin.com/in/kimberly-camera-7bb49b259/' },
   ],
