@@ -13,8 +13,8 @@ import { CardGrid } from '@/components/Related';
 const home = getPage('/')!;
 
 export const metadata: Metadata = {
-  title: { absolute: 'Aiken Exterminator: Rodent Removal & Bed Bug Inspection' },
-  description: 'Family-owned Aiken exterminator for rodent removal and bed bug inspection, with certified K9 detection teams and roots in FEMA search and rescue.',
+  title: { absolute: 'Bed Bug & Rodent Specialists | Aiken SC Exterminator' },
+  description: "Aiken's bed bug and rodent specialists: rodent removal and exclusion, certified K9 bed bug inspection, plus moles, birds and geese. Family-owned.",
   alternates: { canonical: '/' },
   openGraph: { url: '/', images: [{ url: '/brand/og-default.jpg' }] },
 };
@@ -56,7 +56,7 @@ export default function Home() {
       <section className="hero">
         <div className="wrap hero-in">
           <div>
-            <span className="eyebrow">Aiken, SC · Detection Before Treatment</span>
+            <span className="eyebrow">Aiken, SC · Bed Bug &amp; Rodent Specialists</span>
             <h1>Coastal K9<span className="h1-sub h1-spaced">Pest Solutions</span></h1>
             <p className="hero-tag">Beyond Traditional Pest Control.</p>
             <p className="lead">Combining professional pest management, innovative technology and specialized working canines to deliver smarter, more targeted solutions.</p>

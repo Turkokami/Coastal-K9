@@ -168,7 +168,9 @@ export const shortTitle = (p: Page) => plain(p.h1 || p.title).replace(/\s*[â€”â€
 const BRAND = ' | Coastal K9';
 const TITLE_OVERRIDES: Record<string, string> = {
   // Keyword pass (Kim, 30 Nov 2026): use the phrases people search, e.g. removal and inspection.
-  '/rodent-control/': 'Rodent Removal & Exclusion in Aiken, SC',
+  '/rodent-control/': 'Rodent Removal & Exclusion Specialists, Aiken SC',
+  '/bed-bug-control/': 'Bed Bug Specialists in Aiken, SC: K9 Inspection',
+  '/services/': 'Our Services: Bed Bug & Rodent Specialists',
   '/k9-rodent-detection-aiken-sc/': 'Rat & Mouse Removal in Aiken, SC',
   '/k9-bed-bug-detection-aiken-sc/': 'Bed Bug Inspection in Aiken, SC, with Certified K9s',
   '/k9-rodent-detection-columbia-sc/': 'Rat & Mouse Removal in Columbia, SC',
