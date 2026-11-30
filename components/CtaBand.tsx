@@ -7,6 +7,7 @@ export default function CtaBand({ title = 'Not sure what you’re dealing with?'
         <div>
           <h2>{title}</h2>
           <p>{text}</p>
+          <p className="ctaband-note"><Link href="/pest-control-coupons/">See current coupons</Link></p>
         </div>
         <div className="ctaband-btns">
           <Link className="btn btn-primary btn-lg" href="/contact/#inspection">Request an Inspection</Link>

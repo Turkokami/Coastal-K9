@@ -30,8 +30,10 @@ export function coreNodes() {
       areaServed: SITE.areaServed.map((c) => ({ '@type': 'City', name: c.includes(',') ? c : `${c}, SC` })),
       founder: { '@id': PERSON_ID },
       foundingDate: '2020',
-      sameAs: SITE.social.map((s) => s.url),
-      knowsAbout: ['Canine scent detection', 'Bed bug detection', 'Rodent detection', 'Norway rat burrow mitigation', 'Integrated pest management', 'Canada goose management', 'Bird exclusion', 'Rodent exclusion'],
+      // the business's own profiles plus its Google Maps listing; Kim's personal LinkedIn stays on the founder node
+      hasMap: SITE.readReviewsUrl,
+      sameAs: [...SITE.social.filter((s) => s.name !== 'LinkedIn').map((s) => s.url), SITE.readReviewsUrl],
+      knowsAbout: ['Canine scent detection', 'Bed bug detection', 'Rodent detection', 'Mole control', 'Norway rat burrow mitigation', 'Integrated pest management', 'Canada goose management', 'Bird exclusion', 'Rodent exclusion'],
     },
     { '@type': 'WebSite', '@id': WEBSITE_ID, url: U('/'), name: SITE.name, publisher: { '@id': LB_ID }, inLanguage: 'en-US' },
     {

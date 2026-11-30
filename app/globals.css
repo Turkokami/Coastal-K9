@@ -312,6 +312,8 @@ a.card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); color:
 .ctaband h2 { color: #fff; margin: 0 0 6px; }
 .ctaband p { margin: 0; max-width: 620px; }
 .ctaband-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+.ctaband .ctaband-note { margin-top: 10px; font-size: .95rem; }
+.ctaband-note a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---------- footer ---------- */
 .site-footer { background: var(--navy-950); color: #ddd3c1; font-size: .92rem; padding-bottom: 80px; }

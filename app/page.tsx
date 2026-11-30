@@ -31,7 +31,7 @@ const DIVISIONS = [
 const MORE = [
   { href: '/bed-bug-treatment/', label: 'Bed Bug Treatment' }, { href: '/bite-and-pest-monitoring/', label: 'Bite & Pest Monitoring' }, { href: '/pest-control/', label: 'Integrated Pest Management' },
   { href: '/spider-control/', label: 'Spider Control' }, { href: '/cockroach-control/', label: 'Cockroach Control' },
-  { href: '/mosquito-control/', label: 'Mosquito Control (No Fogging)' }, { href: '/pest-library/eastern-mole/', label: 'Mole Specialist' },
+  { href: '/mosquito-control/', label: 'Mosquito Control (No Fogging)' }, { href: '/mole-control/', label: 'Mole Specialist' },
   { href: '/pest-library/red-imported-fire-ant/', label: 'Ant Control' }, { href: '/pest-library/house-fly/', label: 'Fly Control' },
   { href: '/rat-mouse-control/', label: 'Mouse Removal & Cleanup' }, { href: '/rodent-smoke-testing/', label: 'Rodent Smoke Testing' },
 ];
@@ -49,8 +49,8 @@ export default function Home() {
   return (
     <>
       <div className="video-banner">
-        <video className="vb-d" src="/video/banner-desktop.mp4" poster="/video/banner-poster.jpg" autoPlay muted loop playsInline preload="metadata" aria-label="Coastal K9 detection dog searching a hotel room" />
-        <video className="vb-m" src="/video/banner-mobile.mp4" poster="/video/banner-poster.jpg" autoPlay muted loop playsInline preload="metadata" aria-label="Coastal K9 detection dog searching a hotel room" />
+        <video className="vb-d" src="/video/banner-desktop.mp4" poster="/video/banner-poster.jpg" muted loop playsInline preload="none" aria-label="Coastal K9 detection dog searching a hotel room" />
+        <video className="vb-m" src="/video/banner-mobile.mp4" poster="/video/banner-poster.jpg" muted loop playsInline preload="none" aria-label="Coastal K9 detection dog searching a hotel room" />
         <BannerVideo />
       </div>
       <section className="hero">
