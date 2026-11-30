@@ -34,7 +34,7 @@ export const SITE = {
   },
   social: [
     { name: 'Facebook', url: 'https://www.facebook.com/Ck9ps' },
-    { name: 'Instagram', url: 'https://www.instagram.com/ucpaws.k9.rodent.detection/' },
+    { name: 'Instagram', url: 'https://www.instagram.com/coastalk9ps/' },
     { name: 'LinkedIn', url: 'https://www.linkedin.com/in/kimberly-camera-7bb49b259/' },
   ],
   credentials: [
