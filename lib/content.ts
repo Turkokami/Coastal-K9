@@ -200,6 +200,7 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/k9-bed-bug-inspections-for-hotels/': 'K9 Bed Bug Inspections for Hotels',
   '/rodent-smoke-testing/': 'Rodent Smoke Testing for Sewer Rats in South Carolina',
   '/goose-control-for-hoas-parks-schools/': 'Goose Control for HOAs, Parks & Schools',
+  '/fire-ant-control/': 'Fire Ant Control & Treatment in Aiken, SC',
 };
 /** Title tag: page title + short brand when it fits in ~65 chars; otherwise trimmed at a natural break. */
 export function seoTitle(p: Page): string {
@@ -233,6 +234,7 @@ export const SERVICE_PESTS: Record<string, string[]> = {
   '/multifamily-property-management-pest-control/': PL('bed-bug', 'german-cockroach', 'pharaoh-ant', 'norway-rat', 'house-mouse'),
   '/schools-student-housing-pest-control/': PL('bed-bug', 'german-cockroach', 'house-mouse', 'yellowjacket'),
   '/commercial-pest-control/': PL('norway-rat', 'house-mouse', 'german-cockroach', 'bed-bug', 'pigeon'),
+  '/fire-ant-control/': PL('red-imported-fire-ant'),
 };
 
 /** Pages kept separate on purpose (distinct intents) — each points to its sibling. */
