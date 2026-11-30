@@ -167,7 +167,7 @@ export const shortTitle = (p: Page) => plain(p.h1 || p.title).replace(/\s*[â€”â€
 
 const BRAND = ' | Coastal K9';
 const TITLE_OVERRIDES: Record<string, string> = {
-  '/rodent-control/': 'Rodent Control & K9 Rat Detection, Aiken SC',
+  '/rodent-control/': 'Rodent Control & Exclusion in Aiken, SC',
   '/restaurant-food-service-pest-control/': 'Restaurant Pest Control, Aiken & Augusta',
   '/pest-control/': 'Pest Control & Exterminator in Aiken, SC',
   '/rat-mouse-control/': 'Rat & Mouse Control, Aiken SC: Rats in the Attic',
