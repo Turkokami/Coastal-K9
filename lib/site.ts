@@ -105,11 +105,9 @@ export const NAV: NavItem[] = [
     ],
   },
   {
-    label: 'Birds & Wildlife', href: '/goose-control/', children: [
+    label: 'Birds & Geese', href: '/goose-control/', children: [
       { label: 'Canada Goose Management', href: '/goose-control/' },
       { label: 'Bird Control & Exclusion', href: '/bird-exclusion/' },
-      { label: 'Falconry Bird Abatement', href: '/falconry-bird-abatement/' },
-      { label: 'Bat Removal & Exclusion', href: '/bat-removal/' },
     ],
   },
   {
@@ -119,6 +117,7 @@ export const NAV: NavItem[] = [
       { label: 'Cockroach Control', href: '/cockroach-control/' },
       { label: 'Mosquito Control (No Fogging)', href: '/mosquito-control/' },
       { label: 'Fly Control', href: '/fly-control/' },
+      { label: 'Mole Specialist', href: '/pest-library/eastern-mole/' },
       { label: 'Pest Library', href: '/pest-library/' },
       { label: 'All Services', href: '/services/' },
     ],

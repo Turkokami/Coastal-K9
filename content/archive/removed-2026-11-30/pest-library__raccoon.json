@@ -1,0 +1,59 @@
+{
+ "page": {
+  "path": "/pest-library/raccoon/",
+  "slug": "raccoon",
+  "wpType": "page",
+  "kind": "pest",
+  "title": "Raccoon ID & Control",
+  "description": "Raccoons are strong, clever nocturnal animals that den in attics, chimneys, and crawlspaces — most often a female looking for a safe place to raise young in spring.",
+  "h1": "Raccoon — Identification & Removal",
+  "hero": {
+   "h1": "Raccoon — Identification & Removal",
+   "lead": "Raccoons are smart, strong and very good at getting into attics, chimneys, crawlspaces and under decks — especially females looking for a safe place to raise young in spring. In the CSRA they also raid trash, pet food and garden produce."
+  },
+  "heroImage": null,
+  "body": "<div class=\"k-intro\"><p><strong>Quick answer:</strong> heavy thumping in the attic at night, torn soffits or roof vents, and scattered trash usually mean a raccoon. Don't corner or handle one — raccoons are a primary rabies carrier in South Carolina.</p></div>\n<h2 id=\"how-to-identify-raccoon-activity\">How to identify raccoon activity</h2>\n<table class=\"k-cmp k-facts\"><thead><tr><th>Feature</th><th>What to look for</th></tr></thead><tbody>\n<tr><th>Animal</th><td>Gray-brown, black \"mask,\" ringed tail, 2–3 feet long including tail</td></tr>\n<tr><th>Tracks</th><td>Hand-like prints with five long toes</td></tr>\n<tr><th>Damage</th><td>Torn shingles, soffits, vent covers and screens; flattened insulation; dug-up lawns (grubbing)</td></tr>\n<tr><th>Droppings</th><td>Large, dark, often in one \"latrine\" spot on roofs, decks or attics</td></tr>\n</tbody></table>\n<h2 id=\"why-raccoons-are-a-problem\">Why raccoons are a problem</h2>\n<p>Besides structural damage, raccoons can carry rabies and leave latrines that may contain raccoon roundworm eggs, which are hazardous to people. Trash raids and pet-food theft draw them back night after night.</p>\n<h2 id=\"prevention-you-can-do\">Prevention you can do</h2>\n<ul class=\"k-list\">\n<li>Use locking or strapped trash lids and store cans in a garage or shed.</li>\n<li>Feed pets indoors and remove fallen fruit.</li>\n<li>Cap chimneys and screen vents with heavy-gauge metal.</li>\n<li>Trim limbs that give access to the roof.</li>\n</ul>\n<h2 id=\"how-we-handle-raccoons\">How we handle raccoons</h2>\n<p>We remove raccoons humanely — including checking for and safely handling any young so mothers and kits aren't separated — and then seal every entry point with materials raccoons can't tear open. South Carolina DNR regulates how nuisance wildlife is handled, and we work within those rules. See our <a href=\"/repairs/\">repairs &amp; exclusion</a> service or call <a href=\"tel:8032263155\">803-226-3155</a>.</p>\n<h2 id=\"frequently-asked-questions\">Frequently asked questions</h2>\n<div class=\"k-faq\">\n<details><summary>Is a raccoon out in daytime rabid?</summary><p>Not necessarily — mothers often forage in daylight in spring. But a raccoon that is staggering, unusually aggressive or unafraid should be avoided and reported to animal control.</p></details>\n</div>\n<h2 id=\"sources\">Sources</h2>\n<ul>\n<li><a href=\"https://www.dnr.sc.gov/wildlife/nuisance.html\" rel=\"noopener\">South Carolina DNR — Problem (Nuisance) Wildlife</a></li>\n<li><a href=\"https://scdhec.gov/health/diseases-conditions/insect-or-animal-borne-disease/rabies/preventing-rabies/dealing-strays\" rel=\"noopener\">SC DHEC — Dealing with Strays and Wild Animals</a></li>\n<li><a href=\"https://hgic.clemson.edu/factsheet/wildlife-control/\" rel=\"noopener\">Clemson HGIC — Wildlife Control</a></li>\n</ul>",
+  "faqs": [
+   {
+    "q": "Is a raccoon out in daytime rabid?",
+    "a": "<p>Not necessarily — mothers often forage in daylight in spring. But a raccoon that is staggering, unusually aggressive or unafraid should be avoided and reported to animal control.</p>"
+   }
+  ],
+  "toc": [
+   {
+    "id": "how-to-identify-raccoon-activity",
+    "text": "How to identify raccoon activity"
+   },
+   {
+    "id": "why-raccoons-are-a-problem",
+    "text": "Why raccoons are a problem"
+   },
+   {
+    "id": "prevention-you-can-do",
+    "text": "Prevention you can do"
+   },
+   {
+    "id": "how-we-handle-raccoons",
+    "text": "How we handle raccoons"
+   },
+   {
+    "id": "frequently-asked-questions",
+    "text": "Frequently asked questions"
+   },
+   {
+    "id": "sources",
+    "text": "Sources"
+   }
+  ],
+  "citations": [],
+  "images": [],
+  "date": "2026-08-04T02:59:47",
+  "modified": "2026-11-09T01:07:43",
+  "excerpt": "Raccoon — Identification & Control Raccoons are strong, clever nocturnal animals that den in attics, chimneys, and crawlspaces — most often a female looking for a safe place to raise young in spring. How to identify the Raccoon Stocky gray animals with a black mask and ringed tail, 2–3 feet includin",
+  "words": 330,
+  "noindex": false,
+  "fixedScript": false,
+  "rewritten": true
+ },
+ "description_override": "Raccoons den in attics, chimneys and crawlspaces, most often a female raising young in spring. Signs, risks and humane removal across the CSRA."
+}

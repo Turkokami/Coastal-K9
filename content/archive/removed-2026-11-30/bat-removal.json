@@ -1,0 +1,77 @@
+{
+ "page": {
+  "path": "/bat-removal/",
+  "slug": "bat-removal",
+  "wpType": "new",
+  "kind": "service",
+  "title": "Bat Removal & Exclusion | Aiken SC & CSRA",
+  "description": "Humane bat removal by one-way exclusion for Aiken, Augusta and the Midlands: entry points found, bats let out safely, the building sealed, timed around maternity season.",
+  "h1": "Humane Bat Removal & Exclusion",
+  "hero": {
+   "eyebrow": "RESIDENTIAL & COMMERCIAL · BATS",
+   "h1": "Humane Bat Removal & Exclusion",
+   "lead": "Bats are protected and beneficial, but they don’t belong in your attic. We get them out humanely with one-way exclusion, seal the building so they can’t come back, and time the work so no flightless pups are trapped inside.",
+   "meta": "<strong><a href=\"tel:+18032263155\">Call 803-226-3155</a></strong> · Family-owned · Detection-first · Serving the CSRA & Midlands",
+   "badges": [
+    "One-way exclusion",
+    "Timed around maternity season",
+    "Entry points sealed",
+    "Humane, no killing"
+   ],
+   "ctas": [
+    {
+     "label": "Call 803-226-3155",
+     "href": "tel:+18032263155"
+    },
+    {
+     "label": "Request an Inspection",
+     "href": "/contact/"
+    }
+   ]
+  },
+  "heroImage": null,
+  "body": "<div class=\"k-intro\"><p>Bats can squeeze through a gap about the width of your thumb. Most of our bat calls start with droppings in an attic, stains around a soffit, or bats seen pouring out at dusk.</p></div><h2 id=\"how-we-remove-bats\">How we remove bats</h2><ol class=\"k-svclist\"><li><strong>Inspect and confirm.</strong> We find every active entry and confirm the species and roughly how many bats are using the building.</li><li><strong>Time it right.</strong> SCDNR advises against excluding bats roughly May through July, when flightless pups are in the roost. We schedule exclusion outside that window.</li><li><strong>One-way exclusion.</strong> Devices on the active entries let bats leave at night but not get back in.</li><li><strong>Seal the building.</strong> Once the bats are out, we seal the entries and the other gaps they could use.</li><li><strong>Clean-up advice.</strong> We tell you what is needed for droppings in the attic and who handles heavy clean-up.</li></ol><h2 id=\"why-not-just-trap-or-kill-them\">Why not just trap or kill them</h2><p>Bats are protected, they eat huge numbers of insects, and killing them leaves odor and remains inside your walls. Exclusion solves the problem without any of that.</p><h2 id=\"learn-more\">Learn more</h2><p>See our <a href=\"/pest-library/bat/\">bat identification guide</a> and <a href=\"/why-is-aiken-county-suddenly-full-of-bats/\">why Aiken County seems full of bats</a>.</p><h2 id=\"frequently-asked-questions\">Frequently asked questions</h2><details><summary>Can you remove bats in summer?</summary><p>We can inspect and plan any time, but exclusion itself waits until pups can fly, after the roughly May–July maternity window.</p></details><details><summary>Are bats in the attic dangerous?</summary><p>The main concerns are droppings and the small chance of contact with a sick bat. Never handle a bat with bare hands. If someone may have been bitten, contact your doctor or the health department.</p></details><details><summary>Will they come back?</summary><p>Not through openings we have sealed. We seal the active entries and other likely gaps once the colony is out.</p></details>",
+  "faqs": [
+   {
+    "q": "Can you remove bats in summer?",
+    "a": "<p>We can inspect and plan any time, but exclusion itself waits until pups can fly, after the roughly May–July maternity window.</p>"
+   },
+   {
+    "q": "Are bats in the attic dangerous?",
+    "a": "<p>The main concerns are droppings and the small chance of contact with a sick bat. Never handle a bat with bare hands. If someone may have been bitten, contact your doctor or the health department.</p>"
+   },
+   {
+    "q": "Will they come back?",
+    "a": "<p>Not through openings we have sealed. We seal the active entries and other likely gaps once the colony is out.</p>"
+   }
+  ],
+  "toc": [
+   {
+    "id": "how-we-remove-bats",
+    "text": "How we remove bats"
+   },
+   {
+    "id": "why-not-just-trap-or-kill-them",
+    "text": "Why not just trap or kill them"
+   },
+   {
+    "id": "learn-more",
+    "text": "Learn more"
+   },
+   {
+    "id": "frequently-asked-questions",
+    "text": "Frequently asked questions"
+   }
+  ],
+  "citations": [],
+  "images": [],
+  "date": "2026-11-21T09:26:21",
+  "modified": "2026-11-21T09:26:21",
+  "excerpt": "Humane bat removal by one-way exclusion for Aiken, Augusta and the Midlands: entry points found, bats let out safely, the building sealed, timed around maternity season.",
+  "words": 322,
+  "noindex": false,
+  "rewritten": true,
+  "newPage": true
+ },
+ "description_override": "Humane bat removal by one-way exclusion in Aiken, Augusta and the Midlands: entry points found, bats let out safely, building sealed around maternity season."
+}
