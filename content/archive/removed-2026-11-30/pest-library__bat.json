@@ -1,0 +1,63 @@
+{
+ "page": {
+  "path": "/pest-library/bat/",
+  "slug": "bat",
+  "wpType": "page",
+  "kind": "pest",
+  "title": "Bat ID & Control",
+  "description": "Bats roost in attics and soffits across the CSRA. Outdoors they are beneficial insect-eaters, but a colony inside a structure creates real problems.",
+  "h1": "Bat — Identification & Exclusion",
+  "hero": {
+   "h1": "Bat — Identification & Exclusion",
+   "lead": "Bats are some of the most valuable animals in the CSRA — a single colony eats huge numbers of night-flying insects — but a colony in an attic, wall or soffit brings droppings (guano), odor, and a rabies-exposure risk for the people living below it. The answer is to get the bats out humanely and close the house behind them, never to kill them."
+  },
+  "heroImage": null,
+  "body": "<div class=\"k-intro\"><p><strong>Quick answer:</strong> bats are removed with one-way exclusion devices that let them leave and not return — timed to avoid the summer season when flightless pups are in the roost. Never handle a bat with bare hands, and if a bat is found in a room where someone was sleeping, call your doctor or the health department.</p></div>\n<h2 id=\"which-bats-live-in-buildings-here\">Which bats live in buildings here</h2>\n<table class=\"k-cmp k-facts\"><thead><tr><th>Species</th><th>Notes</th></tr></thead><tbody>\n<tr><th>Big brown bat</th><td>Large, brown; common in attics and walls; often stays through winter</td></tr>\n<tr><th>Brazilian (Mexican) free-tailed bat</th><td>Tail extends past the wing membrane; forms large, smelly colonies in roofs and walls</td></tr>\n<tr><th>Evening bat</th><td>Small and brown; uses buildings and trees in summer</td></tr>\n</tbody></table>\n<p>South Carolina is home to more than a dozen bat species; most roost in trees, caves and bridges rather than houses.</p>\n<h2 id=\"signs-of-bats-in-a-building\">Signs of bats in a building</h2>\n<ul class=\"k-signs\">\n<li>Bats emerging from a roofline, gable vent or chimney at dusk.</li>\n<li>Droppings piling up on attic insulation, porches, window sills or below an entry gap — they crumble when crushed, unlike rodent droppings.</li>\n<li>Dark rub stains around a gap in soffits, trim or flashing.</li>\n<li>Squeaking or scratching in walls at dusk and dawn; a strong ammonia smell.</li>\n</ul>\n<h2 id=\"why-bats-in-the-house-are-a-problem\">Why bats in the house are a problem</h2>\n<p>Bats are one of the main rabies carriers in South Carolina, and their guano can harbor the fungus that causes histoplasmosis. Accumulated droppings also stain and damage insulation and ceilings.</p>\n<h2 id=\"how-we-handle-bats\">How we handle bats</h2>\n<ol class=\"k-proc\">\n<li><h3>Inspect and confirm</h3><p>We find every active and potential entry point and confirm the species and colony size.</p></li>\n<li><h3>Time it right</h3><p>Exclusion is scheduled outside the maternity season so no flightless young are trapped inside.</p></li>\n<li><h3>One-way exclusion</h3><p>Devices on the active entries let bats leave and not return; every other gap is sealed.</p></li>\n<li><h3>Seal and clean up</h3><p>Once the colony is out, entries are permanently closed and contaminated insulation can be addressed.</p></li>\n</ol>\n<p>Bat work is part of our wildlife removal and <a href=\"/repairs/\">repairs &amp; exclusion</a> service. Want to keep bats on your property — just not in the house? See <a href=\"/bat-nest-boxes-why-bats-matter/\">bat nest boxes: why bats matter</a>. Call <a href=\"tel:8032263155\">803-226-3155</a>.</p>\n<h2 id=\"frequently-asked-questions\">Frequently asked questions</h2>\n<div class=\"k-faq\">\n<details><summary>Can I just seal the holes?</summary><p>Not while bats are inside. Sealing traps them, and they'll find another way into the living space or die in the walls. Exclusion first, then sealing.</p></details>\n<details><summary>Is it legal to kill bats?</summary><p>No — bats are protected, and killing them isn't necessary. Humane exclusion solves the problem.</p></details>\n</div>\n<h2 id=\"sources\">Sources</h2>\n<ul>\n<li><a href=\"https://dnr.sc.gov/wildlife/bats/batswns.html\" rel=\"noopener\">South Carolina DNR — Bats and White-nose Syndrome</a></li>\n<li><a href=\"https://scdhec.gov/health/diseases-conditions/insect-or-animal-borne-disease/rabies/preventing-rabies/dealing-strays\" rel=\"noopener\">SC DHEC — Dealing with Strays and Wild Animals (rabies)</a></li>\n</ul>",
+  "faqs": [
+   {
+    "q": "Can I just seal the holes?",
+    "a": "<p>Not while bats are inside. Sealing traps them, and they'll find another way into the living space or die in the walls. Exclusion first, then sealing.</p>"
+   },
+   {
+    "q": "Is it legal to kill bats?",
+    "a": "<p>No — bats are protected, and killing them isn't necessary. Humane exclusion solves the problem.</p>"
+   }
+  ],
+  "toc": [
+   {
+    "id": "which-bats-live-in-buildings-here",
+    "text": "Which bats live in buildings here"
+   },
+   {
+    "id": "signs-of-bats-in-a-building",
+    "text": "Signs of bats in a building"
+   },
+   {
+    "id": "why-bats-in-the-house-are-a-problem",
+    "text": "Why bats in the house are a problem"
+   },
+   {
+    "id": "how-we-handle-bats",
+    "text": "How we handle bats"
+   },
+   {
+    "id": "frequently-asked-questions",
+    "text": "Frequently asked questions"
+   },
+   {
+    "id": "sources",
+    "text": "Sources"
+   }
+  ],
+  "citations": [],
+  "images": [],
+  "date": "2026-08-04T03:01:09",
+  "modified": "2026-11-09T01:07:43",
+  "excerpt": "Bat — Identification & Control Bats roost in attics and soffits across the CSRA and are beneficial insect-eaters outdoors — but a colony inside a structure creates real health and odor problems and must be handled carefully and legally. How to identify the Bat Small mammals seen emerging at dusk; th",
+  "words": 482,
+  "noindex": false,
+  "fixedScript": false,
+  "rewritten": true
+ },
+ "description_override": null
+}

@@ -15,6 +15,7 @@ const nextConfig = {
       { source: '/pest-library/eastern-subterranean-termite/', destination: '/pest-library/', permanent: true },
       // wildlife removal taken off the site (Kim, 30 Nov 2026: not licensed for it right now)
       { source: '/bat-removal/', destination: '/services/', permanent: true },
+      { source: '/falconry-bird-abatement/', destination: '/bird-exclusion/', permanent: true },
       { source: '/pest-library/:slug(bat|raccoon|eastern-gray-squirrel|virginia-opossum|nine-banded-armadillo)/', destination: '/pest-library/', permanent: true },
       { source: '/nationwide-rodent-mitigation/', destination: '/nationwide-k9-rodent-detection/', permanent: true },
       { source: '/bed-bugs-hotels-multifamily-playbook/', destination: '/hotels-hospitality-pest-control/', permanent: true },

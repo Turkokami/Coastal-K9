@@ -20,7 +20,8 @@ Excluded from the build on purpose: two images that look AI-generated presented 
 | Wildlife removal, trapping + exclusion (raccoon, opossum, squirrel, armadillo, bats, snakes) | No (Kim, 30 Nov 2026: not licensed for it right now) | Not offered. /bat-removal/ and the wildlife library entries redirect; town pages say a licensed wildlife operator is needed. Rodent (rats/mice) exclusion stays. |
 | Mosquito & tick treatment | Yes | Seasonal yard/perimeter treatment under IPM |
 | Lawn pests — fire ants & moles | Yes | Whole-yard fire ant baiting; mole removal + grub treatment. Kim (30 Nov 2026): present as "Mole Specialist" |
-| Birds, Canada geese, falconry | Yes (Kim, 30 Nov 2026) | Bird exclusion, dog-powered goose hazing, permitted falconry |
+| Birds, Canada geese | Yes (Kim, 30 Nov 2026) | Bird exclusion, dog-powered goose hazing |
+| Falconry bird abatement | No (Kim, 30 Nov 2026) | Page removed, redirects to /bird-exclusion/ |
 | Termites (treatment, bonds, CL-100 / wood infestation reports) | No (Kim, 27 Nov 2026) | Not offered and not referred. Termites are not mentioned on service, city or FAQ pages; the termite library entry redirects to /pest-library/ |
 | Georgia service | Under a licensed GA partner's license and supervision (Kim, 27 Nov 2026) | GA town pages say work is done under the license and supervision of a licensed Georgia partner |
 
