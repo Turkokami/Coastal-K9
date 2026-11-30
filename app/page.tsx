@@ -32,7 +32,7 @@ const MORE = [
   { href: '/bed-bug-treatment/', label: 'Bed Bug Treatment' }, { href: '/bite-and-pest-monitoring/', label: 'Bite & Pest Monitoring' }, { href: '/pest-control/', label: 'Integrated Pest Management' },
   { href: '/spider-control/', label: 'Spider Control' }, { href: '/cockroach-control/', label: 'Cockroach Control' },
   { href: '/mosquito-control/', label: 'Mosquito Control (No Fogging)' }, { href: '/mole-control/', label: 'Mole Specialist' },
-  { href: '/pest-library/red-imported-fire-ant/', label: 'Ant Control' }, { href: '/pest-library/house-fly/', label: 'Fly Control' },
+  { href: '/fire-ant-control/', label: 'Ant Control' }, { href: '/pest-library/house-fly/', label: 'Fly Control' },
   { href: '/rat-mouse-control/', label: 'Mouse Removal & Cleanup' }, { href: '/rodent-smoke-testing/', label: 'Rodent Smoke Testing' },
 ];
 
