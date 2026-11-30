@@ -57,8 +57,10 @@ export default function Home() {
         <div className="wrap hero-in">
           <div>
             <span className="eyebrow">Aiken, SC · Detection Before Treatment</span>
-            <h1>Coastal K9 and Pest Solutions<span className="h1-sub">A Unique Pest Control Company</span></h1>
-            <p className="lead">Pest and rodent control in Aiken and the CSRA, led by founder Kim Camera, a retired FEMA K9 handler with Tennessee Task Force 1. Our certified detection dogs find where bed bugs, rats and mice actually are before anyone treats, so treatment goes only where it&apos;s needed.</p>
+            <h1>Coastal K9<span className="h1-sub h1-spaced">Pest Solutions</span></h1>
+            <p className="hero-tag">Beyond Traditional Pest Control.</p>
+            <p className="lead">Combining professional pest management, innovative technology and specialized working canines to deliver smarter, more targeted solutions.</p>
+            <p className="hero-segments">Residential • Commercial • Multifamily • Industrial</p>
             <ul className="hero-facts"><li>2026 NPMA Impact Award</li><li>18 working detection dogs</li><li>28+ years handling working dogs</li></ul>
             <div className="hero-ctas">
               <a className="btn btn-primary btn-lg" href="tel:8032263155">Call or Text 803-226-3155</a>
