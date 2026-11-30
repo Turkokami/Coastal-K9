@@ -29,11 +29,12 @@ export const SITE = {
     image: 'kim1',
     summary:
       'Retired FEMA K9 handler (US&R) with 28+ years handling working dogs, 15 of them in detection; CPDA and ICRWDA certified; licensed pest control technician.',
-    sameAs: ['https://www.linkedin.com/in/kimberly-camera-7bb49b259/'],
+    // Kim's personal Facebook (Nov 29 2026), linked from her bio on /about/. The business Page stays in `social` below.
+    sameAs: ['https://www.linkedin.com/in/kimberly-camera-7bb49b259/', 'https://www.facebook.com/share/1Dp7K8SPGU/'],
   },
   social: [
-    { name: 'Facebook', url: 'https://www.facebook.com/share/19jsuB4sPb/' },
-    { name: 'Instagram', url: 'https://www.instagram.com/ucpaws.k9.rodent.detection/' },
+    { name: 'Facebook', url: 'https://www.facebook.com/Ck9ps' },
+    { name: 'Instagram', url: 'https://www.instagram.com/coastalk9ps/' },
     { name: 'LinkedIn', url: 'https://www.linkedin.com/in/kimberly-camera-7bb49b259/' },
   ],
   credentials: [
