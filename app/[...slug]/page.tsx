@@ -58,7 +58,8 @@ const LONGFORM = new Set(['service', 'commercial', 'nationwide', 'city-service',
 function localCall(p: Page): string | null {
   if (p.kind !== 'post') return null;
   const s = p.path;
-  if (/bat|white-nose/.test(s)) return 'Bats in your attic in Aiken, Augusta or Columbia? <a href="tel:8032263155">Call or text 803-226-3155</a> or see <a href="/bat-removal/">bat removal &amp; exclusion</a>.';
+  // no bat call-out: Coastal K9 does not do wildlife removal (Kim, 30 Nov 2026)
+  if (/bat|white-nose/.test(s)) return null;
   if (/spider/.test(s)) return 'Spiders in your home in Aiken, Augusta or Columbia? <a href="tel:8032263155">Call or text 803-226-3155</a> or see <a href="/spider-control/">spider control</a>.';
   if (/rat|rodent/.test(s)) return 'Rats or mice in Aiken, Augusta or Columbia? <a href="tel:8032263155">Call or text 803-226-3155</a> or see <a href="/rat-mouse-control/">rat &amp; mouse control</a>.';
   return null;

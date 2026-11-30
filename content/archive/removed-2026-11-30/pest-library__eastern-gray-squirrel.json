@@ -1,0 +1,59 @@
+{
+ "page": {
+  "path": "/pest-library/eastern-gray-squirrel/",
+  "slug": "eastern-gray-squirrel",
+  "wpType": "page",
+  "kind": "pest",
+  "title": "Eastern Gray Squirrel Control",
+  "description": "Eastern gray squirrels are the most common attic invaders in the CSRA, gnawing their way into soffits and eaves to nest — especially in late winter and late summer.",
+  "h1": "Eastern Gray Squirrel — Identification & Removal",
+  "hero": {
+   "h1": "Eastern Gray Squirrel — Identification & Removal",
+   "lead": "Gray squirrels are everywhere in the CSRA's tree canopy — and when they find a gap at a roof return, gable vent or soffit, they move into attics to nest, usually in late winter and again in late summer."
+  },
+  "heroImage": null,
+  "body": "<div class=\"k-intro\"><p><strong>Quick answer:</strong> running and scratching in the attic in the early morning and late afternoon is usually squirrels (rats are active at night). Get them out, then close the entry with metal they can't chew.</p></div>\n<h2 id=\"how-to-identify-squirrel-activity\">How to identify squirrel activity</h2>\n<table class=\"k-cmp k-facts\"><thead><tr><th>Feature</th><th>What to look for</th></tr></thead><tbody>\n<tr><th>Animal</th><td>Gray with a white belly and bushy tail, about 16–20 inches including tail</td></tr>\n<tr><th>Timing</th><td>Active during daylight, especially early morning</td></tr>\n<tr><th>Damage</th><td>Chewed holes at roof edges, vents and soffits; gnawed wiring; shredded insulation nests</td></tr>\n<tr><th>Look-alikes</th><td>Roof rats (night, smaller pointed droppings), flying squirrels (night, very small)</td></tr>\n</tbody></table>\n<h2 id=\"why-squirrels-in-the-attic-are-a-problem\">Why squirrels in the attic are a problem</h2>\n<p>Squirrels chew constantly, including on electrical wiring, and their nests and droppings contaminate insulation. Once inside, they enlarge openings that let in water and other animals.</p>\n<h2 id=\"prevention-you-can-do\">Prevention you can do</h2>\n<ul class=\"k-list\">\n<li>Trim limbs back from the roof.</li>\n<li>Repair rotted fascia, soffits and roof returns.</li>\n<li>Screen vents and chimneys with heavy metal mesh.</li>\n</ul>\n<h2 id=\"how-we-handle-squirrels\">How we handle squirrels</h2>\n<p>We remove squirrels humanely — making sure no young are left behind — and then seal every entry point with metal and durable materials. See our <a href=\"/repairs/\">repairs &amp; exclusion</a> service or call <a href=\"tel:8032263155\">803-226-3155</a>.</p>\n<h2 id=\"frequently-asked-questions\">Frequently asked questions</h2>\n<div class=\"k-faq\">\n<details><summary>Can I just close the hole?</summary><p>Not until the squirrels are out. A trapped squirrel will chew a new hole, often into the living space, and young left inside will die in the attic.</p></details>\n</div>\n<h2 id=\"sources\">Sources</h2>\n<ul>\n<li><a href=\"https://hgic.clemson.edu/factsheet/wildlife-control/\" rel=\"noopener\">Clemson HGIC — Wildlife Control</a></li>\n<li><a href=\"https://www.dnr.sc.gov/wildlife/nuisance.html\" rel=\"noopener\">South Carolina DNR — Problem (Nuisance) Wildlife</a></li>\n</ul>",
+  "faqs": [
+   {
+    "q": "Can I just close the hole?",
+    "a": "<p>Not until the squirrels are out. A trapped squirrel will chew a new hole, often into the living space, and young left inside will die in the attic.</p>"
+   }
+  ],
+  "toc": [
+   {
+    "id": "how-to-identify-squirrel-activity",
+    "text": "How to identify squirrel activity"
+   },
+   {
+    "id": "why-squirrels-in-the-attic-are-a-problem",
+    "text": "Why squirrels in the attic are a problem"
+   },
+   {
+    "id": "prevention-you-can-do",
+    "text": "Prevention you can do"
+   },
+   {
+    "id": "how-we-handle-squirrels",
+    "text": "How we handle squirrels"
+   },
+   {
+    "id": "frequently-asked-questions",
+    "text": "Frequently asked questions"
+   },
+   {
+    "id": "sources",
+    "text": "Sources"
+   }
+  ],
+  "citations": [],
+  "images": [],
+  "date": "2026-08-04T02:59:45",
+  "modified": "2026-11-09T01:07:43",
+  "excerpt": "Eastern Gray Squirrel — Identification & Control Eastern gray squirrels are the most common attic invaders in the CSRA, gnawing their way into soffits and eaves to nest — especially in late winter and late summer. How to identify the Eastern Gray Squirrel Familiar gray (sometimes brownish) tree squi",
+  "words": 278,
+  "noindex": false,
+  "fixedScript": false,
+  "rewritten": true
+ },
+ "description_override": "Eastern gray squirrels are the CSRA's most common attic invaders, chewing into soffits and eaves to nest, especially in late winter and late summer."
+}
