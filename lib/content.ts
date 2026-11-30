@@ -167,7 +167,20 @@ export const shortTitle = (p: Page) => plain(p.h1 || p.title).replace(/\s*[â€”â€
 
 const BRAND = ' | Coastal K9';
 const TITLE_OVERRIDES: Record<string, string> = {
-  '/rodent-control/': 'Rodent Control & Exclusion in Aiken, SC',
+  // Keyword pass (Kim, 30 Nov 2026): use the phrases people search, e.g. removal and inspection.
+  '/rodent-control/': 'Rodent Removal & Exclusion in Aiken, SC',
+  '/k9-rodent-detection-aiken-sc/': 'Rat & Mouse Removal in Aiken, SC',
+  '/k9-bed-bug-detection-aiken-sc/': 'Bed Bug Inspection in Aiken, SC, with Certified K9s',
+  '/k9-rodent-detection-columbia-sc/': 'Rat & Mouse Removal in Columbia, SC',
+  '/k9-bed-bug-detection-columbia-sc/': 'Bed Bug Inspection in Columbia, SC, with Certified K9s',
+  '/k9-rodent-detection-lexington-sc/': 'Rat & Mouse Removal in Lexington, SC',
+  '/k9-bed-bug-detection-lexington-sc/': 'Bed Bug Inspection in Lexington, SC, with Certified K9s',
+  '/k9-rodent-detection-north-augusta-sc/': 'Rat & Mouse Removal in North Augusta, SC',
+  '/k9-bed-bug-detection-north-augusta-sc/': 'Bed Bug Inspection in North Augusta, SC, with Certified K9s',
+  '/pest-control-augusta-ga/': 'Pest Control & Rodent Removal in Augusta, GA',
+  '/pest-control-evans-ga/': 'Pest Control & Rodent Removal in Evans, GA',
+  '/pest-control-martinez-ga/': 'Pest Control & Rodent Removal in Martinez, GA',
+  '/pest-control-graniteville-sc/': 'Pest Control & Rodent Removal in Graniteville, SC',
   '/pest-library/eastern-mole/': 'Mole Specialist in Aiken & the CSRA',
   '/restaurant-food-service-pest-control/': 'Restaurant Pest Control, Aiken & Augusta',
   '/pest-control/': 'Pest Control & Exterminator in Aiken, SC',
