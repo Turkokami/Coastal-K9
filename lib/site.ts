@@ -118,7 +118,7 @@ export const NAV: NavItem[] = [
       { label: 'Mosquito Control (No Fogging)', href: '/mosquito-control/' },
       { label: 'Fire Ant Control', href: '/fire-ant-control/' },
       { label: 'Fly Control', href: '/fly-control/' },
-      { label: 'Mole Specialist', href: '/pest-library/eastern-mole/' },
+      { label: 'Mole Specialist', href: '/mole-control/' },
       { label: 'Pest Library', href: '/pest-library/' },
       { label: 'All Services', href: '/services/' },
     ],
