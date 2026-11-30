@@ -13,8 +13,8 @@ import { CardGrid } from '@/components/Related';
 const home = getPage('/')!;
 
 export const metadata: Metadata = {
-  title: { absolute: 'Aiken SC Exterminator & K9 Pest Control | Coastal K9' },
-  description: 'Family-owned exterminator with certified K9 bed bug and rodent detection in Aiken and surrounding counties, with roots in FEMA search and rescue.',
+  title: { absolute: 'Aiken Exterminator: Rodent Removal & Bed Bug Inspection' },
+  description: 'Family-owned Aiken exterminator for rodent removal and bed bug inspection, with certified K9 detection teams and roots in FEMA search and rescue.',
   alternates: { canonical: '/' },
   openGraph: { url: '/', images: [{ url: '/brand/og-default.jpg' }] },
 };
