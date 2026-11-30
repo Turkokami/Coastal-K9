@@ -23,6 +23,7 @@ export function coreNodes() {
     {
       '@type': ['LocalBusiness', 'ProfessionalService'], '@id': LB_ID, name: SITE.name, alternateName: [...SITE.alternateNames], url: U('/'),
       logo: { '@type': 'ImageObject', url: U(SITE.logo) }, image: U('/brand/og-default.jpg'),
+      slogan: 'Bed Bug & Rodent Specialists',
       description: 'Family-owned certified K9 detection and pest solutions company in Windsor, SC — K9 bed bug and rodent detection, rodent exclusion, Canada goose and bird management for the CSRA and Midlands, plus nationwide K9 rodent detection for food processing and agriculture.',
       telephone: '+1-' + SITE.phone, email: SITE.email, priceRange: '$$',
       address: { '@type': 'PostalAddress', streetAddress: SITE.address.street, addressLocality: SITE.address.city, addressRegion: SITE.address.region, postalCode: SITE.address.zip, addressCountry: SITE.address.country },
