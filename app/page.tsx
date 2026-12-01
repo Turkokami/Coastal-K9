@@ -14,7 +14,7 @@ const home = getPage('/')!;
 
 export const metadata: Metadata = {
   title: { absolute: 'Bed Bug & Rodent Specialists | Aiken SC Exterminator' },
-  description: "Aiken's bed bug and rodent specialists: rodent removal for homes, chicken coops, barns and hobby farms, K9 bed bug inspection, plus moles and birds.",
+  description: "Aiken bed bug and rodent specialists. We exterminate rodents in homes, chicken coops, barns and hobby farms, plus K9 bed bug inspection.",
   alternates: { canonical: '/' },
   openGraph: { url: '/', images: [{ url: '/brand/og-default.jpg' }] },
 };
@@ -61,7 +61,7 @@ export default function Home() {
             <p className="hero-tag">Beyond Traditional Pest Control.</p>
             <p className="lead">Combining professional pest management, innovative technology and specialized working canines to deliver smarter, more targeted solutions.</p>
             <p className="hero-segments">Residential • Commercial • Multifamily • Industrial</p>
-            <p className="hero-farm">We specialize in removing rodents from chicken coops, barns and hobby farms.</p>
+            <p className="hero-farm">We specialize in exterminating rodents from chicken coops, barns and hobby farms.</p>
             <ul className="hero-facts"><li>2026 NPMA Impact Award</li><li>2026 Heart of the Industry Award, Women in Pest Control</li><li>18 working detection dogs</li><li>28+ years handling working dogs</li></ul>
             <div className="hero-ctas">
               <a className="btn btn-primary btn-lg" href="tel:8032263155">Call or Text 803-226-3155</a>
@@ -104,8 +104,8 @@ export default function Home() {
         <div className="wrap">
           <div className="section-head">
             <span className="kicker">Chicken coops · Barns · Hobby farms</span>
-            <h2 id="h-farm">Rodent removal for coops, barns and hobby farms</h2>
-            <p>Rats and mice go where the feed is. On small farms around Aiken and the CSRA, that means chicken coops, feed rooms, hay lofts and barns. We specialize in clearing rodents from these places and keeping them out, without spreading poison where your birds and animals live.</p>
+            <h2 id="h-farm">Rodent extermination for coops, barns and hobby farms</h2>
+            <p>Rats and mice go where the feed is. On small farms around Aiken and the CSRA, that means chicken coops, feed rooms, hay lofts and barns. We specialize in exterminating rodents in these places and keeping them out, without spreading poison where your birds and animals live.</p>
           </div>
           <ol className="steps3">
             <li><b>Find</b>We track runways, burrows and nesting sites around coops, stalls, feed storage and outbuildings, so we know where the rodents live and how they get in.</li>
