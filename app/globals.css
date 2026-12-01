@@ -434,6 +434,7 @@ a.card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); color:
 .hero h1 .h1-sub { display: block; font-size: .5em; color: var(--teal-300); margin-top: .35em; letter-spacing: 0; }
 .hero h1 .h1-spaced { text-transform: uppercase; letter-spacing: .3em; }
 .hero-tag { font-size: 1.35rem; font-weight: 700; color: #fff; margin: 4px 0 10px; }
+.hero-farm { font-size: 1.05rem; font-weight: 700; color: #fff; margin: -8px 0 18px; padding-left: 12px; border-left: 4px solid var(--teal-300); }
 .hero-segments { font-size: .95rem; font-weight: 700; letter-spacing: .04em; color: var(--teal-300); margin: 6px 0 18px; }
 
 .proofstrip { background: var(--teal-50); border-bottom: 1px solid var(--line); font-size: .84rem; color: var(--navy-900); }

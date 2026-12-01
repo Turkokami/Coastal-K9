@@ -14,7 +14,7 @@ const home = getPage('/')!;
 
 export const metadata: Metadata = {
   title: { absolute: 'Bed Bug & Rodent Specialists | Aiken SC Exterminator' },
-  description: "Aiken's bed bug and rodent specialists: rodent removal and exclusion, certified K9 bed bug inspection, plus moles, birds and geese. Family-owned.",
+  description: "Aiken's bed bug and rodent specialists: rodent removal for homes, chicken coops, barns and hobby farms, K9 bed bug inspection, plus moles and birds.",
   alternates: { canonical: '/' },
   openGraph: { url: '/', images: [{ url: '/brand/og-default.jpg' }] },
 };
@@ -61,6 +61,7 @@ export default function Home() {
             <p className="hero-tag">Beyond Traditional Pest Control.</p>
             <p className="lead">Combining professional pest management, innovative technology and specialized working canines to deliver smarter, more targeted solutions.</p>
             <p className="hero-segments">Residential • Commercial • Multifamily • Industrial</p>
+            <p className="hero-farm">We specialize in removing rodents from chicken coops, barns and hobby farms.</p>
             <ul className="hero-facts"><li>2026 NPMA Impact Award</li><li>2026 Heart of the Industry Award, Women in Pest Control</li><li>18 working detection dogs</li><li>28+ years handling working dogs</li></ul>
             <div className="hero-ctas">
               <a className="btn btn-primary btn-lg" href="tel:8032263155">Call or Text 803-226-3155</a>
@@ -99,7 +100,23 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section soft" aria-labelledby="h-how">
+      <section className="section soft" aria-labelledby="h-farm">
+        <div className="wrap">
+          <div className="section-head">
+            <span className="kicker">Chicken coops · Barns · Hobby farms</span>
+            <h2 id="h-farm">Rodent removal for coops, barns and hobby farms</h2>
+            <p>Rats and mice go where the feed is. On small farms around Aiken and the CSRA, that means chicken coops, feed rooms, hay lofts and barns. We specialize in clearing rodents from these places and keeping them out, without spreading poison where your birds and animals live.</p>
+          </div>
+          <ol className="steps3">
+            <li><b>Find</b>We track runways, burrows and nesting sites around coops, stalls, feed storage and outbuildings, so we know where the rodents live and how they get in.</li>
+            <li><b>Remove</b>We trap the rats and mice that are there now. When bait is truly needed, we use it in a targeted way and on a much smaller scale.</li>
+            <li><b>Keep them out</b>We seal the gaps and burrows rodents use to reach your feed and birds, then check back to make sure the work held.</li>
+          </ol>
+          <div className="hero-ctas" style={{ marginTop: 24 }}><Link className="btn btn-teal" href="/rodent-control/">Rodent removal &amp; exclusion</Link><a className="btn btn-light" href="tel:8032263155">Call or Text 803-226-3155</a></div>
+        </div>
+      </section>
+
+      <section className="section" aria-labelledby="h-how">
         <div className="wrap">
           <div className="section-head">
             <span className="kicker">Our difference</span>
@@ -114,7 +131,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section" aria-labelledby="h-kim">
+      <section className="section soft" aria-labelledby="h-kim">
         <div className="wrap split">
           <div className="k-founder home-founder" dangerouslySetInnerHTML={{ __html: imgTag('founder-portrait', 'Kim Camera, founder of Coastal K9 and Pest Solutions, with a Jack Russell terrier', { sizes: '(max-width: 860px) 80vw, 360px' }) }} />
           <div>
