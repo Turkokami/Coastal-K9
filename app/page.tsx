@@ -61,7 +61,7 @@ export default function Home() {
             <p className="hero-tag">Beyond Traditional Pest Control.</p>
             <p className="lead">Combining professional pest management, innovative technology and specialized working canines to deliver smarter, more targeted solutions.</p>
             <p className="hero-segments">Residential • Commercial • Multifamily • Industrial</p>
-            <p className="hero-farm">We specialize in exterminating rodents from chicken coops, barns and hobby farms.</p>
+            <p className="hero-farm">A fully licensed pest control company specializing in exterminating rodents from chicken coops, barns, hobby farms and homes across South Carolina.</p>
             <ul className="hero-facts"><li>2026 NPMA Impact Award</li><li>2026 Heart of the Industry Award, Women in Pest Control</li><li>18 working detection dogs</li><li>28+ years handling working dogs</li></ul>
             <div className="hero-ctas">
               <a className="btn btn-primary btn-lg" href="tel:8032263155">Call or Text 803-226-3155</a>
