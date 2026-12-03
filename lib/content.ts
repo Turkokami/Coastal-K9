@@ -169,9 +169,9 @@ const BRAND = ' | Coastal K9';
 const TITLE_OVERRIDES: Record<string, string> = {
   // Keyword pass (Kim, 30 Nov 2026): use the phrases people search, e.g. removal and inspection.
   '/rodent-control/': 'Rodent Removal & Exclusion Specialists, Aiken SC',
-  '/bed-bug-control/': 'Bed Bug Specialists in Aiken, SC: K9 Inspection',
+  '/bed-bug-control/': 'Bed Bug Exterminator in Aiken, SC: K9 Inspection',
   '/services/': 'Our Services: Bed Bug & Rodent Specialists',
-  '/k9-rodent-detection-aiken-sc/': 'Rat & Mouse Removal in Aiken, SC',
+  '/k9-rodent-detection-aiken-sc/': 'Rat & Mouse Exterminator in Aiken, SC, with K9s',
   '/k9-bed-bug-detection-aiken-sc/': 'Bed Bug Inspection in Aiken, SC, with Certified K9s',
   '/k9-rodent-detection-columbia-sc/': 'Rat & Mouse Removal in Columbia, SC',
   '/k9-bed-bug-detection-columbia-sc/': 'Bed Bug Inspection in Columbia, SC, with Certified K9s',
@@ -186,8 +186,8 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/pest-library/eastern-mole/': 'Eastern Mole: Signs, Look-Alikes & Control',
   '/mole-control/': 'Mole Control & Removal in Aiken, SC',
   '/restaurant-food-service-pest-control/': 'Restaurant Pest Control, Aiken & Augusta',
-  '/pest-control/': 'Pest Control & Exterminator in Aiken, SC',
-  '/rat-mouse-control/': 'Rat & Mouse Control, Aiken SC: Rats in the Attic',
+  '/pest-control/': 'Home Pest Control & Exterminator in Aiken, SC',
+  '/rat-mouse-control/': 'Rats in the Attic or Mice in the Walls? Aiken SC',
   '/bird-exclusion/': 'Bird Control & Exclusion, Aiken SC',
   '/goose-control/': 'Canada Goose Control, Aiken & Augusta',
   '/repairs/': 'Rodent Exclusion & Pest-Proofing Repairs, Aiken SC',
@@ -204,6 +204,10 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/rodent-smoke-testing/': 'Rodent Smoke Testing for Sewer Rats in South Carolina',
   '/goose-control-for-hoas-parks-schools/': 'Goose Control for HOAs, Parks & Schools',
   '/fire-ant-control/': 'Fire Ant Control & Treatment in Aiken, SC',
+  // Deep dive (3 Dec 2026): give overlapping pages their own search, add farm, tick and exterminator phrases.
+  '/pest-control-aiken-south-carolina/': 'Pest Control in Aiken, SC',
+  '/mosquito-control/': 'Mosquito & Tick Control in Aiken, SC, No Fogging',
+  '/farm-rodent-control/': 'Rodent Control for Chicken Coops & Barns, Aiken SC',
 };
 /** Title tag: page title + short brand when it fits in ~65 chars; otherwise trimmed at a natural break. */
 export function seoTitle(p: Page): string {
@@ -238,6 +242,8 @@ export const SERVICE_PESTS: Record<string, string[]> = {
   '/schools-student-housing-pest-control/': PL('bed-bug', 'german-cockroach', 'house-mouse', 'yellowjacket'),
   '/commercial-pest-control/': PL('norway-rat', 'house-mouse', 'german-cockroach', 'bed-bug', 'pigeon'),
   '/fire-ant-control/': PL('red-imported-fire-ant'),
+  '/farm-rodent-control/': PL('norway-rat', 'roof-rat', 'house-mouse'),
+  '/mosquito-control/': PL('asian-tiger-mosquito', 'lone-star-tick', 'blacklegged-tick'),
 };
 
 /** Pages kept separate on purpose (distinct intents) — each points to its sibling. */

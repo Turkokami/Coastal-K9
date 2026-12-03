@@ -431,8 +431,10 @@ a.card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); color:
 .k-vid figcaption { font-size: .95rem; font-weight: 600; color: var(--navy-900); margin-top: 8px; }
 .k-vsoon { color: #5d564b; font-style: italic; margin: 6px 0 24px; }
 
-.hero h1 .h1-sub { display: block; font-size: .5em; color: var(--teal-300); margin-top: .35em; letter-spacing: 0; }
-.hero h1 .h1-spaced { text-transform: uppercase; letter-spacing: .3em; }
+.hero-brand { font-family: var(--font-h); font-size: clamp(2rem, 4.4vw, 3.1rem); font-weight: 700; line-height: 1.2; letter-spacing: -.01em; color: #fff; margin: 0 0 .5em; }
+.hero h1.eyebrow { font-family: inherit; font-size: .78rem; line-height: 1.4; letter-spacing: .14em; color: var(--teal-300); margin: 0 0 16px; }
+.hero h1 .h1-sub, .hero-brand .h1-sub { display: block; font-size: .5em; color: var(--teal-300); margin-top: .35em; letter-spacing: 0; }
+.hero h1 .h1-spaced, .hero-brand .h1-spaced { text-transform: uppercase; letter-spacing: .3em; }
 .hero-tag { font-size: 1.35rem; font-weight: 700; color: #fff; margin: 4px 0 10px; }
 .hero-farm { font-size: 1.05rem; font-weight: 700; color: #fff; margin: -8px 0 18px; padding-left: 12px; border-left: 4px solid var(--teal-300); }
 .hero-segments { font-size: .95rem; font-weight: 700; letter-spacing: .04em; color: var(--teal-300); margin: 6px 0 18px; }
@@ -453,7 +455,7 @@ a.card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); color:
 :root { --brand-teal: #66c5c5; --brand-teal-dk: #177a7a; }
 .k-ic { color: var(--brand-teal-dk); }
 .kicker { color: var(--brand-teal-dk); }
-.hero h1 .h1-sub { color: var(--brand-teal); }
+.hero h1 .h1-sub, .hero-brand .h1-sub { color: var(--brand-teal); }
 .proofstrip-in li::before { color: var(--brand-teal-dk); }
 .steps3 li::before { color: var(--brand-teal-dk); }
 .chips a:hover { border-color: var(--brand-teal-dk); color: var(--brand-teal-dk); }
