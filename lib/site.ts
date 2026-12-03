@@ -94,6 +94,7 @@ export const NAV: NavItem[] = [
   {
     label: 'Rodents', href: '/rodent-control/', children: [
       { label: 'Rodent Control & Exclusion', href: '/rodent-control/' },
+      { label: 'Chicken Coops & Barns', href: '/farm-rodent-control/' },
       { label: 'K9 Rodent Detection', href: '/k9-rodent-detection-aiken-sc/' },
       { label: 'Rat & Mouse Control', href: '/rat-mouse-control/' },
       { label: 'Rodent Smoke Testing', href: '/rodent-smoke-testing/' },

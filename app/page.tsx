@@ -56,8 +56,8 @@ export default function Home() {
       <section className="hero">
         <div className="wrap hero-in">
           <div>
-            <span className="eyebrow">Aiken, SC · Bed Bug &amp; Rodent Specialists</span>
-            <h1>Coastal K9<span className="h1-sub h1-spaced">Pest Solutions</span></h1>
+            <h1 className="eyebrow">Bed Bug &amp; Rodent Specialists in Aiken, SC</h1>
+            <p className="hero-brand">Coastal K9 <span className="h1-sub h1-spaced">Pest Solutions</span></p>
             <p className="hero-tag">Beyond Traditional Pest Control.</p>
             <p className="lead">Combining professional pest management, innovative technology and specialized working canines to deliver smarter, more targeted solutions.</p>
             <p className="hero-segments">Residential • Commercial • Multifamily • Industrial</p>
@@ -112,7 +112,7 @@ export default function Home() {
             <li><b>Remove</b>We trap the rats and mice that are there now. When bait is truly needed, we use it in a targeted way and on a much smaller scale.</li>
             <li><b>Keep them out</b>We seal the gaps and burrows rodents use to reach your feed and birds, then check back to make sure the work held.</li>
           </ol>
-          <div className="hero-ctas" style={{ marginTop: 24 }}><Link className="btn btn-teal" href="/rodent-control/">Rodent removal &amp; exclusion</Link><a className="btn btn-light" href="tel:8032263155">Call or Text 803-226-3155</a></div>
+          <div className="hero-ctas" style={{ marginTop: 24 }}><Link className="btn btn-teal" href="/farm-rodent-control/">Farm rodent control</Link><Link className="btn btn-light" href="/rodent-control/">Rodent removal &amp; exclusion</Link><a className="btn btn-light" href="tel:8032263155">Call or Text 803-226-3155</a></div>
         </div>
       </section>
 
