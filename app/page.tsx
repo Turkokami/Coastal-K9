@@ -62,6 +62,11 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Kim (Dec 2026): the facility video (also on About) sits right under the hero. */}
+      <section className="home-top-video" aria-label="Our facility">
+        <video src="/video/premier-k9-pest-program.mp4" poster="/video/premier-k9-pest-program.jpg" controls playsInline preload="none" aria-label="The Coastal K9 Premier K9 Pest Program: our 12-acre facility in Windsor, SC" />
+      </section>
+
       <section className="section" aria-labelledby="h-div">
         <div className="wrap">
           <div className="section-head">
