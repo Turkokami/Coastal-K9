@@ -41,7 +41,7 @@ const AREAS: [string, string | null][] = [
   ['Windsor', '/pest-control-windsor-sc/'], ['Beech Island', '/pest-control-beech-island-sc/'], ['New Ellenton', '/pest-control-new-ellenton-sc/'],
   ['Edgefield', '/pest-control-edgefield-sc/'], ['Lexington', '/pest-control-lexington-sc/'], ['Columbia', '/columbia-sc-pest-control/'],
   ['West Columbia', '/pest-control-west-columbia-sc/'], ['Cayce', '/pest-control-cayce-sc/'], ['Irmo', '/pest-control-irmo-sc/'],
-  ['Orangeburg', '/pest-control-orangeburg-sc/'], ['Barnwell', '/pest-control-barnwell-sc/'], ['Augusta, GA', '/pest-control-augusta-ga/'], ['Martinez, GA', '/pest-control-martinez-ga/'], ['Evans, GA', '/pest-control-evans-ga/'], ['Grovetown, GA', '/pest-control-grovetown-ga/'],
+  ['Orangeburg', '/pest-control-orangeburg-sc/'], ['Barnwell', '/pest-control-barnwell-sc/'],
 ];
 
 export default function Home() {
@@ -173,7 +173,7 @@ export default function Home() {
           <div className="section-head">
             <span className="kicker">Service area</span>
             <h2 id="h-area">Serving Aiken, the CSRA &amp; the SC Midlands</h2>
-            <p>Same-week K9 detection within roughly 60 miles of our Windsor base, on both sides of the Savannah River — from Aiken’s Winter Colony and Houndslake to Lexington and Columbia — plus scheduled service across South Carolina, including Greenville and Charleston.</p>
+            <p>Same-week K9 detection within roughly 60 miles of our Windsor base, across the CSRA — from Aiken’s Winter Colony and Houndslake to Lexington and Columbia — plus scheduled service across South Carolina, including Greenville and Charleston.</p>
           </div>
           <ul className="chips">
             {AREAS.map(([n, h]) => <li key={n}>{h ? <Link href={h}>{n}</Link> : <span>{n}</span>}</li>)}

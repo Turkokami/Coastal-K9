@@ -135,9 +135,7 @@ export default async function Route({ params }: { params: Promise<{ slug: string
     p.kind === 'hub-areas' ? (
       <>
         <h2>South Carolina communities</h2>
-        <ul className="chips">{byKind('city').filter((c) => !c.path.endsWith('-ga/')).map((c) => <li key={c.path}><Link href={c.path}>{plain(c.h1).replace(/^Pest Control in /, '').replace(/,? South Carolina.*$/, '')}</Link></li>)}</ul>
-        <h2>Georgia communities</h2>
-        <ul className="chips">{byKind('city').filter((c) => c.path.endsWith('-ga/')).map((c) => <li key={c.path}><Link href={c.path}>{plain(c.h1).replace(/^.* in /, '')}</Link></li>)}</ul>
+        <ul className="chips">{byKind('city').map((c) => <li key={c.path}><Link href={c.path}>{plain(c.h1).replace(/^Pest Control in /, '').replace(/,? South Carolina.*$/, '')}</Link></li>)}</ul>
         <h2>Aiken neighborhoods</h2>
         <ul className="chips">{byKind('neighborhood').map((c) => <li key={c.path}><Link href={c.path}>{plain(c.h1).replace(/^Pest Control in /, '').replace(/\s*[–—-]\s*Aiken.*$/, '')}</Link></li>)}</ul>
         <h2>K9 detection, goose and bird services by city</h2>

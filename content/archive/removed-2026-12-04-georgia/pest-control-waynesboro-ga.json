@@ -1,0 +1,88 @@
+{
+ "page": {
+  "path": "/pest-control-waynesboro-ga/",
+  "slug": "pest-control-waynesboro-ga",
+  "wpType": "new",
+  "kind": "city",
+  "title": "Pest Control & K9 Detection in Waynesboro, GA",
+  "description": "Rodent detection and exclusion, goose and bird management, K9 bed bug screening and general pest control for Waynesboro and Burke County.",
+  "h1": "Pest Control & K9 Detection in Waynesboro, GA",
+  "hero": {
+   "eyebrow": "WAYNESBORO, GEORGIA · K9 DETECTION & PEST CONTROL",
+   "h1": "Pest Control & K9 Detection in Waynesboro, GA",
+   "lead": "Rodent detection and exclusion, goose and bird management, K9 bed bug screening and general pest control for Waynesboro and Burke County.",
+   "badges": [
+    "Certified K9 teams",
+    "Family-owned",
+    "Burke County, GA",
+    "Detection before treatment"
+   ],
+   "ctas": [
+    {
+     "label": "Call 803-226-3155",
+     "href": "tel:8032263155"
+    },
+    {
+     "label": "Request an Inspection",
+     "href": "/contact/"
+    }
+   ]
+  },
+  "heroImage": null,
+  "body": "<div class=\"k-intro\"><p>Waynesboro is the county seat of Burke County, south of Augusta — farm country known locally as the “Bird Dog Capital of the World” for its field-trial and hunting-dog heritage. Agriculture, hunting land and an older downtown define most properties around here.</p></div>\n<h2 id=\"what-we-handle-in-waynesboro\">What we handle in Waynesboro</h2>\n<ul class=\"k-svclist\">\n<li><a href=\"/bed-bug-control/\">K9 bed bug detection</a> and <a href=\"/bed-bug-treatment/\">bed bug treatment</a> for homes, rentals, hotels and senior living</li>\n<li><a href=\"/rodent-control/\">K9 rodent detection</a>, <a href=\"/rat-mouse-control/\">rat and mouse control</a> and Norway rat burrow work</li>\n<li><a href=\"/repairs/\">Rodent exclusion and repairs</a></li>\n<li><a href=\"/goose-control/\">Canada goose management</a> with working dogs and <a href=\"/bird-exclusion/\">bird control and exclusion</a></li>\n<li><a href=\"/pest-control/\">General pest control</a>: ants and fire ants, cockroaches, spiders, stinging insects, mosquitoes, ticks and moles</li>\n<li><a href=\"/commercial-pest-control/\">Commercial programs</a> for restaurants, warehouses, healthcare, schools and multifamily</li>\n</ul>\n\n<h2 id=\"what-drives-pest-problems-in-waynesboro\">What drives pest problems in Waynesboro?</h2>\n<p><strong>Agriculture.</strong> Grain, feed, equipment sheds and barns are where rats and mice multiply. Norway rat burrow systems around grain and feed storage are a specialty of ours — the dogs find the active burrows and harborage before anything is treated.</p>\n<p><strong>Kennels and working dogs.</strong> Kennel buildings and feed rooms attract rodents and flies; we work around animals with targeted, documented treatments.</p>\n<p><strong>Older downtown and homes.</strong> Historic buildings have the roofline and foundation gaps that let in rodents.</p>\n<h2 id=\"how-a-coastal-k9-visit-works\">How a Coastal K9 visit works</h2>\n<ol class=\"k-proc\"><li><h3>Inspect</h3><p>A certified detection dog and handler find where the problem actually is — inside walls, under slabs, in specific rooms.</p></li><li><h3>Pinpoint and document</h3><p>The handler confirms what the dog found and writes it up, so you know exactly what is being treated and why.</p></li><li><h3>Treat, seal and verify</h3><p>Targeted treatment only where activity is confirmed, exclusion so it doesn’t come back, and follow-up to prove it.</p></li></ol>\n<h2 id=\"who-regulates-pest-control-on-the-georgia-side\">Who regulates pest control on the Georgia side?</h2>\n<p>Crossing the Savannah River changes the rulebook. In South Carolina, structural pest control is licensed through Clemson University's Department of Pesticide Regulation; in Georgia it runs through the <a href=\"https://agr.georgia.gov/licensing-certification-and-employee-registration\" rel=\"noopener\">Georgia Department of Agriculture's Structural Pest Control program</a> and the Structural Pest Control Commission. In Georgia, we work under the license and supervision of a licensed Georgia pest control partner. You can ask any company, us included, to show the Georgia company license before work starts.</p>\n<h2 id=\"frequently-asked-questions\">Frequently asked questions</h2>\n<div class=\"k-faq\"><details><summary>Do you handle rodents around grain and feed?</summary><p>Yes — detection-led rodent programs for farms, grain and feed storage, including Norway rat burrow mitigation.</p></details><details><summary>Can you work around kennels and livestock?</summary><p>Yes. Treatments are targeted and placed with animals in mind.</p></details><details><summary>Does Coastal K9 really work in Waynesboro, Georgia?</summary><p>Yes. Waynesboro is part of our Georgia coverage across the Savannah River from our base in Windsor, SC. Call 803-226-3155 to confirm scheduling for your address.</p></details></div>\n<h2 id=\"nearby-georgia-communities\">Nearby Georgia communities</h2>\n<p><a href=\"/pest-control-hephzibah-ga/\">Hephzibah, GA</a> · <a href=\"/pest-control-augusta-ga/\">Augusta, GA</a> · <a href=\"/pest-control-grovetown-ga/\">Grovetown, GA</a> · <a href=\"/pest-control-martinez-ga/\">Martinez, GA</a> · <a href=\"/pest-control-north-augusta-sc/\">North Augusta, SC</a> · <a href=\"/service-areas/\">All service areas</a></p>\n<h2 id=\"sources\">Sources</h2><ul><li><a href=\"https://en.wikipedia.org/wiki/Waynesboro,_Georgia\" rel=\"noopener\">Waynesboro, Georgia (overview)</a></li><li><a href=\"https://en.wikipedia.org/wiki/Burke_County,_Georgia\" rel=\"noopener\">Burke County, Georgia (overview)</a></li></ul>",
+  "faqs": [
+   {
+    "q": "Do you handle rodents around grain and feed?",
+    "a": "<p>Yes — detection-led rodent programs for farms, grain and feed storage, including Norway rat burrow mitigation.</p>"
+   },
+   {
+    "q": "Can you work around kennels and livestock?",
+    "a": "<p>Yes. Treatments are targeted and placed with animals in mind.</p>"
+   },
+   {
+    "q": "Does Coastal K9 really work in Waynesboro, Georgia?",
+    "a": "<p>Yes. Waynesboro is part of our Georgia coverage across the Savannah River from our base in Windsor, SC. Call 803-226-3155 to confirm scheduling for your address.</p>"
+   }
+  ],
+  "toc": [
+   {
+    "id": "what-we-handle-in-waynesboro",
+    "text": "What we handle in Waynesboro"
+   },
+   {
+    "id": "what-drives-pest-problems-in-waynesboro",
+    "text": "What drives pest problems in Waynesboro?"
+   },
+   {
+    "id": "how-a-coastal-k9-visit-works",
+    "text": "How a Coastal K9 visit works"
+   },
+   {
+    "id": "who-regulates-pest-control-on-the-georgia-side",
+    "text": "Who regulates pest control on the Georgia side?"
+   },
+   {
+    "id": "frequently-asked-questions",
+    "text": "Frequently asked questions"
+   },
+   {
+    "id": "nearby-georgia-communities",
+    "text": "Nearby Georgia communities"
+   },
+   {
+    "id": "sources",
+    "text": "Sources"
+   }
+  ],
+  "citations": [],
+  "images": [],
+  "date": "2026-11-09T19:34:11",
+  "modified": "2026-11-09T19:34:11",
+  "excerpt": "Rodent detection and exclusion, goose and bird management, K9 bed bug screening and general pest control for Waynesboro and Burke County.",
+  "words": 489,
+  "noindex": false,
+  "rewritten": true,
+  "newPage": true
+ },
+ "description_override": null
+}
