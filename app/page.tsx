@@ -61,10 +61,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-      {/* Kim (Dec 2026): her golden retriever bed bug search video sits right under the hero. The old hotel-room banner clip is gone. */}
-      <section className="home-top-video" aria-label="Coastal K9 detection dog at work">
-        <video src="/media/video/VID_20260603_143850_under2mb.mp4" poster="/video/gallery/k9-couch-search.jpg" controls playsInline preload="none" aria-label="Golden retriever detection dog searching a couch for bed bugs" />
-      </section>
 
       <section className="section" aria-labelledby="h-div">
         <div className="wrap">
