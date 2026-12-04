@@ -149,7 +149,7 @@ export function related(p: Page, n = 6): Page[] {
       ...PAGES.filter((x) => x.citySvc?.service === p.citySvc!.service && x.path !== p.path),
     ];
   } else if (p.kind === 'neighborhood') list = pool('neighborhood');
-  else if (p.kind === 'city') { const ga = p.path.endsWith('-ga/'); const all = pool('city'); list = [...all.filter((x) => x.path.endsWith('-ga/') === ga), ...all.filter((x) => x.path.endsWith('-ga/') !== ga)]; }
+  else if (p.kind === 'city') list = pool('city');
   else if (p.kind === 'pest') { const g = PEST_GROUPS.find((g) => g.slugs.some((x) => p.path === `/pest-library/${x}/`)); const all = pool('pest'); list = [...all.filter((x) => g?.slugs.some((y) => x.path === `/pest-library/${y}/`)), ...all.filter((x) => !g?.slugs.some((y) => x.path === `/pest-library/${y}/`))]; }
   else if (p.kind === 'post') { const t = postTopic(p); const all = pool('post'); list = [...all.filter((x) => postTopic(x) === t), ...all.filter((x) => postTopic(x) !== t)]; }
   else if (p.kind === 'commercial') list = pool('commercial');
@@ -179,9 +179,6 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/k9-bed-bug-detection-lexington-sc/': 'K9 Bed Bug Detection & Inspection in Lexington, SC',
   '/k9-rodent-detection-north-augusta-sc/': 'Rat & Mouse Removal in North Augusta, SC',
   '/k9-bed-bug-detection-north-augusta-sc/': 'K9 Bed Bug Detection & Inspection in North Augusta, SC',
-  '/pest-control-augusta-ga/': 'Pest Control & Rodent Removal in Augusta, GA',
-  '/pest-control-evans-ga/': 'Pest Control & Rodent Removal in Evans, GA',
-  '/pest-control-martinez-ga/': 'Pest Control & Rodent Removal in Martinez, GA',
   '/pest-control-graniteville-sc/': 'Pest Control & Rodent Removal in Graniteville, SC',
   '/pest-library/eastern-mole/': 'Eastern Mole: Signs, Look-Alikes & Control',
   '/mole-control/': 'Mole Control & Removal in Aiken, SC',

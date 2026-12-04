@@ -23,7 +23,7 @@ Excluded from the build on purpose: two images that look AI-generated presented 
 | Birds, Canada geese | Yes (Kim, 30 Nov 2026) | Bird exclusion, dog-powered goose hazing |
 | Falconry bird abatement | No (Kim, 30 Nov 2026) | Page removed, redirects to /bird-exclusion/ |
 | Termites (treatment, bonds, CL-100 / wood infestation reports) | No (Kim, 27 Nov 2026) | Not offered and not referred. Termites are not mentioned on service, city or FAQ pages; the termite library entry redirects to /pest-library/ |
-| Georgia service | Under a licensed GA partner's license and supervision (Kim, 27 Nov 2026) | GA town pages say work is done under the license and supervision of a licensed Georgia partner |
+| Georgia service | No (Kim, 4 Dec 2026: take GA off the site completely; Kim works for another company in GA) | The 8 GA town pages redirect to /service-areas/. No GA towns in areaServed, menus, service-area lists or titles. Neutral facts that mention Georgia (UGA research, Georgia Avenue in North Augusta, the Masters, licensing differences explained to SC customers) can stay. |
 
 The legacy city/neighborhood pages said the opposite in ~69 places ("we do not offer mosquito programs or lawn work",
 "we do not trap … a raccoon"). Those sentences are rewritten at build time from
