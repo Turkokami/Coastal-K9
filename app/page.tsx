@@ -23,11 +23,11 @@ const DIVISIONS = [
   { href: '/bed-bug-control/', img: 'dog-insp-bb', title: 'K9 Bed Bug Detection', text: 'Certified dogs find live bugs and viable eggs room by room. Discreet, documented and fast.' },
   { href: '/rodent-control/', img: 'img-4512', title: 'Rodent Removal & Exclusion', text: 'We clear rats and mice, seal the gaps they use to get in, and check that it held.' },
   { href: '/farm-rodent-control/', img: 'kim-rats-4', title: 'Chicken Coops, Barns & Hobby Farms', text: 'Rodent extermination around coops, feed rooms and hay lofts, without spreading poison where your animals live.' },
-  { href: '/commercial-pest-control/', img: 'img-20260603-143831', title: 'Commercial Programs', text: 'Documented, detection-driven programs for hotels, multifamily, food, healthcare and warehouses.' },
+  { href: '/home-pest-plan/', img: 'insp5', title: 'Four Seasons Home Plan', text: 'Year-round general pest control for 30+ common household pests, four visits a year. Priced by yard size.' },
 ];
 
 const MORE = [
-  { href: '/bed-bug-treatment/', label: 'Bed Bug Treatment' }, { href: '/rat-mouse-control/', label: 'Mouse Removal & Cleanup' },
+  { href: '/commercial-pest-control/', label: 'Commercial Programs' }, { href: '/bed-bug-treatment/', label: 'Bed Bug Treatment' }, { href: '/rat-mouse-control/', label: 'Mouse Removal & Cleanup' },
   { href: '/mosquito-control/', label: 'Mosquito Control' }, { href: '/mole-control/', label: 'Mole Control' }, { href: '/fire-ant-control/', label: 'Ant Control' },
   { href: '/cockroach-control/', label: 'Cockroach Control' }, { href: '/goose-control/', label: 'Canada Goose Management' }, { href: '/bird-exclusion/', label: 'Bird Exclusion' },
   { href: '/nationwide-k9-rodent-detection/', label: 'Nationwide Rodent Detection' }, { href: '/offshore-oil-rig-bed-bug-inspections/', label: 'Offshore Oil Rig Inspections' },
@@ -48,6 +48,13 @@ export default function Home() {
             <h1 className="eyebrow">Bed Bug &amp; Rodent Specialists in Aiken, SC</h1>
             <p className="hero-brand">Coastal K9 <span className="h1-sub h1-spaced">Pest Solutions</span></p>
             <p className="hero-tag">Beyond Traditional Pest Control.</p>
+            <p className="hero-what">K9 bed bug detection, rodent removal and pest control for homes, farms and businesses in Aiken and across South Carolina.</p>
+            <ul className="hero-services">
+              <li><Link href="/bed-bug-control/">Bed bugs: K9 detection and treatment</Link></li>
+              <li><Link href="/rodent-control/">Rats and mice: removal and exclusion</Link></li>
+              <li><Link href="/home-pest-plan/">General pest control and the Four Seasons Home Plan</Link></li>
+              <li><Link href="/commercial-pest-control/">Commercial programs for hotels, food and multifamily</Link></li>
+            </ul>
             <p className="hero-farm">We specialize in exterminating rodents from chicken coops, barns and hobby farms.</p>
             <div className="hero-ctas">
               <a className="btn btn-primary btn-lg" href={SITE.phoneHref}>Call or Text {SITE.phone}</a>
