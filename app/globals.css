@@ -483,3 +483,8 @@ a.card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); color:
 .content table.k-facts tr > :first-child { width: 36%; }
 .content table.k-facts td, .content table.k-facts th { overflow-wrap: break-word; }
 .content table.k-vs tr > :first-child { width: 28%; }
+
+/* Simplified homepage (Dec 2026): four service cards in a 2x2 grid, form at the end */
+@media (min-width: 701px) { .cards.cards-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.home-form { max-width: 760px; }
+.home-form .ifm { background: #fff; border-radius: 18px; padding: 24px; box-shadow: var(--shadow-lg); border-top: 5px solid var(--teal-400); }
