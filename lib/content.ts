@@ -17,7 +17,8 @@ export type Page = {
   date: string; modified: string; excerpt: string; words: number; noindex: boolean;
   citySvc?: { service: string; city: string };
 };
-export type Media = { alt: string; w: number; h: number; sizes: { w: number; h: number; src: string }[] };
+// credit: required attribution for photos used under a Creative Commons licence (shown under the image)
+export type Media = { alt: string; w: number; h: number; sizes: { w: number; h: number; src: string }[]; credit?: { text: string; author: string; href: string; license: string; licenseName: string } };
 
 /** When each page's on-page text last changed in this repo (tools/content-dates.py). The WordPress
  *  `modified` date stays when it is later; otherwise the repo date wins, so "Updated", dateModified and

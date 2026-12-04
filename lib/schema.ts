@@ -14,7 +14,9 @@ export function imageNode(name: string | null | undefined, pageUrl: string) {
   return {
     '@type': 'ImageObject', '@id': pageUrl + '#primaryimage', url: abs(src), contentUrl: abs(src),
     width: m?.w ?? 1200, height: m?.h ?? 630, caption: m?.alt || SITE.name,
-    creditText: SITE.name, copyrightNotice: `© ${SITE.name}`,
+    ...(m?.credit
+      ? { creditText: m.credit.text, creator: { '@type': 'Person', name: m.credit.author }, license: m.credit.license, acquireLicensePage: m.credit.href }
+      : { creditText: SITE.name, copyrightNotice: `© ${SITE.name}` }),
   };
 }
 
