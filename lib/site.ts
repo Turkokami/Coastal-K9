@@ -115,6 +115,7 @@ export const NAV: NavItem[] = [
   {
     label: 'Pest Control', href: '/pest-control/', children: [
       { label: 'Integrated Pest Management', href: '/pest-control/' },
+      { label: 'Four Seasons Home Plan', href: '/home-pest-plan/' },
       { label: 'Spider Control', href: '/spider-control/' },
       { label: 'Cockroach Control', href: '/cockroach-control/' },
       { label: 'Mosquito Control (No Fogging)', href: '/mosquito-control/' },
