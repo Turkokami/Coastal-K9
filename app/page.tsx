@@ -62,12 +62,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <div className="video-banner vb-home">
-        <video className="vb-d" src="/video/banner-desktop.mp4" poster="/video/banner-poster.jpg" muted loop playsInline preload="none" aria-label="Coastal K9 detection dog searching a hotel room" />
-        <video className="vb-m" src="/video/banner-mobile.mp4" poster="/video/banner-poster.jpg" muted loop playsInline preload="none" aria-label="Coastal K9 detection dog searching a hotel room" />
-        <BannerVideo />
-      </div>
-
       <section className="section" aria-labelledby="h-div">
         <div className="wrap">
           <div className="section-head">
@@ -101,6 +95,12 @@ export default function Home() {
           <ul className="chips">{MORE.map((m) => <li key={m.href}><Link href={m.href}>{m.label}</Link></li>)}<li><Link href="/services/">All services →</Link></li></ul>
         </div>
       </section>
+
+      <div className="video-banner vb-home">
+        <video className="vb-d" src="/video/banner-desktop.mp4" poster="/video/banner-poster.jpg" muted loop playsInline preload="none" aria-label="Coastal K9 detection dog searching a hotel room" />
+        <video className="vb-m" src="/video/banner-mobile.mp4" poster="/video/banner-poster.jpg" muted loop playsInline preload="none" aria-label="Coastal K9 detection dog searching a hotel room" />
+        <BannerVideo />
+      </div>
 
       <section className="section" aria-labelledby="h-kim">
         <div className="wrap split">
