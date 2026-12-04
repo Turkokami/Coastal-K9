@@ -48,6 +48,8 @@ export const SITE = {
     'Aiken', 'North Augusta', 'Graniteville', 'Warrenville', 'New Ellenton', 'Beech Island', 'Jackson', 'Wagener', 'Windsor',
     'Salley', 'Edgefield', 'Trenton', 'Johnston', 'Barnwell', 'Williston', 'Blackville', 'Lexington', 'Cayce', 'West Columbia',
     'Columbia', 'Irmo', 'Batesburg-Leesville', 'Gilbert', 'Orangeburg',
+    // scheduled (booked-ahead) markets, client-attested (Kim, 4 Dec 2026)
+    'Charleston', 'Greenville',
   ],
 } as const;
 
