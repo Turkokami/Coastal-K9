@@ -494,3 +494,7 @@ a.card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); color:
 .hero-services li::before { content: '✓'; position: absolute; left: 0; top: 0; color: var(--teal-300); font-weight: 800; }
 .hero-services a { color: #fff; text-decoration: underline; text-decoration-color: rgba(255,255,255,.35); text-underline-offset: 3px; }
 .hero-services a:hover { text-decoration-color: currentColor; }
+
+/* Home page program video (Kim, Dec 2026): full player with sound, centered */
+.home-program-video { max-width: 960px; margin: 0 auto; }
+.home-program-video video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: var(--radius); box-shadow: 0 10px 30px rgba(0,0,0,.25); }

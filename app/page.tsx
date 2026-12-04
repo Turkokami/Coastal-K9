@@ -92,6 +92,18 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="section soft" aria-labelledby="h-program">
+        <div className="wrap">
+          <div className="section-head">
+            <span className="kicker">Watch</span>
+            <h2 id="h-program">The Coastal K9 Premier K9 Pest Program</h2>
+          </div>
+          <div className="home-program-video">
+            <video src="/video/premier-k9-pest-program.mp4" poster="/video/premier-k9-pest-program.jpg" controls playsInline preload="none" aria-label="Coastal K9 and Pest Solutions Premier K9 Pest Program video" />
+          </div>
+        </div>
+      </section>
+
       <section className="section" aria-labelledby="h-kim">
         <div className="wrap split">
           <div className="k-founder home-founder" dangerouslySetInnerHTML={{ __html: imgTag('founder-portrait', 'Kim Camera, founder of Coastal K9 and Pest Solutions, with a Jack Russell terrier', { sizes: '(max-width: 860px) 80vw, 360px' }) }} />
