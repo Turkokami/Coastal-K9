@@ -494,3 +494,7 @@ a.card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); color:
 .hero-services li::before { content: '✓'; position: absolute; left: 0; top: 0; color: var(--teal-300); font-weight: 800; }
 .hero-services a { color: #fff; text-decoration: underline; text-decoration-color: rgba(255,255,255,.35); text-underline-offset: 3px; }
 .hero-services a:hover { text-decoration-color: currentColor; }
+
+/* Home page: service card with the program video in place of its photo */
+.card-video video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; }
+.card-video .card-b { text-decoration: none; color: var(--ink); }
