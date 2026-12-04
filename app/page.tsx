@@ -48,7 +48,7 @@ export default function Home() {
             <h1 className="eyebrow">Bed Bug &amp; Rodent Specialists in Aiken, SC</h1>
             <p className="hero-brand">Coastal K9 <span className="h1-sub h1-spaced">Pest Solutions</span></p>
             <p className="hero-tag">Beyond Traditional Pest Control.</p>
-            <p className="hero-what">K9 bed bug detection, rodent removal and pest control for homes, farms and businesses in Aiken and across South Carolina.</p>
+            <p className="hero-what">Aiken is a strong family and animal community. People come to stay with their horses and pets for weeks or months at a time, international polo teams train and compete here, and the area is full of hobby farms, cattle ranches and a very active sports community. We plan our pest control around that life.</p>
             <ul className="hero-services">
               <li><Link href="/bed-bug-control/">Bed bugs: K9 detection and treatment</Link></li>
               <li><Link href="/rodent-control/">Rats and mice: removal and exclusion</Link></li>
@@ -89,21 +89,6 @@ export default function Home() {
           </div>
           <h3 style={{ marginTop: 34 }}>More services</h3>
           <ul className="chips">{MORE.map((m) => <li key={m.href}><Link href={m.href}>{m.label}</Link></li>)}<li><Link href="/services/">All services →</Link></li></ul>
-        </div>
-      </section>
-
-      <section className="section soft" aria-labelledby="h-aiken">
-        <div className="wrap">
-          <div className="section-head">
-            <span className="kicker">Made for Aiken</span>
-            <h2 id="h-aiken">Pest control for Aiken&apos;s families, horses and pets</h2>
-            <p>Aiken is a strong family and animal community. People come to stay with their horses and pets for weeks or months at a time, international polo teams train and compete here, and the area is full of hobby farms, cattle ranches and a very active sports community. Our pest control is planned around that life: we find exactly where the problem is first, treat only where it is needed, and when bait is truly needed, we use it in a targeted way and on a much smaller scale.</p>
-          </div>
-          <ul className="aiken-list">
-            <li><b><Link href="/farm-rodent-control/">Barns, stables, hobby farms and ranches</Link></b>Rats and mice cleared out of feed rooms, tack rooms, hay lofts and chicken coops, with the gaps sealed so they stay out.</li>
-            <li><b><Link href="/bed-bug-control/">Homes and seasonal rentals</Link></b>K9 bed bug inspections for families and visitors who stay for the season, so problems are found before they spread.</li>
-            <li><b><Link href="/home-pest-plan/">Yards where families play</Link></b>Year-round home pest control, plus mosquito, fire ant and mole control, so you can get back outside.</li>
-          </ul>
         </div>
       </section>
 
