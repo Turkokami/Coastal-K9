@@ -48,30 +48,30 @@ export default function Home() {
   const posts = byKind('post').sort((a, b) => (b.date || '').localeCompare(a.date || '')).slice(0, 3);
   return (
     <>
-      <div className="video-banner">
-        <video className="vb-d" src="/video/banner-desktop.mp4" poster="/video/banner-poster.jpg" muted loop playsInline preload="none" aria-label="Coastal K9 detection dog searching a hotel room" />
-        <video className="vb-m" src="/video/banner-mobile.mp4" poster="/video/banner-poster.jpg" muted loop playsInline preload="none" aria-label="Coastal K9 detection dog searching a hotel room" />
-        <BannerVideo />
-      </div>
       <section className="hero">
         <div className="wrap hero-in">
           <div>
             <h1 className="eyebrow">Bed Bug &amp; Rodent Specialists in Aiken, SC</h1>
             <p className="hero-brand">Coastal K9 <span className="h1-sub h1-spaced">Pest Solutions</span></p>
             <p className="hero-tag">Beyond Traditional Pest Control.</p>
-            <p className="lead">Combining professional pest management, innovative technology and specialized working canines to deliver smarter, more targeted solutions.</p>
-            <p className="hero-segments">Residential • Commercial • Multifamily • Industrial</p>
-            <p className="hero-farm">We specialize in exterminating rodents from chicken coops, barns and hobby farms.</p>
-            <ul className="hero-facts"><li>2026 NPMA Impact Award</li><li>2026 Heart of the Industry Award, Women in Pest Control</li><li>18 working detection dogs</li><li>28+ years handling working dogs</li></ul>
             <div className="hero-ctas">
               <a className="btn btn-primary btn-lg" href="tel:8032263155">Call or Text 803-226-3155</a>
               <a className="btn btn-outline-light btn-lg" href={SITE.readReviewsUrl} target="_blank" rel="noopener">Read Reviews</a>
               <a className="btn btn-outline-light btn-lg" href={SITE.leaveReviewUrl} target="_blank" rel="noopener">Leave a Review</a>
             </div>
+            <p className="lead">Combining professional pest management, innovative technology and specialized working canines to deliver smarter, more targeted solutions.</p>
+            <p className="hero-segments">Residential • Commercial • Multifamily • Industrial</p>
+            <p className="hero-farm">We specialize in exterminating rodents from chicken coops, barns and hobby farms.</p>
+            <ul className="hero-facts"><li>2026 NPMA Impact Award</li><li>2026 Heart of the Industry Award, Women in Pest Control</li><li>18 working detection dogs</li><li>28+ years handling working dogs</li></ul>
           </div>
           <div className="hero-card"><InspectionForm compact /></div>
         </div>
       </section>
+      <div className="video-banner vb-home">
+        <video className="vb-d" src="/video/banner-desktop.mp4" poster="/video/banner-poster.jpg" muted loop playsInline preload="none" aria-label="Coastal K9 detection dog searching a hotel room" />
+        <video className="vb-m" src="/video/banner-mobile.mp4" poster="/video/banner-poster.jpg" muted loop playsInline preload="none" aria-label="Coastal K9 detection dog searching a hotel room" />
+        <BannerVideo />
+      </div>
 
       <CredentialLogos onHome />
 

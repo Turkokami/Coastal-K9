@@ -206,6 +206,9 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/pest-control-aiken-south-carolina/': 'Pest Control in Aiken, SC',
   '/mosquito-control/': 'Mosquito & Tick Control in Aiken, SC, No Fogging',
   '/farm-rodent-control/': 'Rodent Control for Chicken Coops & Barns, Aiken SC',
+  // Keystone audit (Dec 2026): titles under 30 characters
+  '/k9-detection-video-library/': 'K9 Detection Videos: Bed Bug & Rodent Dogs at Work',
+  '/media-and-press/': 'Media & Press: Kim Camera Interviews & Coverage',
 };
 /** Title tag: page title + short brand when it fits in ~65 chars; otherwise trimmed at a natural break. */
 export function seoTitle(p: Page): string {

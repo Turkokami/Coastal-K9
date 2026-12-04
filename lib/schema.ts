@@ -40,10 +40,15 @@ export function coreNodes() {
     },
     { '@type': 'WebSite', '@id': WEBSITE_ID, url: U('/'), name: SITE.name, publisher: { '@id': LB_ID }, inLanguage: 'en-US' },
     {
-      '@type': 'Person', '@id': PERSON_ID, name: SITE.founder.name, jobTitle: SITE.founder.jobTitle, url: U('/about/'),
+      '@type': 'Person', '@id': PERSON_ID, name: SITE.founder.name, alternateName: 'Kim Camera', jobTitle: SITE.founder.jobTitle, url: U('/about/'),
       worksFor: { '@id': LB_ID }, description: SITE.founder.summary, sameAs: SITE.founder.sameAs,
       hasCredential: SITE.credentials.map((c) => ({ '@type': 'EducationalOccupationalCredential', name: `${c.abbr} — ${c.name}`, recognizedBy: { '@type': 'Organization', name: c.name, url: c.url } })),
       knowsAbout: ['Canine scent detection', 'FEMA urban search and rescue canine handling', 'Wildlife biology', 'Integrated pest management'],
+      // press coverage of Kim (also linked from /media-and-press/), incl. the UCPaWS-era ACPUB talk
+      subjectOf: [
+        { '@type': 'NewsArticle', name: 'Kimberly Camera, Canine Team are Hot on Rodent Trails', url: 'https://www.pctonline.com/news/kimberly-camera-canine-team-are-hot-on-rodent-trails/', publisher: { '@type': 'Organization', name: 'Pest Control Technology' } },
+        { '@type': 'CreativeWork', name: 'Kimberly Camera Reflects on Receiving a 2026 NPMA Impact Award', url: 'https://www.pctonline.com/media/kimberly-camera-reflects-on-receiving-a-npma-impact-award/', publisher: { '@type': 'Organization', name: 'Pest Control Technology' } },
+      ],
     },
   ];
 }
@@ -55,7 +60,44 @@ export function breadcrumbNode(url: string, crumbs: { label: string; href: strin
   };
 }
 
+const REVIEWED_KINDS = new Set(['service', 'commercial', 'nationwide', 'city-service', 'city', 'neighborhood', 'post', 'pest']);
 const SERVICE_KINDS = new Set(['service', 'commercial', 'nationwide', 'city-service', 'city', 'neighborhood']);
+/** County for each town page, so a town's Service node names the town, not the whole region (Keystone audit, Dec 2026). */
+const COUNTY: Record<string, string> = {
+  Aiken: 'Aiken', 'Beech Island': 'Aiken', Graniteville: 'Aiken', Jackson: 'Aiken', 'New Ellenton': 'Aiken', 'North Augusta': 'Aiken',
+  Salley: 'Aiken', Wagener: 'Aiken', Warrenville: 'Aiken', Windsor: 'Aiken', Barnwell: 'Barnwell', Blackville: 'Barnwell', Williston: 'Barnwell',
+  Edgefield: 'Edgefield', Johnston: 'Edgefield', Trenton: 'Edgefield', Lexington: 'Lexington', Cayce: 'Lexington', 'West Columbia': 'Lexington',
+  Gilbert: 'Lexington', Irmo: 'Lexington', 'Batesburg-Leesville': 'Lexington', Columbia: 'Richland', Orangeburg: 'Orangeburg',
+  Charleston: 'Charleston', Greenville: 'Greenville',
+};
+const county = (town: string) => (COUNTY[town] ? { containedInPlace: { '@type': 'AdministrativeArea', name: `${COUNTY[town]} County, SC` } } : {});
+const CITY_SERVICE_TYPE: Record<string, string> = {
+  'bird-control': 'Bird control and exclusion', 'goose-control': 'Canada goose management',
+  'k9-bed-bug-detection': 'K9 bed bug detection', 'k9-rodent-detection': 'K9 rodent detection',
+};
+/** The service a page offers, in plain words (the hero eyebrow is a display label, not a service type). */
+function serviceType(p: Page): string {
+  if (p.kind === 'city' || p.kind === 'neighborhood') return 'Pest control';
+  if (p.citySvc && CITY_SERVICE_TYPE[p.citySvc.service]) return CITY_SERVICE_TYPE[p.citySvc.service];
+  return plain(p.h1).replace(/\s+(in|for|across)\s+.*$/i, '').replace(/\s*[—–:|].*$/, '').trim();
+}
+function areaServed(p: Page) {
+  const h1 = plain(p.h1);
+  if (p.citySvc) {
+    const town = p.citySvc.city.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
+    return { '@type': 'City', name: `${town}, SC`, ...county(town) };
+  }
+  if (p.kind === 'city') {
+    const town = h1.replace(/^.* in /, '').replace(/,\s*(SC|South Carolina)$/, '');
+    return { '@type': 'City', name: `${town}, SC`, ...county(town) };
+  }
+  if (p.kind === 'neighborhood') {
+    const place = h1.replace(/^Pest Control (in|on|at) (the )?/, '').replace(/,\s*SC$/, '').replace(/ and the Rentals Around It$/, '');
+    return { '@type': 'Place', name: `${place}, SC`, containedInPlace: { '@type': 'AdministrativeArea', name: 'Aiken County, SC' } };
+  }
+  if (p.kind === 'nationwide') return { '@type': 'Country', name: 'United States' };
+  return { '@type': 'AdministrativeArea', name: 'CSRA and South Carolina Midlands' };
+}
 
 export function pageGraph(p: Page, crumbs: { label: string; href: string }[]) {
   const url = U(p.path);
@@ -67,14 +109,14 @@ export function pageGraph(p: Page, crumbs: { label: string; href: string }[]) {
     inLanguage: 'en-US', dateModified: p.modified ? p.modified + 'Z' : undefined,
   };
   if (p.kind === 'about') webpage.mainEntity = { '@id': PERSON_ID };
+  // Kim reviews the pages that carry the visible byline (service, commercial, town, blog and library pages)
+  if (REVIEWED_KINDS.has(p.kind)) { webpage.reviewedBy = { '@id': PERSON_ID }; if (p.modified) webpage.lastReviewed = p.modified.slice(0, 10); }
   graph.push(webpage, imageNode(p.heroImage, url), breadcrumbNode(url, crumbs));
 
   if (SERVICE_KINDS.has(p.kind)) {
-    const city = p.citySvc ? p.citySvc.city.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()) : null;
     graph.push({
       '@type': 'Service', '@id': url + '#service', name: plain(p.h1), url, description: p.description,
-      provider: { '@id': LB_ID }, serviceType: plain(p.hero.eyebrow || p.h1),
-      areaServed: city ? { '@type': 'City', name: `${city}, SC` } : p.kind === 'city' && / in (.+?), SC$/.test(plain(p.h1)) ? { '@type': 'City', name: plain(p.h1).replace(/^.* in /, '') } : p.kind === 'nationwide' ? { '@type': 'Country', name: 'United States' } : { '@type': 'AdministrativeArea', name: 'CSRA and South Carolina Midlands' },
+      provider: { '@id': LB_ID }, serviceType: serviceType(p), areaServed: areaServed(p),
       mainEntityOfPage: { '@id': url + '#webpage' },
     });
   }

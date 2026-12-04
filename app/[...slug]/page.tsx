@@ -163,7 +163,7 @@ export default async function Route({ params }: { params: Promise<{ slug: string
       <Hero p={p} crumbs={crumbs} aside={p.bannerVideo || (p.banner && p.banner.length) ? 'none' : p.kind === 'pest' || p.kind === 'hub-blog' || p.kind === 'hub-pests' ? 'form' : 'auto'} />
       <div className={`wrap page${wide ? ' single' : ''}`}>
         <article className="content">
-          {LONGFORM.has(p.kind) || p.kind === 'pest' ? <Byline modified={p.modified} label={p.kind === 'post' ? 'Written by' : 'Reviewed by'} /> : null}
+          {LONGFORM.has(p.kind) || p.kind === 'pest' ? <Byline modified={p.modified} label="Reviewed by" /> : null}
           {localCall(p) ? <p className="local-call" dangerouslySetInnerHTML={{ __html: localCall(p)! }} /> : null}
           {CROSS_LINKS[p.path] ? <p className="k-xref" dangerouslySetInnerHTML={{ __html: CROSS_LINKS[p.path] }} /> : null}
           <div dangerouslySetInnerHTML={{ __html: body }} />

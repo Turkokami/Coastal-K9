@@ -8,7 +8,13 @@ const SEL = '.video-banner video, .hero-video video, .k-abate-video video';
 
 export default function BannerVideo() {
   useEffect(() => {
-    const vids = Array.from(document.querySelectorAll<HTMLVideoElement>(SEL));
+    const all = Array.from(document.querySelectorAll<HTMLVideoElement>(SEL));
+    if (!all.length) return;
+    // Phones and Save-Data: banner videos show their poster and play only when tapped (the phone files are 3+ MB).
+    const saveData = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData === true;
+    const tapOnly = (v: HTMLVideoElement) => v.closest('.video-banner') !== null && (saveData || (v.classList.contains('vb-m') && window.matchMedia('(max-width: 900px)').matches));
+    all.filter(tapOnly).forEach((v) => { v.controls = true; });
+    const vids = all.filter((v) => !tapOnly(v));
     if (!vids.length) return;
     const play = (v: HTMLVideoElement) => {
       if (v.offsetParent === null || !v.paused) return;
