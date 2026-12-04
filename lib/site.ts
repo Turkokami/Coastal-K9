@@ -22,6 +22,8 @@ export const SITE = {
   // Google reviews: Kim's Coastal K9 Google Maps listing (Nov 26 2026). leaveReviewUrl = Kim's Google Business Profile "Ask for reviews" link (sent Nov 29 2026).
   readReviewsUrl: 'https://maps.app.goo.gl/abhGg5SKBbWFE7726',
   leaveReviewUrl: 'https://g.page/r/CRcfoVO_d_WOEBE/review',
+  // BBB profile is still under the former name (Kim, 4 Dec 2026). A+, accredited since 3/14/2022.
+  bbb: { url: 'https://www.bbb.org/us/sc/windsor/profile/education/urban-canine-pest-and-wildlife-solutions-0743-112922', listedAs: 'UCPaWS' },
   founder: {
     name: 'Kimberly Camera',
     jobTitle: 'Founder & Operations Field Director',
