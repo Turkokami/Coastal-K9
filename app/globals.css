@@ -495,6 +495,6 @@ a.card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); color:
 .hero-services a { color: #fff; text-decoration: underline; text-decoration-color: rgba(255,255,255,.35); text-underline-offset: 3px; }
 .hero-services a:hover { text-decoration-color: currentColor; }
 
-/* Home page program video (Kim, Dec 2026): full player with sound, centered */
-.home-program-video { max-width: 960px; margin: 0 auto; }
-.home-program-video video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: var(--radius); box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+/* Home page: service card with the program video in place of its photo */
+.card-video video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; }
+.card-video .card-b { text-decoration: none; color: var(--ink); }

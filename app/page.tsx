@@ -19,8 +19,8 @@ export const metadata: Metadata = {
 
 // Kim (Dec 2026): the homepage was too busy. It now runs headline + call, services, proof, service area, form.
 // Sections that used to live here (farm steps, detection-before-treatment, nationwide, offshore, blog) have full pages of their own.
-const DIVISIONS = [
-  { href: '/bed-bug-control/', img: 'dog-insp-bb', title: 'K9 Bed Bug Detection', text: 'Certified dogs find live bugs and viable eggs room by room. Discreet, documented and fast.' },
+const DIVISIONS: { href: string; img: string; video?: string; title: string; text: string }[] = [
+  { href: '/bed-bug-control/', img: 'dog-insp-bb', video: 'premier-k9-pest-program', title: 'K9 Bed Bug Detection', text: 'Certified dogs find live bugs and viable eggs room by room. Discreet, documented and fast.' },
   { href: '/rodent-control/', img: 'img-4512', title: 'Rodent Removal & Exclusion', text: 'We clear rats and mice, seal the gaps they use to get in, and check that it held.' },
   { href: '/farm-rodent-control/', img: 'kim-rats-4', title: 'Chicken Coops, Barns & Hobby Farms', text: 'Rodent extermination around coops, feed rooms and hay lofts, without spreading poison where your animals live.' },
   { href: '/home-pest-plan/', img: 'insp5', title: 'Four Seasons Home Plan', text: 'Year-round general pest control for 30+ common household pests, four visits a year. Priced by yard size.' },
@@ -76,7 +76,17 @@ export default function Home() {
             <p>Residential, commercial, multifamily and industrial. A certified detection team confirms what is there and where, before anyone treats.</p>
           </div>
           <div className="cards cards-2">
-            {DIVISIONS.map((d) => (
+            {DIVISIONS.map((d) => d.video ? (
+              // Kim (Dec 2026): the program video replaces the photo on this card. The video sits outside the link so its play controls work.
+              <div key={d.href} className="card card-video">
+                <video src={`/video/${d.video}.mp4`} poster={`/video/${d.video}.jpg`} controls playsInline preload="none" aria-label="Coastal K9 and Pest Solutions Premier K9 Pest Program video" />
+                <Link href={d.href} className="card-b">
+                  <h3>{d.title}</h3>
+                  <p>{d.text}</p>
+                  <span className="card-more">View service →</span>
+                </Link>
+              </div>
+            ) : (
               <Link key={d.href} href={d.href} className="card">
                 <span dangerouslySetInnerHTML={{ __html: imgTag(d.img, '', { sizes: '(max-width: 700px) 100vw, 560px' }) }} />
                 <div className="card-b">
@@ -89,18 +99,6 @@ export default function Home() {
           </div>
           <h3 style={{ marginTop: 34 }}>More services</h3>
           <ul className="chips">{MORE.map((m) => <li key={m.href}><Link href={m.href}>{m.label}</Link></li>)}<li><Link href="/services/">All services →</Link></li></ul>
-        </div>
-      </section>
-
-      <section className="section soft" aria-labelledby="h-program">
-        <div className="wrap">
-          <div className="section-head">
-            <span className="kicker">Watch</span>
-            <h2 id="h-program">The Coastal K9 Premier K9 Pest Program</h2>
-          </div>
-          <div className="home-program-video">
-            <video src="/video/premier-k9-pest-program.mp4" poster="/video/premier-k9-pest-program.jpg" controls playsInline preload="none" aria-label="Coastal K9 and Pest Solutions Premier K9 Pest Program video" />
-          </div>
         </div>
       </section>
 
