@@ -8,6 +8,7 @@ import InspectionForm from './InspectionForm';
 export default function Hero({ p, crumbs, aside = 'auto' }: { p: Page; crumbs: { label: string; href: string }[]; aside?: 'auto' | 'form' | 'image' | 'none' }) {
   const h = p.hero || {};
   const image = p.heroImage && img(p.heroImage) ? p.heroImage : null;
+  const credit = image ? img(image)?.credit : undefined;
   const mode = aside === 'auto' ? (image ? 'image' : 'form') : aside;
   const seen = new Set<string>();
   const ctas = (h.ctas || [])
@@ -37,6 +38,11 @@ export default function Hero({ p, crumbs, aside = 'auto' }: { p: Page; crumbs: {
         {mode === 'image' && image ? (
           <figure className="hero-media" style={{ margin: 0 }}>
             <span dangerouslySetInnerHTML={{ __html: imgTag(image, undefined, { eager: true, sizes: '(max-width: 900px) 100vw, 480px' }) }} />
+            {credit ? (
+              <figcaption className="hero-credit">
+                <a href={credit.href} target="_blank" rel="noopener">{credit.text}</a>, <a href={credit.license} target="_blank" rel="noopener license">{credit.licenseName}</a>
+              </figcaption>
+            ) : null}
           </figure>
         ) : null}
         {mode === 'form' ? <div className="hero-card"><InspectionForm compact={p.kind !== 'contact'} anchor={p.kind === 'contact'} /></div> : null}
