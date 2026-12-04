@@ -46,15 +46,17 @@ export default function Home() {
           <div>
             <h1 className="eyebrow">Bed Bug &amp; Rodent Specialists in Aiken, SC</h1>
             <p className="hero-brand">Coastal K9 <span className="h1-sub h1-spaced">Pest Solutions</span></p>
-            <p className="hero-tag">Beyond Traditional Pest Control.</p>
-            <p className="hero-what">Aiken is a strong family and animal community. People come to stay with their horses and pets for weeks or months at a time, international polo teams train and compete here, and the area is full of hobby farms, cattle ranches and a very active sports community. We plan our pest control around that life.</p>
+            {/* Kim (Dec 2026): visible title leads with the K9 work, then says we do more. */}
+            <p className="hero-tag hero-title">Our dogs find the bed bugs and rodents others miss.</p>
+            <p className="hero-sub">K9 detection is our specialty. We also do rodent removal and full pest control for homes, farms and businesses:</p>
             <ul className="hero-services">
               <li><Link href="/bed-bug-control/">Bed bugs: K9 detection and treatment</Link></li>
-              <li><Link href="/rodent-control/">Rats and mice: removal and exclusion</Link></li>
+              <li><Link href="/rodent-control/">Rodent removal: rats and mice, plus exclusion</Link></li>
               <li><Link href="/home-pest-plan/">General pest control and the Four Seasons Home Plan</Link></li>
               <li><Link href="/commercial-pest-control/">Commercial programs for hotels, food and multifamily</Link></li>
             </ul>
             <p className="hero-farm">We specialize in exterminating rodents from chicken coops, barns and hobby farms.</p>
+            <p className="hero-what">Aiken is a strong family and animal community. People come to stay with their horses and pets for weeks or months at a time, international polo teams train and compete here, and the area is full of hobby farms, cattle ranches and a very active sports community. We plan our pest control around that life.</p>
             <div className="hero-ctas">
               <a className="btn btn-primary btn-lg" href={SITE.phoneHref}>Call or Text {SITE.phone}</a>
             </div>
