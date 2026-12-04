@@ -5,7 +5,6 @@ import { SITE } from '@/lib/site';
 import { pageGraph } from '@/lib/schema';
 import JsonLd from '@/components/JsonLd';
 import InspectionForm from '@/components/InspectionForm';
-import BannerVideo from '@/components/BannerVideo';
 import CredentialLogos from '@/components/CredentialLogos';
 
 const home = getPage('/')!;
@@ -20,7 +19,7 @@ export const metadata: Metadata = {
 // Kim (Dec 2026): the homepage was too busy. It now runs headline + call, services, proof, service area, form.
 // Sections that used to live here (farm steps, detection-before-treatment, nationwide, offshore, blog) have full pages of their own.
 const DIVISIONS: { href: string; img: string; video?: string; poster?: string; title: string; text: string }[] = [
-  { href: '/bed-bug-control/', img: 'dog-insp-bb', video: '/media/video/VID_20260603_143850_under2mb.mp4', poster: '/video/gallery/k9-couch-search.jpg', title: 'K9 Bed Bug Detection', text: 'Certified dogs find live bugs and viable eggs room by room. Discreet, documented and fast.' },
+  { href: '/bed-bug-control/', img: 'dog-insp-bb', title: 'K9 Bed Bug Detection', text: 'Certified dogs find live bugs and viable eggs room by room. Discreet, documented and fast.' },
   { href: '/rodent-control/', img: 'img-4512', title: 'Rodent Removal & Exclusion', text: 'We clear rats and mice, seal the gaps they use to get in, and check that it held.' },
   { href: '/farm-rodent-control/', img: 'kim-rats-4', title: 'Chicken Coops, Barns & Hobby Farms', text: 'Rodent extermination around coops, feed rooms and hay lofts, without spreading poison where your animals live.' },
   { href: '/home-pest-plan/', img: 'insp5', title: 'Four Seasons Home Plan', text: 'Year-round general pest control for 30+ common household pests, four visits a year. Priced by yard size.' },
@@ -62,11 +61,10 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <div className="video-banner vb-home">
-        <video className="vb-d" src="/video/banner-desktop.mp4" poster="/video/banner-poster.jpg" muted loop playsInline preload="none" aria-label="Coastal K9 detection dog searching a hotel room" />
-        <video className="vb-m" src="/video/banner-mobile.mp4" poster="/video/banner-poster.jpg" muted loop playsInline preload="none" aria-label="Coastal K9 detection dog searching a hotel room" />
-        <BannerVideo />
-      </div>
+      {/* Kim (Dec 2026): her golden retriever bed bug search video sits right under the hero. The old hotel-room banner clip is gone. */}
+      <section className="home-top-video" aria-label="Coastal K9 detection dog at work">
+        <video src="/media/video/VID_20260603_143850_under2mb.mp4" poster="/video/gallery/k9-couch-search.jpg" controls playsInline preload="none" aria-label="Golden retriever detection dog searching a couch for bed bugs" />
+      </section>
 
       <section className="section" aria-labelledby="h-div">
         <div className="wrap">
