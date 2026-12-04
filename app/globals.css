@@ -483,3 +483,17 @@ a.card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); color:
 .content table.k-facts tr > :first-child { width: 36%; }
 .content table.k-facts td, .content table.k-facts th { overflow-wrap: break-word; }
 .content table.k-vs tr > :first-child { width: 28%; }
+
+/* Simplified homepage (Dec 2026): four service cards in a 2x2 grid, form at the end */
+@media (min-width: 701px) { .cards.cards-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.home-form { max-width: 760px; }
+.home-form .ifm { background: #fff; border-radius: 18px; padding: 24px; box-shadow: var(--shadow-lg); border-top: 5px solid var(--teal-400); }
+.hero-what { font-size: 1.15rem; color: #fff; margin: 0 0 12px; max-width: 46ch; }
+.hero-services { list-style: none; margin: 0 0 20px; padding: 0; display: grid; gap: 8px; }
+.hero-services li { padding-left: 28px; position: relative; font-weight: 600; }
+.hero-services li::before { content: '✓'; position: absolute; left: 0; top: 0; color: var(--teal-300); font-weight: 800; }
+.hero-services a { color: #fff; text-decoration: underline; text-decoration-color: rgba(255,255,255,.35); text-underline-offset: 3px; }
+.hero-services a:hover { text-decoration-color: currentColor; }
+.aiken-list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.aiken-list li { background: #fff; border-radius: 14px; padding: 18px 20px; border-left: 4px solid var(--teal-400); box-shadow: var(--shadow, 0 2px 10px rgba(0,0,0,.06)); }
+.aiken-list b { display: block; margin-bottom: 6px; font-size: 1.05rem; }
