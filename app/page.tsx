@@ -92,7 +92,22 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section soft" aria-labelledby="h-kim">
+      <section className="section soft" aria-labelledby="h-aiken">
+        <div className="wrap">
+          <div className="section-head">
+            <span className="kicker">Made for Aiken</span>
+            <h2 id="h-aiken">Pest control for Aiken&apos;s families, horses and pets</h2>
+            <p>Aiken is a strong family and animal community. People come to stay with their horses and pets for weeks or months at a time, international polo teams train and compete here, and the area is full of hobby farms, cattle ranches and a very active sports community. Our pest control is planned around that life: we find exactly where the problem is first, treat only where it is needed, and when bait is truly needed, we use it in a targeted way and on a much smaller scale.</p>
+          </div>
+          <ul className="aiken-list">
+            <li><b><Link href="/farm-rodent-control/">Barns, stables, hobby farms and ranches</Link></b>Rats and mice cleared out of feed rooms, tack rooms, hay lofts and chicken coops, with the gaps sealed so they stay out.</li>
+            <li><b><Link href="/bed-bug-control/">Homes and seasonal rentals</Link></b>K9 bed bug inspections for families and visitors who stay for the season, so problems are found before they spread.</li>
+            <li><b><Link href="/home-pest-plan/">Yards where families play</Link></b>Year-round home pest control, plus mosquito, fire ant and mole control, so you can get back outside.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section className="section" aria-labelledby="h-kim">
         <div className="wrap split">
           <div className="k-founder home-founder" dangerouslySetInnerHTML={{ __html: imgTag('founder-portrait', 'Kim Camera, founder of Coastal K9 and Pest Solutions, with a Jack Russell terrier', { sizes: '(max-width: 860px) 80vw, 360px' }) }} />
           <div>
