@@ -6607,12 +6607,14 @@
 "dog-insp-bb"
 ],
 "date": "2026-12-06T20:00:00",
-"modified": "2026-12-06T20:00:00",
+"modified": "2026-12-06T21:00:00",
 "excerpt": "K9 bed bug inspections for Masters Week rental hosts in Aiken and North Augusta: before guests arrive and after they leave, with a bed bug free certificate.",
 "words": 828,
 "noindex": false,
 "fixedScript": false,
-"rewritten": true
+"rewritten": true,
+"bannerVideo": "banner",
+"bannerVideoLabel": "Coastal K9 golden retriever detection dog searching a bedroom, bed and furniture for bed bugs"
 },
 {
 "path": "/farm-rodent-control/",
