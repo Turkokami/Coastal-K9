@@ -11,6 +11,7 @@ export const SITE = {
   tagline: 'Detection Before Treatment. Every Time.',
   phone: '803-226-3155',
   phoneHref: 'tel:+18032263155',
+  smsHref: 'sms:+18032263155',
   email: 'Kim@ck9ps.com',
   address: { street: '320 Wendy Lane', city: 'Windsor', region: 'SC', zip: '29856', country: 'US' },
   hours: [
@@ -79,6 +80,7 @@ const COMMERCIAL = [
   { label: 'Schools & Student Housing', href: '/schools-student-housing-pest-control/' },
   { label: 'HOAs, Golf Courses & Campuses', href: '/hoa-golf-course-goose-management/' },
   { label: 'Offshore Oil Rigs', href: '/offshore-oil-rig-bed-bug-inspections/' },
+  { label: 'Nationwide K9 Rodent Program', href: '/nationwide-k9-rodent-detection/' },
 ];
 
 // Menu is organised by the problem a customer has.

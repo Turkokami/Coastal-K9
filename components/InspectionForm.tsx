@@ -57,7 +57,7 @@ export default function InspectionForm({ compact = false, heading = 'Request an 
       <button className="btn btn-primary btn-lg ifm-submit" type="submit" disabled={state === 'sending'}>
         {state === 'sending' ? 'Sending…' : 'Request My Inspection'}
       </button>
-      <p className="ifm-alt">Prefer to talk? Call or text <a href={SITE.phoneHref}>{SITE.phone}</a> · Mon–Fri 8–6, Sat 8–4</p>
+      <p className="ifm-alt">Prefer to talk? Call <a href={SITE.phoneHref}>{SITE.phone}</a> or <a href={SITE.smsHref}>send us a text</a> · Mon–Fri 8–6, Sat 8–4</p>
       <p role="alert" aria-live="assertive" className="ifm-err">{state === 'error' ? err : ''}</p>
     </form>
   );

@@ -10,7 +10,7 @@ import CredentialLogos from '@/components/CredentialLogos';
 const home = getPage('/')!;
 
 export const metadata: Metadata = {
-  title: { absolute: 'Bed Bug & Rodent Specialists | Aiken SC Exterminator' },
+  title: { absolute: 'Pest Control Aiken SC | Bed Bug & Rodent Specialists' },
   description: "Aiken bed bug and rodent specialists. We exterminate rodents in homes, chicken coops, barns and hobby farms, plus K9 bed bug inspection.",
   alternates: { canonical: '/' },
   openGraph: { url: '/', images: [{ url: '/brand/og-default.jpg' }] },
@@ -25,11 +25,14 @@ const DIVISIONS: { href: string; img: string; video?: string; poster?: string; t
   { href: '/home-pest-plan/', img: 'insp5', title: 'Four Seasons Home Plan', text: 'Year-round general pest control for 30+ common household pests, four visits a year. Priced by yard size.' },
 ];
 
-const MORE = [
-  { href: '/commercial-pest-control/', label: 'Commercial Programs' }, { href: '/bed-bug-treatment/', label: 'Bed Bug Treatment' }, { href: '/rat-mouse-control/', label: 'Mouse Removal & Cleanup' },
-  { href: '/mosquito-control/', label: 'Mosquito Control' }, { href: '/mole-control/', label: 'Mole Control' }, { href: '/fire-ant-control/', label: 'Ant Control' },
-  { href: '/cockroach-control/', label: 'Cockroach Control' }, { href: '/goose-control/', label: 'Canada Goose Management' }, { href: '/bird-exclusion/', label: 'Bird Exclusion' },
-  { href: '/nationwide-k9-rodent-detection/', label: 'Nationwide Rodent Detection' }, { href: '/offshore-oil-rig-bed-bug-inspections/', label: 'Offshore Oil Rig Inspections' },
+// ChatGPT audit (Dec 2026): the "More services" chips split into homes and businesses, same links, no extra sections.
+const MORE_HOME = [
+  { href: '/bed-bug-treatment/', label: 'Bed Bug Treatment' }, { href: '/rat-mouse-control/', label: 'Mouse Removal & Cleanup' }, { href: '/mosquito-control/', label: 'Mosquito Control' },
+  { href: '/mole-control/', label: 'Mole Control' }, { href: '/fire-ant-control/', label: 'Ant Control' }, { href: '/cockroach-control/', label: 'Cockroach Control' },
+];
+const MORE_BIZ = [
+  { href: '/commercial-pest-control/', label: 'Commercial Programs' }, { href: '/nationwide-k9-rodent-detection/', label: 'Nationwide Rodent Detection' },
+  { href: '/goose-control/', label: 'Canada Goose Management' }, { href: '/bird-exclusion/', label: 'Bird Exclusion' }, { href: '/offshore-oil-rig-bed-bug-inspections/', label: 'Offshore Oil Rig Inspections' },
 ];
 
 const AREAS: [string, string][] = [
@@ -96,8 +99,16 @@ export default function Home() {
               </Link>
             ))}
           </div>
-          <h3 style={{ marginTop: 34 }}>More services</h3>
-          <ul className="chips">{MORE.map((m) => <li key={m.href}><Link href={m.href}>{m.label}</Link></li>)}<li><Link href="/services/">All services →</Link></li></ul>
+          <div className="more-split">
+            <div>
+              <h3>More services for homes</h3>
+              <ul className="chips">{MORE_HOME.map((m) => <li key={m.href}><Link href={m.href}>{m.label}</Link></li>)}</ul>
+            </div>
+            <div>
+              <h3>For businesses &amp; nationwide</h3>
+              <ul className="chips">{MORE_BIZ.map((m) => <li key={m.href}><Link href={m.href}>{m.label}</Link></li>)}<li><Link href="/services/">All services →</Link></li></ul>
+            </div>
+          </div>
         </div>
       </section>
 
