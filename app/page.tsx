@@ -11,7 +11,7 @@ const home = getPage('/')!;
 
 export const metadata: Metadata = {
   title: { absolute: 'Pest Control Aiken SC | Bed Bug & Rodent Specialists' },
-  description: "Aiken bed bug and rodent specialists. We exterminate rodents in homes, chicken coops, barns and hobby farms, plus K9 bed bug inspection.",
+  description: "Pest control in Aiken, SC from bed bug and rodent specialists: K9 bed bug inspections, rodent removal for homes, barns and coops, and the Four Seasons Home Plan.",
   alternates: { canonical: '/' },
   openGraph: { url: '/', images: [{ url: '/brand/og-default.jpg' }] },
 };
@@ -119,7 +119,7 @@ export default function Home() {
             <span className="kicker">Our founder</span>
             <h2 id="h-kim">Meet Kim Camera, Founder of Coastal K9 and Pest Solutions</h2>
             <p>Kim Camera is a retired FEMA K9 handler who served with Tennessee Task Force 1, with 28+ years handling working dogs. Her dream was a pest control company that could stop large rodent infestations quickly, without relying on rodenticide. When bait is truly needed, we use it in a targeted way and on a much smaller scale.</p>
-            <p>Winner of the 2026 NPMA Impact Award and the 2026 Heart of the Industry Award from Women in Pest Control.</p>
+            <p>Winner of the 2026 NPMA Impact Award for Women in Pest Management and the 2026 Heart of the Industry Award from Women in Pest Control.</p>
             <div className="hero-ctas"><a className="btn btn-teal" href={SITE.readReviewsUrl} target="_blank" rel="noopener">Read Our Reviews</a><Link className="btn btn-light" href="/about/">About us</Link></div>
           </div>
         </div>
