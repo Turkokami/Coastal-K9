@@ -10,6 +10,12 @@ export default function ClientEnhance() {
     const nc = document.getElementById('navcheck') as HTMLInputElement | null; if (nc) nc.checked = false;
     const onClick = (e: MouseEvent) => {
       const t = e.target as HTMLElement;
+      // Lead tracking (ChatGPT audit, Dec 2026): count call and text taps in Google Tag Manager next to form leads.
+      const contact = t.closest('a[href^="tel:"], a[href^="sms:"]') as HTMLAnchorElement | null;
+      if (contact) {
+        const isText = contact.getAttribute('href')!.startsWith('sms:');
+        (window as any).dataLayer?.push({ event: isText ? 'text_click' : 'phone_click', contact_method: isText ? 'text' : 'call', link_location: contact.closest('.mobilebar') ? 'mobile_bar' : contact.closest('.site-header') ? 'header' : contact.closest('.ifm') ? 'form' : contact.closest('.site-footer') ? 'footer' : 'page', page_path: window.location.pathname });
+      }
       // YouTube facade
       const yt = t.closest('.k-yt') as HTMLElement | null;
       if (yt && !yt.querySelector('iframe')) {

@@ -10,7 +10,8 @@ export default function Header() {
           <span><b>{SITE.rating.value}★</b> on Google · Family-owned · Windsor, SC</span>
           <span className="topbar-r">
             <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
-            <a href={SITE.phoneHref}>Call or text {SITE.phone}</a>
+            <a href={SITE.phoneHref}>Call {SITE.phone}</a>
+            <a href={SITE.smsHref}>Text us</a>
           </span>
         </div>
       </div>

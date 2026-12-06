@@ -10,8 +10,8 @@ import CredentialLogos from '@/components/CredentialLogos';
 const home = getPage('/')!;
 
 export const metadata: Metadata = {
-  title: { absolute: 'Bed Bug & Rodent Specialists | Aiken SC Exterminator' },
-  description: "Aiken bed bug and rodent specialists. We exterminate rodents in homes, chicken coops, barns and hobby farms, plus K9 bed bug inspection.",
+  title: { absolute: 'Pest Control Aiken SC | Bed Bug & Rodent Specialists' },
+  description: "Pest control in Aiken, SC from bed bug and rodent specialists: K9 bed bug inspections, rodent removal for homes, barns and coops, and the Four Seasons Home Plan.",
   alternates: { canonical: '/' },
   openGraph: { url: '/', images: [{ url: '/brand/og-default.jpg' }] },
 };
@@ -25,11 +25,14 @@ const DIVISIONS: { href: string; img: string; video?: string; poster?: string; t
   { href: '/home-pest-plan/', img: 'insp5', title: 'Four Seasons Home Plan', text: 'Year-round general pest control for 30+ common household pests, four visits a year. Priced by yard size.' },
 ];
 
-const MORE = [
-  { href: '/commercial-pest-control/', label: 'Commercial Programs' }, { href: '/bed-bug-treatment/', label: 'Bed Bug Treatment' }, { href: '/rat-mouse-control/', label: 'Mouse Removal & Cleanup' },
-  { href: '/mosquito-control/', label: 'Mosquito Control' }, { href: '/mole-control/', label: 'Mole Control' }, { href: '/fire-ant-control/', label: 'Ant Control' },
-  { href: '/cockroach-control/', label: 'Cockroach Control' }, { href: '/goose-control/', label: 'Canada Goose Management' }, { href: '/bird-exclusion/', label: 'Bird Exclusion' },
-  { href: '/nationwide-k9-rodent-detection/', label: 'Nationwide Rodent Detection' }, { href: '/offshore-oil-rig-bed-bug-inspections/', label: 'Offshore Oil Rig Inspections' },
+// ChatGPT audit (Dec 2026): the "More services" chips split into homes and businesses, same links, no extra sections.
+const MORE_HOME = [
+  { href: '/bed-bug-treatment/', label: 'Bed Bug Treatment' }, { href: '/rat-mouse-control/', label: 'Mouse Removal & Cleanup' }, { href: '/mosquito-control/', label: 'Mosquito Control' },
+  { href: '/mole-control/', label: 'Mole Control' }, { href: '/fire-ant-control/', label: 'Ant Control' }, { href: '/cockroach-control/', label: 'Cockroach Control' },
+];
+const MORE_BIZ = [
+  { href: '/commercial-pest-control/', label: 'Commercial Programs' }, { href: '/nationwide-k9-rodent-detection/', label: 'Nationwide Rodent Detection' },
+  { href: '/goose-control/', label: 'Canada Goose Management' }, { href: '/bird-exclusion/', label: 'Bird Exclusion' }, { href: '/offshore-oil-rig-bed-bug-inspections/', label: 'Offshore Oil Rig Inspections' },
 ];
 
 const AREAS: [string, string][] = [
@@ -44,7 +47,7 @@ export default function Home() {
       <section className="hero">
         <div className="wrap hero-in noimg">
           <div>
-            <h1 className="eyebrow">Bed Bug &amp; Rodent Specialists in Aiken, SC</h1>
+            <h1 className="eyebrow">Pest Control Aiken SC | Bed Bug &amp; Rodent Specialists</h1>
             <p className="hero-brand">Coastal K9 <span className="h1-sub h1-spaced">Pest Solutions</span></p>
             <p className="hero-tag">Beyond Traditional Pest Control.</p>
             <p className="hero-what">Aiken is a strong family and animal community. People come to stay with their horses and pets for weeks or months at a time, international polo teams train and compete here, and the area is full of hobby farms, cattle ranches and a very active sports community. We plan our pest control around that life.</p>
@@ -96,8 +99,16 @@ export default function Home() {
               </Link>
             ))}
           </div>
-          <h3 style={{ marginTop: 34 }}>More services</h3>
-          <ul className="chips">{MORE.map((m) => <li key={m.href}><Link href={m.href}>{m.label}</Link></li>)}<li><Link href="/services/">All services →</Link></li></ul>
+          <div className="more-split">
+            <div>
+              <h3>More services for homes</h3>
+              <ul className="chips">{MORE_HOME.map((m) => <li key={m.href}><Link href={m.href}>{m.label}</Link></li>)}</ul>
+            </div>
+            <div>
+              <h3>For businesses &amp; nationwide</h3>
+              <ul className="chips">{MORE_BIZ.map((m) => <li key={m.href}><Link href={m.href}>{m.label}</Link></li>)}<li><Link href="/services/">All services →</Link></li></ul>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -108,7 +119,7 @@ export default function Home() {
             <span className="kicker">Our founder</span>
             <h2 id="h-kim">Meet Kim Camera, Founder of Coastal K9 and Pest Solutions</h2>
             <p>Kim Camera is a retired FEMA K9 handler who served with Tennessee Task Force 1, with 28+ years handling working dogs. Her dream was a pest control company that could stop large rodent infestations quickly, without relying on rodenticide. When bait is truly needed, we use it in a targeted way and on a much smaller scale.</p>
-            <p>Winner of the 2026 NPMA Impact Award and the 2026 Heart of the Industry Award from Women in Pest Control.</p>
+            <p>Winner of the 2026 NPMA Impact Award for Women in Pest Management and the 2026 Heart of the Industry Award from Women in Pest Control.</p>
             <div className="hero-ctas"><a className="btn btn-teal" href={SITE.readReviewsUrl} target="_blank" rel="noopener">Read Our Reviews</a><Link className="btn btn-light" href="/about/">About us</Link></div>
           </div>
         </div>
