@@ -6508,6 +6508,105 @@
 "rewritten": true
 },
 {
+"path": "/masters-rental-bed-bug-inspection/",
+"slug": "masters-rental-bed-bug-inspection",
+"wpType": "service",
+"kind": "service",
+"title": "Masters Rental Bed Bug Inspection | Aiken & N. Augusta",
+"description": "Renting your home for Masters Week 2027? Certified K9 bed bug checks before guests arrive and after they leave, with a written report. 803-226-3155.",
+"h1": "Masters Week Rental Bed Bug Checks",
+"hero": {
+"eyebrow": "Masters Week 2027 · Short-Term Rental Hosts",
+"h1": "Masters Week Rental Bed Bug Checks",
+"lead": "Renting your home out for the Masters, April 5 to 11, 2027? A certified detection dog checks it before your guests arrive and again after they leave, with a written report each time.",
+"meta": "<strong>Call <a href=\"tel:8032263155\">803-226-3155</a></strong> · Family-owned · Windsor, SC",
+"badges": [
+"Before and after guests",
+"Written report",
+"Certified K9 teams"
+],
+"ctas": [
+{
+"label": "Call 803-226-3155",
+"href": "tel:8032263155"
+},
+{
+"label": "Book a Check",
+"href": "/contact/#inspection"
+}
+]
+},
+"heroImage": "dog-insp-bb",
+"body": "<div class=\"k-intro\"><p><strong>Quick answer:</strong> if you're renting your home out for Masters Week 2027 (April 5 to 11), we can check it for bed bugs with a certified detection dog twice: once before your guests arrive and once right after they check out. You get a dated, written report after each visit, so you know the house was clear when you handed it over, and you know right away if anything came in with a guest.</p></div>\n<h2 id=\"why-masters-hosts\">Why Masters hosts book a bed bug check</h2>\n<p>Masters Week fills homes all over Aiken, North Augusta and Graniteville with guests from around the world. Bed bugs travel in luggage, and a single guest can bring them in without knowing. Most hosts only find out weeks later, when the family moves back in and starts waking up with bites.</p>\n<p>By then it is hard to say where they came from. A check before and after the rental week answers that question while it still matters, and while the guest's booking is fresh.</p>\n<h2 id=\"the-two-checks\">The two checks</h2>\n<ul>\n<li><strong>Before your guests arrive.</strong> A K9 sweep of the bedrooms, living areas and furniture in the days before check-in. If the dog alerts, the handler confirms what was found and you have time to deal with it before guests arrive.</li>\n<li><strong>After your guests leave.</strong> A second sweep as soon as you can get us in after check-out, before you move back in or take the next booking. If anything came in with a guest, you find out now, not in May.</li>\n</ul>\n<p>Each visit ends with a written report: the date, the rooms checked, and what the dog and handler found. Keep it with your rental records.</p>\n<h2 id=\"why-a-dog\">Why a dog instead of a look-around</h2>\n<p>A trained detection dog finds live bed bugs and eggs by scent, including in mattress seams, headboards, couches and wall gaps that a visual check misses. Early on, when there are only a few bugs, you usually can't see them at all. Our dogs are certified (CPDA and ICRWDA), and the program is run by founder Kim Camera, a retired FEMA K9 handler. Read more about <a href=\"/bed-bug-control/\">how our K9 bed bug inspections work</a>.</p>\n<h2 id=\"if-the-dog-alerts\">If the dog alerts</h2>\n<p>The handler confirms every alert before it goes in the report. If bed bugs are there, we explain your options, including <a href=\"/bed-bug-treatment/\">our bed bug treatment</a>, and when the home can be used again. Finding them before guests arrive, or the day they leave, keeps the problem small.</p>\n<h2 id=\"pricing\">Pricing and booking</h2>\n<p>K9 inspections are a paid service. The price depends on the size of the home and how many bedrooms we check, and we give it to you when you book. Book your before-guests check early so you have time to act if the dog finds anything. Call or text <a href=\"tel:8032263155\">803-226-3155</a>.</p>\n<h2 id=\"where\">Where we do Masters rental checks</h2>\n<p>Homes in <a href=\"/pest-control-aiken-south-carolina/\">Aiken</a>, <a href=\"/pest-control-north-augusta-sc/\">North Augusta</a>, <a href=\"/pest-control-graniteville-sc/\">Graniteville</a>, <a href=\"/pest-control-beech-island-sc/\">Beech Island</a>, <a href=\"/pest-control-warrenville-sc/\">Warrenville</a>, <a href=\"/pest-control-jackson-sc/\">Jackson</a>, <a href=\"/pest-control-edgefield-sc/\">Edgefield</a> and nearby South Carolina towns. Hotels and inns can see our <a href=\"/hotels-hospitality-pest-control/\">hospitality program</a>.</p>\n<h2 id=\"get-ready\">How to get the house ready</h2>\n<ul>\n<li>Make the beds as you would for guests. You don't need to strip them.</li>\n<li>Leave closets and under-bed storage reachable.</li>\n<li>Put pets in one room or take them out during the visit.</li>\n<li>Turn off strong fans and air purifiers in the rooms being checked.</li>\n</ul>",
+"faqs": [
+{
+"q": "When should I book the before-guests check?",
+"a": "<p>A few days to a week before check-in is ideal. That leaves time to act if the dog finds anything. Call or text 803-226-3155 to book.</p>"
+},
+{
+"q": "How soon after check-out should the second check be?",
+"a": "<p>As soon as you can get us in, and before you move back in or take another booking. The sooner it happens, the clearer it is when anything came in.</p>"
+},
+{
+"q": "How much does it cost?",
+"a": "<p>K9 inspections are a paid service. The price depends on the size of the home and how many rooms we check. We give you the price when you book. Call or text 803-226-3155.</p>"
+},
+{
+"q": "Do I need to do a lot of prep?",
+"a": "<p>No. Make the beds as you would for guests, leave closets reachable and put pets away during the visit.</p>"
+},
+{
+"q": "What if the dog finds bed bugs?",
+"a": "<p>The handler confirms the alert and shows you what was found. We then talk through treatment and timing, so the problem is handled before guests arrive or before you move back in.</p>"
+},
+{
+"q": "Can you check a rental that’s used all year, not just for the Masters?",
+"a": "<p>Yes. Many short-term rental hosts book a check between busy weekends or a few times a year. Ask us about a schedule that fits your bookings.</p>"
+}
+],
+"toc": [
+{
+"id": "why-masters-hosts",
+"text": "Why Masters hosts book a bed bug check"
+},
+{
+"id": "the-two-checks",
+"text": "The two checks"
+},
+{
+"id": "why-a-dog",
+"text": "Why a dog instead of a look-around"
+},
+{
+"id": "if-the-dog-alerts",
+"text": "If the dog alerts"
+},
+{
+"id": "pricing",
+"text": "Pricing and booking"
+},
+{
+"id": "where",
+"text": "Where we do Masters rental checks"
+},
+{
+"id": "get-ready",
+"text": "How to get the house ready"
+}
+],
+"citations": [],
+"images": [
+"dog-insp-bb"
+],
+"date": "2026-12-06T20:00:00",
+"modified": "2026-12-06T20:00:00",
+"excerpt": "K9 bed bug checks for Masters Week rental hosts in Aiken and North Augusta: before guests arrive and after they leave.",
+"words": 558,
+"noindex": false,
+"fixedScript": false,
+"rewritten": true
+},
+{
 "path": "/farm-rodent-control/",
 "slug": "farm-rodent-control",
 "wpType": "service",
@@ -15050,13 +15149,13 @@
 "h1": "Thank You!"
 },
 "heroImage": "img-4510",
-"body": "<div class=\"k-card\"><div class=\"k-check\"><span aria-hidden=\"true\" class=\"k-ic\" data-icon=\"check\"></span></div><p>We’ve received your message and a member of our team will be in touch shortly. Need us sooner? Give us a call.</p><a class=\"k-btn\" href=\"tel:8032263155\">Call 803-226-3155</a></div><div class=\"k-steps\"><div class=\"k-step\"><span aria-hidden=\"true\" class=\"k-ic\" data-icon=\"phone-volume\"></span><h3>We’ll reach out</h3><p>Our family-owned team follows up quickly to confirm details.</p></div><div class=\"k-step\"><span aria-hidden=\"true\" class=\"k-ic\" data-icon=\"calendar-check\"></span><h3>Schedule your visit</h3><p>We’ll find a same-week time that works for you.</p></div><div class=\"k-step\"><span aria-hidden=\"true\" class=\"k-ic\" data-icon=\"dog\"></span><h3>Certified service</h3><p>Targeted treatment and certified K9 detection.</p></div></div><div class=\"k-links\"><a href=\"/services/\">Our Services</a><a href=\"/service-areas/\">Service Areas</a><a href=\"/coastal-k9-blog/\">Blog</a></div>",
+"body": "<div class=\"k-card\"><div class=\"k-check\"><span aria-hidden=\"true\" class=\"k-ic\" data-icon=\"check\"></span></div><p>We’ve got your request. We’ll call you back, usually the same business day, and we’ve emailed you a copy with our number. Need us sooner? Call or text.</p><div class=\"k-btns\"><a class=\"k-btn\" href=\"tel:8032263155\">Call 803-226-3155</a><a class=\"k-btn\" href=\"sms:+18032263155?&body=Hi%20Coastal%20K9%2C%20I%20just%20sent%20a%20request%20on%20your%20website.%20Here%27s%20a%20photo%20of%20what%20I%27m%20seeing%3A\">Text us a photo</a></div></div><h2 id=\"what-happens-next\">What happens next</h2><div class=\"k-steps\"><div class=\"k-step\"><span class=\"k-step-num\">1</span><h3>Send us a photo</h3><p>Droppings, bites, a bug on a sheet, holes in the yard or chewed feed bags: a photo by text tells us what to bring and saves time on the call.</p></div><div class=\"k-step\"><span class=\"k-step-num\">2</span><h3>We call you back</h3><p>A member of our family-owned team calls to ask a few questions, confirm the address and explain how the visit works and what it costs.</p></div><div class=\"k-step\"><span class=\"k-step-num\">3</span><h3>We schedule your visit</h3><p>We find a time that suits you, often the same week. Charleston and Greenville visits are booked ahead.</p></div></div><div class=\"k-rel\"><a href=\"/services/\">Our Services</a><a href=\"/pest-control-coupons/\">Offers &amp; Coupons</a><a href=\"/service-areas/\">Service Areas</a><a href=\"/coastal-k9-blog/\">Blog</a></div>",
 "faqs": [],
 "toc": [],
 "citations": [],
 "images": [],
 "date": "2021-08-23T22:52:15",
-"modified": "2026-07-22T01:14:18",
+"modified": "2026-12-06T20:00:00",
 "excerpt": "Thank you, you will be contacted soon by our technician to resolve your pest control needs",
 "words": 61,
 "noindex": true,
