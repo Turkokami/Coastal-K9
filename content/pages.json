@@ -15064,6 +15064,33 @@
 "rewritten": false
 },
 {
+"path": "/privacy-policy/",
+"slug": "privacy-policy",
+"wpType": "page",
+"kind": "legal",
+"title": "Privacy Policy",
+"description": "How Coastal K9 and Pest Solutions collects and uses information on ck9ps.com, including inspection requests, cookies, analytics and the Meta Pixel.",
+"h1": "Privacy Policy",
+"hero": {
+"eyebrow": "Coastal K9 and Pest Solutions",
+"h1": "Privacy Policy",
+"lead": "What we collect on ck9ps.com, how we use it, and your choices."
+},
+"heroImage": null,
+"body": "<p><strong>Effective December 6, 2026.</strong> This page explains what information Coastal K9 and Pest Solutions (“we”) collects through ck9ps.com, how we use it, and the choices you have.</p>\n<h2 id=\"what-we-collect\">Information you give us</h2>\n<p>When you send an inspection request, we receive what you type into the form: your name, phone number, email, city, property type, the service you need, and, if you add them, your address and a description of the problem. We also note which page you sent it from. The request is emailed to our office through our email provider so a specialist can call you back.</p>\n<p>If you call, text or email us, we receive your phone number or email address and whatever you tell us.</p>\n<h2 id=\"how-we-use-it\">How we use it</h2>\n<ul><li>To contact you about your request, schedule service and follow up on work we do for you.</li><li>To keep records of the service we provide.</li><li>To understand which pages and ads bring people to us, so we can improve the site and our advertising.</li></ul>\n<p>We do not sell your personal information.</p>\n<h2 id=\"cookies\">Cookies, analytics and advertising tools</h2>\n<p>Like most websites, ck9ps.com uses tools that collect information about your visit, such as the pages you view, the device and browser you use, and how you arrived at the site. Some of these tools use cookies or similar technology.</p>\n<ul><li><strong>Google Tag Manager and Google Analytics</strong> help us see how visitors use the site.</li><li><strong>Vercel Web Analytics and Speed Insights</strong> measure visits and page speed without cookies.</li><li><strong>Meta Pixel</strong> (Facebook and Instagram) tells us when someone views a page or sends an inspection request after seeing one of our ads. Meta may use this information to show our ads to people who are likely to be interested and to measure how our ads perform. We do not send Meta the details you type into the form.</li><li><strong>YouTube</strong> videos on the site use YouTube’s privacy-enhanced mode and load only when you press play.</li></ul>\n<p>These companies handle the information they collect under their own privacy policies: <a href=\"https://policies.google.com/privacy\" rel=\"noopener\" target=\"_blank\">Google</a>, <a href=\"https://www.facebook.com/privacy/policy/\" rel=\"noopener\" target=\"_blank\">Meta</a> and <a href=\"https://vercel.com/legal/privacy-policy\" rel=\"noopener\" target=\"_blank\">Vercel</a>.</p>\n<h2 id=\"choices\">Your choices</h2>\n<ul><li>You can block or delete cookies in your browser settings.</li><li>You can control the ads Meta shows you in your <a href=\"https://www.facebook.com/adpreferences/\" rel=\"noopener\" target=\"_blank\">Facebook ad preferences</a>, and Google ads in <a href=\"https://myadcenter.google.com/\" rel=\"noopener\" target=\"_blank\">My Ad Center</a>.</li><li>You can opt out of interest-based ads from many companies at <a href=\"https://optout.aboutads.info/\" rel=\"noopener\" target=\"_blank\">optout.aboutads.info</a>.</li><li>You can ask us to see, correct or delete the information you sent us by contacting us below.</li></ul>\n<h2 id=\"children\">Children</h2>\n<p>This site is meant for adults arranging pest control services. We do not knowingly collect information from children under 13.</p>\n<h2 id=\"changes\">Changes to this policy</h2>\n<p>If we change this policy, we will post the new version on this page with a new effective date.</p>\n<h2 id=\"contact\">Contact us</h2>\n<p>Coastal K9 and Pest Solutions<br>320 Wendy Lane, Windsor, SC 29856<br>Phone: <a href=\"tel:+18032263155\">803-226-3155</a><br>Email: <a href=\"mailto:Kim@ck9ps.com\">Kim@ck9ps.com</a></p>",
+"faqs": [],
+"toc": [],
+"citations": [],
+"images": [],
+"date": "2026-12-06T12:00:00",
+"modified": "2026-12-06T12:00:00",
+"excerpt": "How Coastal K9 and Pest Solutions handles information collected on ck9ps.com.",
+"words": 474,
+"noindex": false,
+"fixedScript": false,
+"rewritten": true
+},
+{
 "path": "/the-brazilian-free-tailed-bat-the-fastest-flyer-on-earth-is-probably-living-in-your-attic/",
 "slug": "the-brazilian-free-tailed-bat-the-fastest-flyer-on-earth-is-probably-living-in-your-attic",
 "wpType": "post",

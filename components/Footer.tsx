@@ -37,7 +37,7 @@ export default function Footer() {
         <span>· FEMA US&amp;R-trained handler · Licensed pest control technician</span>
       </div>
       <div className="wrap foot-legal">
-        <span>© {year} {SITE.name}. All rights reserved.</span>
+        <span>© {year} {SITE.name}. All rights reserved. · <Link href="/privacy-policy/">Privacy Policy</Link></span>
         <span>K9 detection, bed bug &amp; rodent control serving Aiken, the CSRA &amp; the SC Midlands — nationwide K9 rodent detection for commercial clients.</span>
       </div>
     </footer>
