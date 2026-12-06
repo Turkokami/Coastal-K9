@@ -11,6 +11,7 @@ import ProofStrip from '@/components/ProofStrip';
 import Masthead from '@/components/Masthead';
 import ClientEnhance from '@/components/ClientEnhance';
 import Analytics from '@/components/Analytics';
+import MetaPixel from '@/components/MetaPixel';
 import { SITE } from '@/lib/site';
 import { Analytics as VercelAnalytics } from '@vercel/analytics/next';
 import { SpeedInsights } from '@vercel/speed-insights/next';
@@ -40,6 +41,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <MobileBar />
         <ClientEnhance />
         <Analytics />
+        <MetaPixel />
         {/* Vercel Web Analytics and Speed Insights: first-party, cookieless. */}
         <VercelAnalytics />
         <SpeedInsights />
