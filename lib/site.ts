@@ -90,6 +90,7 @@ export const NAV: NavItem[] = [
       { label: 'K9 Bed Bug Detection', href: '/bed-bug-control/' },
       { label: 'Bed Bug Treatment', href: '/bed-bug-treatment/' },
       { label: 'Bite & Pest Monitoring', href: '/bite-and-pest-monitoring/' },
+      { label: 'Masters Rental Checks', href: '/masters-rental-bed-bug-inspection/' },
       { label: 'Hotels & Hospitality', href: '/hotels-hospitality-pest-control/' },
       { label: 'Offshore Oil Rigs', href: '/offshore-oil-rig-bed-bug-inspections/' },
     ],

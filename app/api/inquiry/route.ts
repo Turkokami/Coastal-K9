@@ -1,4 +1,6 @@
 import { NextResponse } from 'next/server';
+import { SITE } from '@/lib/site';
+import { channelOf, CLICK_IDS, UTMS, type LeadSource } from '@/lib/leads';
 
 // Sends inspection requests via Resend. Env: RESEND_API_KEY, INQUIRY_TO (default Kim@ck9ps.com),
 // INQUIRY_FROM (a verified Resend sender, e.g. "Coastal K9 Website <inquiries@ck9ps.com>").
@@ -26,13 +28,30 @@ export async function POST(req: Request) {
   const f = {
     name: clean(b.name, 120), phone: clean(b.phone, 40), email: clean(b.email, 160), city: clean(b.city, 120),
     propertyType: clean(b.propertyType, 80), service: clean(b.service, 80), address: clean(b.address, 240),
-    details: String(b.details ?? '').trim().slice(0, 4000), page: clean(b.page, 200),
+    details: String(b.details ?? '').trim().slice(0, 4000), page: clean(b.page, 200), heard: clean(b.heard, 80),
+  };
+  // Where the lead came from (independent deep dive, Dec 2026): recorded by the browser on the visitor's first page.
+  const rawSrc = (b.source && typeof b.source === 'object' ? b.source : {}) as Record<string, unknown>;
+  const src: LeadSource = {};
+  for (const k of ['landing', 'referrer', 'firstSeen', ...CLICK_IDS, ...UTMS] as const) { const v = clean(rawSrc[k], 300); if (v) src[k] = v; }
+  const source = {
+    'found us via': channelOf(src),
+    'they said': f.heard || '(not answered)',
+    'first page they saw': src.landing || '(unknown)',
+    'came from site': src.referrer || '(none)',
+    'first visit': src.firstSeen || '(unknown)',
+    'ad / campaign tags': [...UTMS, ...CLICK_IDS].filter((k) => src[k]).map((k) => `${k}=${src[k]}`).join(' · ') || '(none)',
   };
   if (!f.name || !f.phone || !/^\S+@\S+\.\S+$/.test(f.email) || !f.city) return NextResponse.json({ ok: false, error: 'invalid' }, { status: 400 });
   const key = process.env.RESEND_API_KEY;
   if (!key) return NextResponse.json({ ok: false, error: 'not configured' }, { status: 503 });
   if (overLimit(req)) return NextResponse.json({ ok: false, error: 'Too many requests. Please try again later or call us.' }, { status: 429 });
-  const rows = Object.entries(f).map(([k, v]) => `<tr><td style="padding:4px 10px;color:#555">${k}</td><td style="padding:4px 10px"><b>${esc(v).replace(/\n/g, '<br>')}</b></td></tr>`).join('');
+  const row = ([k, v]: [string, string]) => `<tr><td style="padding:4px 10px;color:#555">${esc(k)}</td><td style="padding:4px 10px"><b>${esc(v).replace(/\n/g, '<br>')}</b></td></tr>`;
+  const { heard: _heard, ...shown } = f;
+  const rows = Object.entries(shown).map(row).join('');
+  const srcRows = Object.entries(source).map(row).join('');
+  // A record of every lead in the server log, so one can be recovered if the email fails.
+  console.log('[lead]', JSON.stringify({ at: new Date().toISOString(), ...f, source }));
   const r = await fetch('https://api.resend.com/emails', {
     method: 'POST',
     headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
@@ -41,9 +60,24 @@ export async function POST(req: Request) {
       to: (process.env.INQUIRY_TO || 'Kim@ck9ps.com').split(',').map((s) => s.trim()),
       reply_to: f.email,
       subject: `Inspection request — ${f.service || 'service'} — ${f.city}`,
-      html: `<h2>New inspection request</h2><table>${rows}</table>`,
+      html: `<h2>New inspection request</h2><table>${rows}</table><h3 style="margin-top:18px">Where this lead came from</h3><table>${srcRows}</table>`,
     }),
   });
-  if (!r.ok) return NextResponse.json({ ok: false, error: 'send failed' }, { status: 502 });
+  if (!r.ok) { console.error('[lead] email failed', r.status); return NextResponse.json({ ok: false, error: 'send failed' }, { status: 502 }); }
+  // Confirmation to the customer. Best effort: a failure here never fails the request.
+  if (process.env.INQUIRY_CONFIRM !== 'off') {
+    const first = esc(f.name.split(' ')[0] || 'there');
+    await fetch('https://api.resend.com/emails', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        from: process.env.INQUIRY_FROM || 'Coastal K9 Website <inquiries@ck9ps.com>',
+        to: [f.email],
+        reply_to: SITE.email,
+        subject: 'We got your request | Coastal K9 and Pest Solutions',
+        html: `<p>Hi ${first},</p><p>Thanks for contacting Coastal K9 and Pest Solutions. We got your request${f.service ? ` for <b>${esc(f.service)}</b>` : ''} and will call you back, usually the same business day.</p><p>Need us sooner? Call or text <a href="${SITE.phoneHref}">${SITE.phone}</a>. Photos help a lot: text us a picture of what you're seeing, or reply to this email with one.</p><p>Hours: Mon–Fri 8–6, Sat 8–4.</p><p>Coastal K9 and Pest Solutions<br>${SITE.address.city}, ${SITE.address.region} · <a href="${SITE.url}">ck9ps.com</a></p>`,
+      }),
+    }).catch(() => null);
+  }
   return NextResponse.json({ ok: true });
 }

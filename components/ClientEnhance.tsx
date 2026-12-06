@@ -1,10 +1,32 @@
 'use client';
 import { useEffect } from 'react';
 import { usePathname } from 'next/navigation';
+import { smsHref, smsBodyFor, SOURCE_KEY, CLICK_IDS, UTMS, type LeadSource } from '@/lib/leads';
+
+// Where the visitor came from, saved on their first page so the lead email can say it (independent deep dive, Dec 2026).
+// First visit wins; a later visit from an ad or campaign link replaces it. Kept 90 days in this browser only.
+function captureSource() {
+  try {
+    const q = new URLSearchParams(window.location.search);
+    const tagged = [...CLICK_IDS, ...UTMS].some((k) => q.get(k));
+    const old: LeadSource = JSON.parse(localStorage.getItem(SOURCE_KEY) || '{}');
+    const fresh = old.firstSeen && Date.now() - Date.parse(old.firstSeen) < 90 * 864e5;
+    if (fresh && !tagged) return;
+    let referrer = document.referrer;
+    try { if (referrer && new URL(referrer).host === window.location.host) referrer = ''; } catch { referrer = ''; }
+    const src: LeadSource = { landing: (window.location.pathname + window.location.search).slice(0, 300), referrer: referrer.slice(0, 300), firstSeen: new Date().toISOString() };
+    for (const k of [...CLICK_IDS, ...UTMS]) { const v = q.get(k); if (v) src[k] = v.slice(0, 200); }
+    localStorage.setItem(SOURCE_KEY, JSON.stringify(src));
+  } catch { /* storage blocked: the lead still sends, just without a source */ }
+}
 // Progressive enhancement only: the site works without JS.
 export default function ClientEnhance() {
   const path = usePathname();
+  useEffect(() => { captureSource(); }, []);
   useEffect(() => {
+    // Text links open with a message already written for this page (deep dive, Dec 2026). Links that carry their own message are left alone.
+    const fillSms = (a: HTMLAnchorElement) => { const h = a.getAttribute('href') || ''; if (h.startsWith('sms:') && (!h.includes('body=') || a.dataset.ck9sms)) { a.setAttribute('href', smsHref(smsBodyFor(window.location.pathname))); a.dataset.ck9sms = '1'; } };
+    document.querySelectorAll<HTMLAnchorElement>('a[href^="sms:"]').forEach(fillSms);
     // close open menus on navigation
     document.querySelectorAll('details.dd[open]').forEach((d) => d.removeAttribute('open'));
     const nc = document.getElementById('navcheck') as HTMLInputElement | null; if (nc) nc.checked = false;
@@ -14,6 +36,7 @@ export default function ClientEnhance() {
       const contact = t.closest('a[href^="tel:"], a[href^="sms:"]') as HTMLAnchorElement | null;
       if (contact) {
         const isText = contact.getAttribute('href')!.startsWith('sms:');
+        if (isText) fillSms(contact);
         (window as any).dataLayer?.push({ event: isText ? 'text_click' : 'phone_click', contact_method: isText ? 'text' : 'call', link_location: contact.closest('.mobilebar') ? 'mobile_bar' : contact.closest('.site-header') ? 'header' : contact.closest('.ifm') ? 'form' : contact.closest('.site-footer') ? 'footer' : 'page', page_path: window.location.pathname });
       }
       // YouTube facade
