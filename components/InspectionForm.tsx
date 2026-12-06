@@ -1,6 +1,7 @@
 'use client';
 import { useState, useId } from 'react';
 import { SITE } from '@/lib/site';
+import { LEAD_FLAG } from './MetaPixel';
 
 const PROPERTY = ['Residential Home', 'Apartment/Condo', 'Hotel/Motel', 'Commercial Property', 'School', 'Healthcare Facility', 'Restaurant', 'Warehouse', 'Food Processing / Agriculture', 'Other'];
 const PROPERTY_COMMERCIAL = ['Commercial Property', 'Food Processing / Agriculture', 'Warehouse', 'Restaurant', 'Hotel/Motel', 'Healthcare Facility', 'School', 'Apartment Community / Property Management', 'Other'];
@@ -21,6 +22,8 @@ export default function InspectionForm({ compact = false, heading = 'Request an 
       const j = await r.json().catch(() => ({}));
       if (!r.ok || !j.ok) throw new Error(j.error || 'send failed');
       (window as any).dataLayer?.push({ event: 'generate_lead', form: 'inspection' });
+      // the Meta Pixel Lead event fires on /thank-you/ only when this flag is set (see MetaPixel.tsx)
+      try { sessionStorage.setItem(LEAD_FLAG, '1'); } catch { /* storage blocked */ }
       window.location.assign('/thank-you/');
     } catch (ex: any) {
       setState('error');
