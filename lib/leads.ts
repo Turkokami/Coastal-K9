@@ -4,7 +4,7 @@ import { SITE } from '@/lib/site';
 
 /** What a page is about, for the form's preselected service and the prefilled text message. First match wins. */
 const TOPICS: { re: RegExp; service: string; sms: string }[] = [
-  { re: /masters/, service: 'Masters Rental Bed Bug Check', sms: 'Masters rental bed bug check' },
+  { re: /masters/, service: 'Masters Rental Bed Bug Inspection', sms: 'Masters rental bed bug inspection' },
   { re: /bed-?bug|bite-and-pest|hotel|offshore/, service: 'Bed Bug Detection', sms: 'bed bug' },
   { re: /farm-rodent|chicken|coop|(^|[/-])barns?([/-]|$)/, service: 'Chicken Coop / Barn Rodents', sms: 'chicken coop and barn rodent' },
   { re: /smoke-testing/, service: 'Rodent Smoke Testing', sms: 'rodent smoke testing' },
