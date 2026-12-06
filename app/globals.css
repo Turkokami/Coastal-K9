@@ -519,4 +519,4 @@ a.card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); color:
 .k-cert-sign span { border-top: 1px solid #1d1a16; padding-top: 4px; text-align: left; }
 .k-cert-fine { margin: 8px auto 0; max-width: 52ch; font-size: .76rem; color: #6b645b; }
 .k-cert-fig figcaption { text-align: center; font-size: .85rem; color: var(--muted); margin-top: 8px; }
-@media (max-width: 480px) { .k-cert-grid { grid-template-columns: minmax(0, 1fr); gap: 0; } .k-cert-grid dd { margin-bottom: 6px; } }
+@media (max-width: 480px) { .k-cert { padding-top: 46px; } .k-cert-grid { grid-template-columns: minmax(0, 1fr); gap: 0; } .k-cert-grid dd { margin-bottom: 6px; } }
