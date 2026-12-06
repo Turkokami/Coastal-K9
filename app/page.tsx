@@ -47,7 +47,7 @@ export default function Home() {
       <section className="hero">
         <div className="wrap hero-in noimg">
           <div>
-            <h1 className="eyebrow">Bed Bug &amp; Rodent Specialists in Aiken, SC</h1>
+            <h1 className="eyebrow">Pest Control Aiken SC | Bed Bug &amp; Rodent Specialists</h1>
             <p className="hero-brand">Coastal K9 <span className="h1-sub h1-spaced">Pest Solutions</span></p>
             <p className="hero-tag">Beyond Traditional Pest Control.</p>
             <p className="hero-what">Aiken is a strong family and animal community. People come to stay with their horses and pets for weeks or months at a time, international polo teams train and compete here, and the area is full of hobby farms, cattle ranches and a very active sports community. We plan our pest control around that life.</p>
