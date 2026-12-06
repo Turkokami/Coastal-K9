@@ -27,7 +27,7 @@ const DIVISIONS: { href: string; img: string; video?: string; poster?: string; t
 
 // ChatGPT audit (Dec 2026): the "More services" chips split into homes and businesses, same links, no extra sections.
 const MORE_HOME = [
-  { href: '/bed-bug-treatment/', label: 'Bed Bug Treatment' }, { href: '/masters-rental-bed-bug-inspection/', label: 'Masters Rental Checks' }, { href: '/rat-mouse-control/', label: 'Mouse Removal & Cleanup' }, { href: '/mosquito-control/', label: 'Mosquito Control' },
+  { href: '/bed-bug-treatment/', label: 'Bed Bug Treatment' }, { href: '/masters-rental-bed-bug-inspection/', label: 'Masters Rental Inspections' }, { href: '/rat-mouse-control/', label: 'Mouse Removal & Cleanup' }, { href: '/mosquito-control/', label: 'Mosquito Control' },
   { href: '/mole-control/', label: 'Mole Control' }, { href: '/fire-ant-control/', label: 'Ant Control' }, { href: '/cockroach-control/', label: 'Cockroach Control' },
 ];
 const MORE_BIZ = [
