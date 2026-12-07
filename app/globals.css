@@ -521,3 +521,10 @@ a.card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); color:
 .k-cert-fine { margin: 8px auto 0; max-width: 52ch; font-size: .76rem; color: #6b645b; }
 .k-cert-fig figcaption { text-align: center; font-size: .85rem; color: var(--muted); margin-top: 8px; }
 @media (max-width: 480px) { .k-cert { padding-top: 46px; } .k-cert-grid { grid-template-columns: minmax(0, 1fr); gap: 0; } .k-cert-grid dd { margin-bottom: 6px; } }
+
+/* Homepage title block (Kim, 7 Dec 2026) */
+.hero-brand-2 { display: block; }
+.hero h1.hero-h1 { font-size: clamp(1.4rem, 2.6vw, 1.9rem); line-height: 1.25; color: #fff; margin: 0 0 12px; letter-spacing: 0; }
+.hero-trust { font-size: 1.05rem; color: #ddd3c1; margin: 0 0 20px; max-width: 60ch; }
+.hero-farm-after { margin: 22px 0 12px; }
+.hero-aiken { font-size: 1rem; color: #ddd3c1; }
