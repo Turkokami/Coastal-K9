@@ -47,20 +47,18 @@ export default function Home() {
       <section className="hero">
         <div className="wrap hero-in noimg">
           <div>
-            <h1 className="eyebrow">Pest control in Aiken, SC: bed bug and rodent specialists</h1>
-            <p className="hero-brand">Coastal K9 <span className="h1-sub h1-spaced">and Pest Solutions</span></p>
+            {/* Kim (7 Dec 2026): title block from her suggested layout, brand written in full. */}
+            <p className="hero-brand">Coastal K9<span className="hero-brand-2">and Pest Solutions</span></p>
+            <h1 className="hero-h1">Pest Control, Bed Bug &amp; Rodent Specialists in Aiken, SC</h1>
             <p className="hero-tag">Beyond Traditional Pest Control.</p>
-            <p className="hero-what">Aiken is a strong family and animal community. People come to stay with their horses and pets for weeks or months at a time, international polo teams train and compete here, and the area is full of hobby farms, cattle ranches and a very active sports community. We plan our pest control around that life.</p>
-            <ul className="hero-services">
-              <li><Link href="/bed-bug-control/">Bed bugs: K9 detection and treatment</Link></li>
-              <li><Link href="/rodent-control/">Rats and mice: removal and exclusion</Link></li>
-              <li><Link href="/home-pest-plan/">General pest control and the Four Seasons Home Plan</Link></li>
-              <li><Link href="/commercial-pest-control/">Commercial programs for hotels, food and multifamily</Link></li>
-            </ul>
-            <p className="hero-farm">We specialize in exterminating rodents from chicken coops, barns and hobby farms.</p>
+            <p className="hero-what">Full-service residential and commercial pest control, certified K9 bed bug inspections, rodent removal and Canada goose management.</p>
+            <p className="hero-trust">Locally owned. Licensed and insured. Serving Aiken, the CSRA and surrounding communities, with nationwide commercial rodent mitigation.</p>
             <div className="hero-ctas">
               <a className="btn btn-primary btn-lg" href={SITE.phoneHref}>Call or Text {SITE.phone}</a>
+              <a className="btn btn-outline-light btn-lg" href="#inspection">Request an Inspection</a>
             </div>
+            <p className="hero-farm hero-farm-after">We specialize in exterminating rodents from chicken coops, barns and hobby farms.</p>
+            <p className="hero-what hero-aiken">Aiken is a strong family and animal community. People come to stay with their horses and pets for weeks or months at a time, international polo teams train and compete here, and the area is full of hobby farms, cattle ranches and a very active sports community. We plan our pest control around that life.</p>
           </div>
         </div>
       </section>
