@@ -39,8 +39,8 @@ export function smsHref(body: string) {
 export function smsBodyFor(path: string) {
   const t = topicFor(path);
   return t
-    ? `Hi Coastal K9, I'm texting from your ${t.sms} page. Here's a photo of what I'm seeing:`
-    : `Hi Coastal K9, I found you on your website. Here's a photo of what I'm seeing:`;
+    ? `Hi Coastal K9 and Pest Solutions, I'm texting from your ${t.sms} page. Here's a photo of what I'm seeing:`
+    : `Hi Coastal K9 and Pest Solutions, I found you on your website. Here's a photo of what I'm seeing:`;
 }
 
 export const SOURCE_KEY = 'ck9_src';

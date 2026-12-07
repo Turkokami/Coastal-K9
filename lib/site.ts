@@ -2,11 +2,11 @@
 export const SITE = {
   url: 'https://ck9ps.com',
   name: 'Coastal K9 and Pest Solutions',
-  shortName: 'Coastal K9',
+  shortName: 'Coastal K9 and Pest Solutions',
   legalName: 'Coastal K9 and Pest Solutions',
   // Former name (rebrand). Shown in the footer, the About page and /ucpaws/, and as schema alternateName.
-  formerName: 'Urban Canine Pest & Wildlife Solutions (UCPaWS)',
-  alternateNames: ['Urban Canine Pest & Wildlife Solutions', 'Urban Canine Pest and Wildlife Solutions', 'UCPaWS'],
+  formerName: 'UCPaWS',
+  alternateNames: ['UCPaWS'],
   renamePath: '/ucpaws/',
   tagline: 'Detection Before Treatment. Every Time.',
   phone: '803-226-3155',
@@ -15,12 +15,12 @@ export const SITE = {
   email: 'Kim@ck9ps.com',
   address: { street: '320 Wendy Lane', city: 'Windsor', region: 'SC', zip: '29856', country: 'US' },
   hours: [
-    { label: 'Mon–Fri', value: '8:00 AM – 6:00 PM', days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '08:00', closes: '18:00' },
+    { label: 'Monday–Friday', value: '8:00 AM – 6:00 PM', days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '08:00', closes: '18:00' },
     { label: 'Saturday', value: '8:00 AM – 4:00 PM', days: ['Saturday'], opens: '08:00', closes: '16:00' },
     { label: 'Sunday', value: 'Closed', days: [], opens: '', closes: '' },
   ],
   rating: { value: '5.0', count: '22+' },
-  // Google reviews: Kim's Coastal K9 Google Maps listing (Nov 26 2026). leaveReviewUrl = Kim's Google Business Profile "Ask for reviews" link (sent Nov 29 2026).
+  // Google reviews: Kim's Coastal K9 and Pest Solutions Google Maps listing (Nov 26 2026). leaveReviewUrl = Kim's Google Business Profile "Ask for reviews" link (sent Nov 29 2026).
   readReviewsUrl: 'https://maps.app.goo.gl/abhGg5SKBbWFE7726',
   leaveReviewUrl: 'https://g.page/r/CRcfoVO_d_WOEBE/review',
   // BBB profile is still under the former name (Kim, 4 Dec 2026). A+, accredited since 3/14/2022.
