@@ -48,7 +48,7 @@ export default function Home() {
         <div className="wrap hero-in noimg">
           <div>
             {/* Kim (7 Dec 2026): title block from her suggested layout, brand written in full. */}
-            <p className="hero-brand">Coastal K9<span className="hero-brand-2">and Pest Solutions</span></p>
+            <p className="hero-brand">Coastal K9 <span className="hero-brand-2">and Pest Solutions</span></p>
             <h1 className="hero-h1">Pest Control, Bed Bug &amp; Rodent Specialists in Aiken, SC</h1>
             <p className="hero-tag">Beyond Traditional Pest Control.</p>
             <p className="hero-what">Full-service residential and commercial pest control, certified K9 bed bug inspections, rodent removal and Canada goose management.</p>
