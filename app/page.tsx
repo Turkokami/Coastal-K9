@@ -11,7 +11,7 @@ const home = getPage('/')!;
 
 export const metadata: Metadata = {
   title: { absolute: 'Pest Control Aiken SC | Bed Bug & Rodent Specialists | Coastal K9' },
-  description: "Pest control in Aiken, SC from bed bug and rodent specialists: K9 bed bug inspections, rodent removal for homes, barns and coops, and the Four Seasons Home Plan.",
+  description: "Pest control in Aiken, SC from bed bug and rodent specialists: K9 bed bug inspections, rodent removal for homes, barns and coops, and a Four Seasons Home Plan.",
   alternates: { canonical: '/' },
   openGraph: { url: '/', images: [{ url: '/brand/og-default.jpg' }] },
 };
@@ -22,7 +22,7 @@ const DIVISIONS: { href: string; img: string; video?: string; poster?: string; t
   { href: '/bed-bug-control/', img: 'dog-insp-bb', video: '/video/banner-desktop.mp4', poster: '/video/banner-poster.jpg', title: 'K9 Bed Bug Detection', text: 'Certified dogs find live bugs and viable eggs room by room. Discreet, documented and fast.' },
   { href: '/rodent-control/', img: 'img-4512', title: 'Rodent Removal & Exclusion', text: 'We clear rats and mice, seal the gaps they use to get in, and check that it held.' },
   { href: '/farm-rodent-control/', img: 'kim-rats-4', title: 'Chicken Coops, Barns & Hobby Farms', text: 'Rodent extermination around coops, feed rooms and hay lofts, without spreading poison where your animals live.' },
-  { href: '/home-pest-plan/', img: 'a-bright-sunny-suburban-residential-scene-a-wide-under2mb', title: 'Four Seasons Home Plan', text: 'Year-round general pest control for 30+ common household pests, four visits a year. Priced by yard size.' },
+  { href: '/home-pest-plan/', img: 'img-8828', title: 'Four Seasons Home Plan', text: 'Year-round general pest control for 30+ common household pests, four visits a year. Priced by yard size.' },
 ];
 
 // ChatGPT audit (Dec 2026): the "More services" chips split into homes and businesses, same links, no extra sections.

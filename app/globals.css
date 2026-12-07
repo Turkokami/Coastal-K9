@@ -46,6 +46,7 @@ a, button, summary, input, select, textarea { touch-action: manipulation; }
 .topbar-in { display: flex; justify-content: space-between; gap: 16px; padding-top: 6px; padding-bottom: 6px; }
 .topbar a { color: #f2ebdd; text-decoration: none; margin-left: 18px; }
 .topbar b { color: var(--teal-400); } /* #e8743f on #171410: passes WCAG AA (Keystone audit, Dec 2026) */
+.topbar a.tb-rating { margin-left: 0; color: inherit; } .topbar a.tb-rating:hover { text-decoration: underline; } /* rating links to Google reviews (fix-first review, Dec 2026) */
 .nav-row { display: flex; align-items: center; gap: 18px; min-height: 76px; }
 .brand { flex: none; display: block; }
 .brand img { width: 200px; height: auto; }
