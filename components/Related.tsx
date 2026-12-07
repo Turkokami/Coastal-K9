@@ -21,7 +21,7 @@ export function CardGrid({ pages, more = 'Read more', withImage = true }: { page
           {withImage && cardImg(r) ? <span dangerouslySetInnerHTML={{ __html: imgTag(cardImg(r)!, '', { sizes: '(max-width: 700px) 100vw, 300px' }) }} /> : null}
           <div className="card-b">
             <h3>{cardTitle(r)}</h3>
-            <p>{(r.description || r.excerpt).slice(0, 150)}{(r.description || r.excerpt).length > 150 ? '…' : ''}</p>
+            <p>{clip(r.description || r.excerpt)}</p>
             <span className="card-more">{more} →</span>
           </div>
         </Link>
@@ -40,4 +40,16 @@ export default function Related({ title, pages }: { title: string; pages: Page[]
       </div>
     </section>
   );
+}
+
+// Card blurbs: cut at a word (or sentence) boundary, never mid-word or partway through the business name.
+function clip(t: string, max = 150): string {
+  if (t.length <= max) return t;
+  const cut = t.slice(0, max);
+  const dot = cut.lastIndexOf('. ');
+  if (dot >= 80) return cut.slice(0, dot + 1);
+  let out = cut.slice(0, cut.lastIndexOf(' '));
+  const name = out.lastIndexOf('Coastal K9');
+  if (name !== -1 && !out.slice(name).startsWith('Coastal K9 and Pest Solutions')) out = out.slice(0, name);
+  return out.replace(/,?\s*(and\s+)?when to call$/i, '').replace(/[\s,:;—–-]+$/, '').replace(/\s+(and|or|the|a|an|to|of|for|with|when)$/i, '') + '…';
 }

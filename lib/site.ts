@@ -15,7 +15,7 @@ export const SITE = {
   email: 'Kim@ck9ps.com',
   address: { street: '320 Wendy Lane', city: 'Windsor', region: 'SC', zip: '29856', country: 'US' },
   hours: [
-    { label: 'Mon–Fri', value: '8:00 AM – 6:00 PM', days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '08:00', closes: '18:00' },
+    { label: 'Monday–Friday', value: '8:00 AM – 6:00 PM', days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '08:00', closes: '18:00' },
     { label: 'Saturday', value: '8:00 AM – 4:00 PM', days: ['Saturday'], opens: '08:00', closes: '16:00' },
     { label: 'Sunday', value: 'Closed', days: [], opens: '', closes: '' },
   ],
