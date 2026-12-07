@@ -79,7 +79,7 @@ export function renderBody(html: string): string {
   out = out.replace(/<img(?![^>]*loading=)([^>]*)>/g, '<img loading="lazy" decoding="async"$1>');
   // YouTube iframes -> click-to-load facade (no third-party JS until the visitor asks)
   out = out.replace(/<iframe[^>]*src="https:\/\/www\.youtube(?:-nocookie)?\.com\/embed\/([\w-]{11})[^"]*"[^>]*>\s*<\/iframe>/g,
-    (_m, id) => `<figure class="k-ytfig"><div class="k-yt" data-yt="${id}" data-title="${VIDEO_TITLES[id] ?? 'Coastal K9 video'}"><button type="button" aria-label="Play video: ${VIDEO_TITLES[id] ?? 'Coastal K9 video'}"><img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="k-yt-play" aria-hidden="true"></span></button></div><figcaption>${VIDEO_TITLES[id] ?? 'Coastal K9 video'}</figcaption></figure>`);
+    (_m, id) => `<figure class="k-ytfig"><div class="k-yt" data-yt="${id}" data-title="${VIDEO_TITLES[id] ?? 'Coastal K9 and Pest Solutions video'}"><button type="button" aria-label="Play video: ${VIDEO_TITLES[id] ?? 'Coastal K9 and Pest Solutions video'}"><img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="k-yt-play" aria-hidden="true"></span></button></div><figcaption>${VIDEO_TITLES[id] ?? 'Coastal K9 and Pest Solutions video'}</figcaption></figure>`);
   // other iframes (maps) – lazy
   out = out.replace(/<iframe(?![^>]*loading=)/g, '<iframe loading="lazy"');
   // icons
@@ -100,8 +100,8 @@ export function renderBody(html: string): string {
 
 // Generic, topic-relevant titles for the YouTube embeds (no published titles were available).
 const VIDEO_TITLES: Record<string, string> = {
-  x5htvQ2lEtE: 'K9 detection in action', LGmStZNv2dA: 'Revolutionizing pest control with dogs: Kim Camera', U0opRCsZjPQ: 'Inside a Coastal K9 inspection',
-  rXHDCYilQBQ: 'Pest Perspectives podcast: detection dogs for bed bugs, rodents and wildlife', H0NAGMj7Ir4: 'Behind the scenes at Coastal K9',
+  x5htvQ2lEtE: 'K9 detection in action', LGmStZNv2dA: 'Revolutionizing pest control with dogs: Kim Camera', U0opRCsZjPQ: 'Inside a Coastal K9 and Pest Solutions inspection',
+  rXHDCYilQBQ: 'Pest Perspectives podcast: detection dogs for bed bugs, rodents and wildlife', H0NAGMj7Ir4: 'Behind the scenes at Coastal K9 and Pest Solutions',
 };
 export function icon(name: string) {
   const d = ICONS[name] ?? ICONS['paw'];
@@ -172,7 +172,7 @@ export function related(p: Page, n = 6): Page[] {
 
 export const shortTitle = (p: Page) => plain(p.h1 || p.title).replace(/\s*[—–|].*$/, '');
 
-const BRAND = ' | Coastal K9';
+const BRAND = ' | Coastal K9 and Pest Solutions';
 const TITLE_OVERRIDES: Record<string, string> = {
   // Keyword pass (Kim, 30 Nov 2026): use the phrases people search, e.g. removal and inspection.
   '/rodent-control/': 'Rodent Removal & Exclusion Specialists, Aiken SC',

@@ -10,7 +10,7 @@ import CredentialLogos from '@/components/CredentialLogos';
 const home = getPage('/')!;
 
 export const metadata: Metadata = {
-  title: { absolute: 'Pest Control Aiken SC | Bed Bug & Rodent Specialists | Coastal K9' },
+  title: { absolute: 'Pest Control Aiken SC | Bed Bug & Rodent Specialists | Coastal K9 and Pest Solutions' },
   description: "Pest control in Aiken, SC from bed bug and rodent specialists: K9 bed bug inspections, rodent removal for homes, barns and coops, and a Four Seasons Home Plan.",
   alternates: { canonical: '/' },
   openGraph: { url: '/', images: [{ url: '/brand/og-default.jpg' }] },
@@ -48,7 +48,7 @@ export default function Home() {
         <div className="wrap hero-in noimg">
           <div>
             <h1 className="eyebrow">Pest control in Aiken, SC: bed bug and rodent specialists</h1>
-            <p className="hero-brand">Coastal K9 <span className="h1-sub h1-spaced">and Pest Solutions</span></p>
+            <p className="hero-brand">Coastal K9 and Pest Solutions <span className="h1-sub h1-spaced">and Pest Solutions</span></p>
             <p className="hero-tag">Beyond Traditional Pest Control.</p>
             <p className="hero-what">Aiken is a strong family and animal community. People come to stay with their horses and pets for weeks or months at a time, international polo teams train and compete here, and the area is full of hobby farms, cattle ranches and a very active sports community. We plan our pest control around that life.</p>
             <ul className="hero-services">
@@ -67,7 +67,7 @@ export default function Home() {
 
       {/* Kim (Dec 2026): the facility video (also on About) sits right under the hero. */}
       <section className="home-top-video" aria-label="Our facility">
-        <video src="/video/premier-k9-pest-program.mp4" poster="/video/premier-k9-pest-program.jpg" controls playsInline preload="none" aria-label="The Coastal K9 Premier K9 Pest Program: our 12-acre facility in Windsor, SC" />
+        <video src="/video/premier-k9-pest-program.mp4" poster="/video/premier-k9-pest-program.jpg" controls playsInline preload="none" aria-label="The Coastal K9 and Pest Solutions Premier K9 Pest Program: our 12-acre facility in Windsor, SC" />
       </section>
 
       <section className="section" aria-labelledby="h-div">
@@ -81,7 +81,7 @@ export default function Home() {
             {DIVISIONS.map((d) => d.video ? (
               // Kim (Dec 2026): the original hotel-room dog search video replaces the photo on this card. The video sits outside the link so its play controls work.
               <div key={d.href} className="card card-video">
-                <video src={d.video} poster={d.poster} controls playsInline preload="none" aria-label="Coastal K9 detection dog searching a hotel room for bed bugs" />
+                <video src={d.video} poster={d.poster} controls playsInline preload="none" aria-label="Coastal K9 and Pest Solutions detection dog searching a hotel room for bed bugs" />
                 <Link href={d.href} className="card-b">
                   <h3>{d.title}</h3>
                   <p>{d.text}</p>

@@ -2,7 +2,7 @@
 export const SITE = {
   url: 'https://ck9ps.com',
   name: 'Coastal K9 and Pest Solutions',
-  shortName: 'Coastal K9',
+  shortName: 'Coastal K9 and Pest Solutions',
   legalName: 'Coastal K9 and Pest Solutions',
   // Former name (rebrand). Shown in the footer, the About page and /ucpaws/, and as schema alternateName.
   formerName: 'Urban Canine Pest & Wildlife Solutions (UCPaWS)',
@@ -20,7 +20,7 @@ export const SITE = {
     { label: 'Sunday', value: 'Closed', days: [], opens: '', closes: '' },
   ],
   rating: { value: '5.0', count: '22+' },
-  // Google reviews: Kim's Coastal K9 Google Maps listing (Nov 26 2026). leaveReviewUrl = Kim's Google Business Profile "Ask for reviews" link (sent Nov 29 2026).
+  // Google reviews: Kim's Coastal K9 and Pest Solutions Google Maps listing (Nov 26 2026). leaveReviewUrl = Kim's Google Business Profile "Ask for reviews" link (sent Nov 29 2026).
   readReviewsUrl: 'https://maps.app.goo.gl/abhGg5SKBbWFE7726',
   leaveReviewUrl: 'https://g.page/r/CRcfoVO_d_WOEBE/review',
   // BBB profile is still under the former name (Kim, 4 Dec 2026). A+, accredited since 3/14/2022.
