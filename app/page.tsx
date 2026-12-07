@@ -10,7 +10,7 @@ import CredentialLogos from '@/components/CredentialLogos';
 const home = getPage('/')!;
 
 export const metadata: Metadata = {
-  title: { absolute: 'Pest Control Aiken SC | Bed Bug & Rodent Specialists' },
+  title: { absolute: 'Pest Control Aiken SC | Bed Bug & Rodent Specialists | Coastal K9' },
   description: "Pest control in Aiken, SC from bed bug and rodent specialists: K9 bed bug inspections, rodent removal for homes, barns and coops, and the Four Seasons Home Plan.",
   alternates: { canonical: '/' },
   openGraph: { url: '/', images: [{ url: '/brand/og-default.jpg' }] },
@@ -22,13 +22,13 @@ const DIVISIONS: { href: string; img: string; video?: string; poster?: string; t
   { href: '/bed-bug-control/', img: 'dog-insp-bb', video: '/video/banner-desktop.mp4', poster: '/video/banner-poster.jpg', title: 'K9 Bed Bug Detection', text: 'Certified dogs find live bugs and viable eggs room by room. Discreet, documented and fast.' },
   { href: '/rodent-control/', img: 'img-4512', title: 'Rodent Removal & Exclusion', text: 'We clear rats and mice, seal the gaps they use to get in, and check that it held.' },
   { href: '/farm-rodent-control/', img: 'kim-rats-4', title: 'Chicken Coops, Barns & Hobby Farms', text: 'Rodent extermination around coops, feed rooms and hay lofts, without spreading poison where your animals live.' },
-  { href: '/home-pest-plan/', img: 'insp5', title: 'Four Seasons Home Plan', text: 'Year-round general pest control for 30+ common household pests, four visits a year. Priced by yard size.' },
+  { href: '/home-pest-plan/', img: 'a-bright-sunny-suburban-residential-scene-a-wide-under2mb', title: 'Four Seasons Home Plan', text: 'Year-round general pest control for 30+ common household pests, four visits a year. Priced by yard size.' },
 ];
 
 // ChatGPT audit (Dec 2026): the "More services" chips split into homes and businesses, same links, no extra sections.
 const MORE_HOME = [
-  { href: '/bed-bug-treatment/', label: 'Bed Bug Treatment' }, { href: '/masters-rental-bed-bug-inspection/', label: 'Masters Rental Inspections' }, { href: '/rat-mouse-control/', label: 'Mouse Removal & Cleanup' }, { href: '/mosquito-control/', label: 'Mosquito Control' },
-  { href: '/mole-control/', label: 'Mole Control' }, { href: '/fire-ant-control/', label: 'Ant Control' }, { href: '/cockroach-control/', label: 'Cockroach Control' },
+  { href: '/bed-bug-treatment/', label: 'Bed Bug Treatment' }, { href: '/tournament-week-rental-bed-bug-inspection/', label: 'Tournament Week Rentals' }, { href: '/rat-mouse-control/', label: 'Mouse Removal & Cleanup' }, { href: '/mosquito-control/', label: 'Mosquito Control' },
+  { href: '/mole-control/', label: 'Mole Control' }, { href: '/fire-ant-control/', label: 'Fire Ant Control' }, { href: '/cockroach-control/', label: 'Cockroach Control' },
 ];
 const MORE_BIZ = [
   { href: '/commercial-pest-control/', label: 'Commercial Programs' }, { href: '/nationwide-k9-rodent-detection/', label: 'Nationwide Rodent Detection' },
@@ -47,8 +47,8 @@ export default function Home() {
       <section className="hero">
         <div className="wrap hero-in noimg">
           <div>
-            <h1 className="eyebrow">Pest Control Aiken SC | Bed Bug &amp; Rodent Specialists</h1>
-            <p className="hero-brand">Coastal K9 <span className="h1-sub h1-spaced">Pest Solutions</span></p>
+            <h1 className="eyebrow">Pest control in Aiken, SC: bed bug and rodent specialists</h1>
+            <p className="hero-brand">Coastal K9 <span className="h1-sub h1-spaced">and Pest Solutions</span></p>
             <p className="hero-tag">Beyond Traditional Pest Control.</p>
             <p className="hero-what">Aiken is a strong family and animal community. People come to stay with their horses and pets for weeks or months at a time, international polo teams train and compete here, and the area is full of hobby farms, cattle ranches and a very active sports community. We plan our pest control around that life.</p>
             <ul className="hero-services">
