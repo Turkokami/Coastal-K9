@@ -5,8 +5,8 @@ export const SITE = {
   shortName: 'Coastal K9 and Pest Solutions',
   legalName: 'Coastal K9 and Pest Solutions',
   // Former name (rebrand). Shown in the footer, the About page and /ucpaws/, and as schema alternateName.
-  formerName: 'Urban Canine Pest & Wildlife Solutions (UCPaWS)',
-  alternateNames: ['Urban Canine Pest & Wildlife Solutions', 'Urban Canine Pest and Wildlife Solutions', 'UCPaWS'],
+  formerName: 'UCPaWS',
+  alternateNames: ['UCPaWS'],
   renamePath: '/ucpaws/',
   tagline: 'Detection Before Treatment. Every Time.',
   phone: '803-226-3155',
