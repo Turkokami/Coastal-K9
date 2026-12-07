@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { SITE } from '@/lib/site';
-import { channelOf, CLICK_IDS, UTMS, type LeadSource } from '@/lib/leads';
+import { channelOf, CLICK_IDS, UTMS, SERVICES, type LeadSource } from '@/lib/leads';
 
 // Sends inspection requests via Resend. Env: RESEND_API_KEY, INQUIRY_TO (default Kim@ck9ps.com),
 // INQUIRY_FROM (a verified Resend sender, e.g. "Coastal K9 Website <inquiries@ck9ps.com>").
@@ -50,8 +50,9 @@ export async function POST(req: Request) {
   const { heard: _heard, ...shown } = f;
   const rows = Object.entries(shown).map(row).join('');
   const srcRows = Object.entries(source).map(row).join('');
-  // A record of every lead in the server log, so one can be recovered if the email fails.
-  console.log('[lead]', JSON.stringify({ at: new Date().toISOString(), ...f, source }));
+  // Log only when and where a lead came from, never the customer's details (fix-first review, Dec 2026).
+  // The email to Kim is the record of the lead itself.
+  console.log('[lead]', JSON.stringify({ at: new Date().toISOString(), via: source['found us via'], page: f.page, service: SERVICES.includes(f.service) ? f.service : '' }));
   const r = await fetch('https://api.resend.com/emails', {
     method: 'POST',
     headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
@@ -65,8 +66,13 @@ export async function POST(req: Request) {
   });
   if (!r.ok) { console.error('[lead] email failed', r.status); return NextResponse.json({ ok: false, error: 'send failed' }, { status: 502 }); }
   // Confirmation to the customer. Best effort: a failure here never fails the request.
-  if (process.env.INQUIRY_CONFIRM !== 'off') {
-    const first = esc(f.name.split(' ')[0] || 'there');
+  // Bot check: a person takes more than a few seconds to fill the form. Scripts that post straight to this
+  // address (no time sent) or fill it instantly still reach Kim, but get no confirmation email.
+  const human = Number(b.t) >= 4000;
+  if (process.env.INQUIRY_CONFIRM !== 'off' && human) {
+    // Nothing the visitor typed is repeated in this email, so the form can't be used to send someone else
+    // a message in our name. Only a service picked from our own list is named (fix-first review, Dec 2026).
+    const svc = SERVICES.includes(f.service) ? f.service : '';
     await fetch('https://api.resend.com/emails', {
       method: 'POST',
       headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
@@ -75,7 +81,7 @@ export async function POST(req: Request) {
         to: [f.email],
         reply_to: SITE.email,
         subject: 'We got your request | Coastal K9 and Pest Solutions',
-        html: `<p>Hi ${first},</p><p>Thanks for contacting Coastal K9 and Pest Solutions. We got your request${f.service ? ` for <b>${esc(f.service)}</b>` : ''} and will call you back, usually the same business day.</p><p>Need us sooner? Call or text <a href="${SITE.phoneHref}">${SITE.phone}</a>. Photos help a lot: text us a picture of what you're seeing, or reply to this email with one.</p><p>Hours: Mon–Fri 8–6, Sat 8–4.</p><p>Coastal K9 and Pest Solutions<br>${SITE.address.city}, ${SITE.address.region} · <a href="${SITE.url}">ck9ps.com</a></p>`,
+        html: `<p>Hello,</p><p>Thanks for contacting Coastal K9 and Pest Solutions. We got your request${svc ? ` for <b>${esc(svc)}</b>` : ''} and will call you back, usually the same business day.</p><p>Need us sooner? Call or text <a href="${SITE.phoneHref}">${SITE.phone}</a>. Photos help a lot: text us a picture of what you're seeing, or reply to this email with one.</p><p>Hours: Mon–Fri 8–6, Sat 8–4.</p><p>Coastal K9 and Pest Solutions<br>${SITE.address.city}, ${SITE.address.region} · <a href="${SITE.url}">ck9ps.com</a></p>`,
       }),
     }).catch(() => null);
   }

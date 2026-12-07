@@ -2,12 +2,10 @@
 import { useState, useId, useEffect } from 'react';
 import { usePathname } from 'next/navigation';
 import { SITE } from '@/lib/site';
-import { topicFor, smsHref, SOURCE_KEY, type LeadSource } from '@/lib/leads';
+import { topicFor, smsHref, SOURCE_KEY, SERVICES as SERVICE, type LeadSource } from '@/lib/leads';
 
 const PROPERTY = ['Residential Home', 'Apartment/Condo', 'Short-Term Rental', 'Farm, Barn or Coop', 'Hotel/Motel', 'Commercial Property', 'School', 'Healthcare Facility', 'Restaurant', 'Warehouse', 'Food Processing / Agriculture', 'Pest Control Company (Partner)', 'Other'];
 const PROPERTY_COMMERCIAL = ['Commercial Property', 'Food Processing / Agriculture', 'Warehouse', 'Restaurant', 'Hotel/Motel', 'Healthcare Facility', 'School', 'Apartment Community / Property Management', 'Farm, Barn or Coop', 'Pest Control Company (Partner)', 'Other'];
-// Every service with its own page is listed (independent deep dive, Dec 2026). The page's own service is preselected.
-const SERVICE = ['Bed Bug Detection', 'Bed Bug Treatment', 'Masters Rental Bed Bug Inspection', 'Rodent Removal & Exclusion', 'Rodent Detection', 'Chicken Coop / Barn Rodents', 'Mouse Removal & Cleanup', 'Rodent Smoke Testing', 'Four Seasons Home Plan', 'General Pest Control', 'Fire Ant Control', 'Mole Control', 'Mosquito & Tick Control', 'Spider Control', 'Cockroach Control', 'Ant Control', 'Fly Control', 'Goose Management', 'Bird Exclusion', 'Nationwide Rodent Program', 'Pest Company Partnership', 'Multiple Services'];
 const HEARD = ['Google search', 'Google Maps', 'Facebook', 'Instagram', 'Friend, family or neighbor', 'Nextdoor', 'Saw your truck or a sign', 'Another pest company referred me', 'ChatGPT or another AI assistant', 'BBB', 'Returning customer', 'Other'];
 
 function readSource(): LeadSource {
@@ -21,6 +19,7 @@ export default function InspectionForm({ compact = false, heading = 'Request an 
   const [err, setErr] = useState('');
   const [fallback, setFallback] = useState('');
   const [service, setService] = useState('');
+  const [shownAt] = useState(() => Date.now());
   useEffect(() => { const t = topicFor(path); if (t && SERVICE.includes(t.service)) setService((s) => s || t.service); }, [path]);
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
@@ -29,7 +28,7 @@ export default function InspectionForm({ compact = false, heading = 'Request an 
     const data = Object.fromEntries(new FormData(form).entries()) as Record<string, string>;
     setState('sending'); setErr('');
     try {
-      const r = await fetch('/api/inquiry/', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...data, page: window.location.pathname, source: readSource() }) });
+      const r = await fetch('/api/inquiry/', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...data, page: window.location.pathname, source: readSource(), t: Date.now() - shownAt }) });
       const j = await r.json().catch(() => ({}));
       if (!r.ok || !j.ok) throw new Error(j.error || 'send failed');
       (window as any).dataLayer?.push({ event: 'generate_lead', form: 'inspection' });

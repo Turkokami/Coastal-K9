@@ -12,7 +12,7 @@ export type Hero = {
 };
 export type Page = {
   path: string; slug: string; wpType: string; kind: string; title: string; description: string;
-  h1: string; hero: Hero; heroImage: string | null; banner?: string[]; bannerVideo?: string; bannerVideoLabel?: string; bannerVideoCaption?: string; bannerPhoto?: string; heroVideo?: string; heroVideoLabel?: string; body: string; faqs: { q: string; a: string }[];
+  h1: string; hero: Hero; heroImage: string | null; banner?: string[]; bannerVideo?: string; bannerAfterHero?: boolean; bannerVideoLabel?: string; bannerVideoCaption?: string; bannerPhoto?: string; heroVideo?: string; heroVideoLabel?: string; body: string; faqs: { q: string; a: string }[];
   toc: { id: string; text: string }[]; citations: { name: string; url: string }[]; images: string[];
   date: string; modified: string; excerpt: string; words: number; noindex: boolean;
   citySvc?: { service: string; city: string };
@@ -141,10 +141,16 @@ export const PEST_GROUPS: { label: string; slugs: string[] }[] = [
   { label: 'Invasive species — not native to South Carolina', slugs: ['red-imported-fire-ant', 'asian-tiger-mosquito', 'european-starling', 'house-sparrow', 'pigeon', 'german-cockroach', 'american-cockroach', 'norway-rat', 'roof-rat', 'house-mouse', 'argentine-ant', 'pavement-ant', 'ghost-ant', 'crazy-ant', 'smokybrown-cockroach', 'oriental-cockroach', 'brown-banded-cockroach', 'asian-cockroach', 'european-hornet', 'brown-widow-spider', 'joro-spider', 'asian-longhorned-tick', 'oriental-rat-flea'] },
 ];
 
+// Hand-picked related pages where the automatic pick doesn't fit (fix-first review, Dec 2026).
+const RELATED_PICKS: Record<string, string[]> = {
+  '/tournament-week-rental-bed-bug-inspection/': ['/bed-bug-control/', '/bed-bug-treatment/', '/hotels-hospitality-pest-control/', '/k9-bed-bug-detection-aiken-sc/', '/k9-bed-bug-detection-north-augusta-sc/'],
+};
+
 export function related(p: Page, n = 6): Page[] {
   const pool = (k: string) => PAGES.filter((x) => x.kind === k && x.path !== p.path);
   let list: Page[] = [];
-  if (p.kind === 'city-service' && p.citySvc) {
+  if (RELATED_PICKS[p.path]) list = RELATED_PICKS[p.path].map((x) => PAGES.find((y) => y.path === x)).filter((x): x is Page => !!x);
+  else if (p.kind === 'city-service' && p.citySvc) {
     list = [
       ...PAGES.filter((x) => x.citySvc?.city === p.citySvc!.city && x.path !== p.path),
       ...PAGES.filter((x) => x.citySvc?.service === p.citySvc!.service && x.path !== p.path),

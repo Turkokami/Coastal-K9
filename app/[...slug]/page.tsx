@@ -145,9 +145,8 @@ export default async function Route({ params }: { params: Promise<{ slug: string
 
   const wide = ['hub-blog', 'hub-areas', 'hub-services', 'hub-pests', 'gallery', 'videos', 'awards', 'press', 'coupons', 'about'].includes(p.kind);
 
-  return (
-    <>
-      {p.bannerVideo ? (
+  // On some pages the headline and Call button come first and the video sits under them (fix-first review, Dec 2026: phones).
+  const banner = p.bannerVideo ? (
         <div className={`video-banner${p.bannerPhoto && img(p.bannerPhoto) ? ' vb-split' : ''}`}>
           <video className="vb-d" src={`/video/${p.bannerVideo}-desktop.mp4`} poster={`/video/${p.bannerVideo}-poster.jpg`} muted loop playsInline preload="none" aria-label={p.bannerVideoLabel || ''} />
           <video className="vb-m" src={`/video/${p.bannerVideo}-mobile.mp4`} poster={`/video/${p.bannerVideo}-poster.jpg`} muted loop playsInline preload="none" aria-label={p.bannerVideoLabel || ''} />
@@ -159,8 +158,13 @@ export default async function Route({ params }: { params: Promise<{ slug: string
         <div className="photo-banner">
           {p.banner.filter((n) => img(n)).map((n, i) => <span key={n} dangerouslySetInnerHTML={{ __html: imgTag(n, undefined, { eager: i === 0, sizes: '34vw' }) }} />)}
         </div>
-      ) : null}
+      ) : null;
+
+  return (
+    <>
+      {p.bannerAfterHero ? null : banner}
       <Hero p={p} crumbs={crumbs} aside={p.bannerVideo || (p.banner && p.banner.length) ? 'none' : p.kind === 'pest' || p.kind === 'hub-blog' || p.kind === 'hub-pests' ? 'form' : 'auto'} />
+      {p.bannerAfterHero ? banner : null}
       <div className={`wrap page${wide ? ' single' : ''}`}>
         <article className="content">
           {LONGFORM.has(p.kind) || p.kind === 'pest' ? <Byline modified={p.modified} label="Reviewed by" /> : null}

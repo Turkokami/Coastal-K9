@@ -2,9 +2,13 @@
 // Safe to import from client and server code: no Node or browser APIs at module level.
 import { SITE } from '@/lib/site';
 
+// Every service with its own page is listed (independent deep dive, Dec 2026). The page's own service is preselected.
+// The inquiry route only repeats a service back to a customer if it is on this list (fix-first review, Dec 2026).
+export const SERVICES = ['Bed Bug Detection', 'Bed Bug Treatment', 'Tournament Week Rental Bed Bug Inspection', 'Rodent Removal & Exclusion', 'Rodent Detection', 'Chicken Coop / Barn Rodents', 'Mouse Removal & Cleanup', 'Rodent Smoke Testing', 'Four Seasons Home Plan', 'General Pest Control', 'Fire Ant Control', 'Mole Control', 'Mosquito & Tick Control', 'Spider Control', 'Cockroach Control', 'Ant Control', 'Fly Control', 'Goose Management', 'Bird Exclusion', 'Nationwide Rodent Program', 'Pest Company Partnership', 'Multiple Services'];
+
 /** What a page is about, for the form's preselected service and the prefilled text message. First match wins. */
 const TOPICS: { re: RegExp; service: string; sms: string }[] = [
-  { re: /masters/, service: 'Masters Rental Bed Bug Inspection', sms: 'Masters rental bed bug inspection' },
+  { re: /tournament-week|masters/, service: 'Tournament Week Rental Bed Bug Inspection', sms: 'tournament week rental bed bug inspection' },
   { re: /bed-?bug|bite-and-pest|hotel|offshore/, service: 'Bed Bug Detection', sms: 'bed bug' },
   { re: /farm-rodent|chicken|coop|(^|[/-])barns?([/-]|$)/, service: 'Chicken Coop / Barn Rodents', sms: 'chicken coop and barn rodent' },
   { re: /smoke-testing/, service: 'Rodent Smoke Testing', sms: 'rodent smoke testing' },
