@@ -10,7 +10,7 @@ import CredentialLogos from '@/components/CredentialLogos';
 const home = getPage('/')!;
 
 export const metadata: Metadata = {
-  title: { absolute: 'Pest Control Aiken SC | Bed Bug & Rodent Specialists | Coastal K9 and Pest Solutions' },
+  title: { absolute: 'Pest Control Aiken SC | Bed Bugs, Rodents | Coastal K9 and Pest Solutions' },
   description: "Pest control in Aiken, SC from bed bug and rodent specialists: K9 bed bug inspections, rodent removal for homes, barns and coops, and a Four Seasons Home Plan.",
   alternates: { canonical: '/' },
   openGraph: { url: '/', images: [{ url: '/brand/og-default.jpg' }] },
@@ -48,7 +48,7 @@ export default function Home() {
         <div className="wrap hero-in noimg">
           <div>
             <h1 className="eyebrow">Pest control in Aiken, SC: bed bug and rodent specialists</h1>
-            <p className="hero-brand">Coastal K9 and Pest Solutions <span className="h1-sub h1-spaced">and Pest Solutions</span></p>
+            <p className="hero-brand">Coastal K9 <span className="h1-sub h1-spaced">and Pest Solutions</span></p>
             <p className="hero-tag">Beyond Traditional Pest Control.</p>
             <p className="hero-what">Aiken is a strong family and animal community. People come to stay with their horses and pets for weeks or months at a time, international polo teams train and compete here, and the area is full of hobby farms, cattle ranches and a very active sports community. We plan our pest control around that life.</p>
             <ul className="hero-services">
