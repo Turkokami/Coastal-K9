@@ -3,7 +3,7 @@ Source: live ck9ps.com as published by the client, captured 2026-11-08. Not inde
 
 | Fact | Value | Where it renders |
 |---|---|---|
-| NAP | Coastal K9 and Pest Solutions, 320 Wendy Lane, Windsor, SC 29856, 803-226-3155, Kim@ck9ps.com | header, footer, contact, LocalBusiness schema |
+| NAP | Coastal K9 and Pest Solutions, Windsor, SC 29856, 803-226-3155, Kim@ck9ps.com (no street: service-area business, not open to the public, Kim 8 Dec 2026) | header, footer, contact, LocalBusiness schema |
 | Hours | Mon–Fri 8–6, Sat 8–4, Sun closed | footer, contact, schema |
 | Rating | 5.0 on Google (no count: linked listing shows 9; 18 on the closed UCPaWS listing) | header/hero badge only — NOT marked up as AggregateRating |
 | Founder | Kimberly Camera — FEMA US&R canine handler, 28+ yrs K9 detection, NESDCA/WDDO/CPDA/ICRWDA, licensed technician | bylines, about, Person schema |

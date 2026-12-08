@@ -13,6 +13,7 @@ export const SITE = {
   phoneHref: 'tel:+18032263155',
   smsHref: 'sms:+18032263155',
   email: 'Kim@ck9ps.com',
+  // Service-area business, not open to the public (Kim, 8 Dec 2026): the street is never shown on the site or in schema.
   address: { street: '320 Wendy Lane', city: 'Windsor', region: 'SC', zip: '29856', country: 'US' },
   hours: [
     { label: 'Monday–Friday', value: '8:00 AM – 6:00 PM', days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '08:00', closes: '18:00' },
