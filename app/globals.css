@@ -208,6 +208,7 @@ a.k-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); colo
 .k-bio { border: 1px dashed var(--teal-600); border-radius: var(--radius); padding: 16px 18px; margin: 16px 0; }
 .k-rel, .k-tags, .k-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0; }
 .k-rel a { background: var(--teal-50); border: 1px solid #e4dccb; border-radius: 30px; padding: 8px 14px; text-decoration: none; font-weight: 600; font-size: .9rem; }
+.lead .k-rel a { color: var(--teal-700); } /* thank-you page chips sit inside the dark hero lead (deep dive, 8 Dec 2026) */
 .k-links { display: block; }
 .k-links p { padding-left: 14px; border-left: 3px solid var(--teal-400); }
 .k-tags { display: none; }

@@ -10,7 +10,8 @@ import CredentialLogos from '@/components/CredentialLogos';
 const home = getPage('/')!;
 
 export const metadata: Metadata = {
-  title: { absolute: 'Pest Control Aiken SC | Bed Bugs, Rodents | Coastal K9 and Pest Solutions' },
+  // Kept under ~60 characters so Google shows it whole (deep dive, 8 Dec 2026). The brand is spelled out on the page and in schema.
+  title: { absolute: 'Pest Control Aiken SC: Bed Bugs & Rodents | Coastal K9' },
   description: "Pest control in Aiken, SC from bed bug and rodent specialists: K9 bed bug inspections, rodent removal for homes, barns and coops, and a Four Seasons Home Plan.",
   alternates: { canonical: '/' },
   openGraph: { url: '/', images: [{ url: '/brand/og-default.jpg' }] },
