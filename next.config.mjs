@@ -15,6 +15,7 @@ const nextConfig = {
       { source: '/pest-library/eastern-subterranean-termite/', destination: '/pest-library/', permanent: true },
       // wildlife removal taken off the site (Kim, 30 Nov 2026: not licensed for it right now)
       { source: '/bat-removal/', destination: '/services/', permanent: true },
+      { source: '/:animal(wildlife|opossum|armadillo|raccoon|squirrel|snake|beaver|coyote|skunk)-removal/', destination: '/services/', permanent: true },
       { source: '/falconry-bird-abatement/', destination: '/bird-exclusion/', permanent: true },
       { source: '/pest-library/:slug(bat|raccoon|eastern-gray-squirrel|virginia-opossum|nine-banded-armadillo)/', destination: '/pest-library/', permanent: true },
       // Georgia service taken off the site (Kim, 4 Dec 2026)
@@ -26,6 +27,9 @@ const nextConfig = {
       { source: '/profile/kim-camera/', destination: '/about/', permanent: true },
       { source: '/pest-control-columbia-pest-control-sc/', destination: '/columbia-sc-pest-control/', permanent: true },
       { source: '/home/', destination: '/', permanent: true },
+      // Old ucpaws.com (Wix) blog addresses, for when ucpaws.com points at this site (listings audit, Dec 2026)
+      { source: '/post/keeping-geese-away-a-smart-safe-approach-for-communities-businesses/', destination: '/goose-control/', permanent: true },
+      { source: '/post/:slug*', destination: '/coastal-k9-blog/', permanent: true },
       { source: '/mold-detection-dogs/', destination: '/services/', permanent: true },
       // pages removed Nov 2026 (no K9 accuracy or visual-inspection comparisons)
       { source: '/canine-scent-detection-accuracy/', destination: '/bed-bug-control/', permanent: true },
