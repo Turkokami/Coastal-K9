@@ -26,6 +26,9 @@ const nextConfig = {
       { source: '/profile/kim-camera/', destination: '/about/', permanent: true },
       { source: '/pest-control-columbia-pest-control-sc/', destination: '/columbia-sc-pest-control/', permanent: true },
       { source: '/home/', destination: '/', permanent: true },
+      // Old ucpaws.com (Wix) blog addresses, for when ucpaws.com points at this site (listings audit, Dec 2026)
+      { source: '/post/keeping-geese-away-a-smart-safe-approach-for-communities-businesses/', destination: '/goose-control/', permanent: true },
+      { source: '/post/:slug*', destination: '/coastal-k9-blog/', permanent: true },
       { source: '/mold-detection-dogs/', destination: '/services/', permanent: true },
       // pages removed Nov 2026 (no K9 accuracy or visual-inspection comparisons)
       { source: '/canine-scent-detection-accuracy/', destination: '/bed-bug-control/', permanent: true },

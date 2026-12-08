@@ -3,6 +3,7 @@ import { useState, useId, useEffect } from 'react';
 import { usePathname } from 'next/navigation';
 import { SITE } from '@/lib/site';
 import { topicFor, smsHref, SOURCE_KEY, SERVICES as SERVICE, type LeadSource } from '@/lib/leads';
+import { track } from '@vercel/analytics';
 
 const PROPERTY = ['Residential Home', 'Apartment/Condo', 'Short-Term Rental', 'Farm, Barn or Coop', 'Hotel/Motel', 'Commercial Property', 'School', 'Healthcare Facility', 'Restaurant', 'Warehouse', 'Food Processing / Agriculture', 'Pest Control Company (Partner)', 'Other'];
 const PROPERTY_COMMERCIAL = ['Commercial Property', 'Food Processing / Agriculture', 'Warehouse', 'Restaurant', 'Hotel/Motel', 'Healthcare Facility', 'School', 'Apartment Community / Property Management', 'Farm, Barn or Coop', 'Pest Control Company (Partner)', 'Other'];
@@ -32,6 +33,7 @@ export default function InspectionForm({ compact = false, heading = 'Request an 
       const j = await r.json().catch(() => ({}));
       if (!r.ok || !j.ok) throw new Error(j.error || 'send failed');
       (window as any).dataLayer?.push({ event: 'generate_lead', form: 'inspection' });
+      track('Form lead', { page: window.location.pathname });
       window.location.assign('/thank-you/');
     } catch (ex: any) {
       setState('error');

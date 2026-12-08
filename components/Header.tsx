@@ -7,7 +7,7 @@ export default function Header() {
       <a className="skip" href="#main">Skip to content</a>
       <div className="topbar">
         <div className="wrap topbar-in">
-          <span><a className="tb-rating" href={SITE.readReviewsUrl} target="_blank" rel="noopener"><b>{SITE.rating.value}★</b> on Google ({SITE.rating.count} reviews)</a> · Family-owned · Windsor, SC</span>
+          <span><a className="tb-rating" href={SITE.readReviewsUrl} target="_blank" rel="noopener"><b>{SITE.rating.value}★</b> on Google</a> · Family-owned · Windsor, SC</span>
           <span className="topbar-r">
             <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
             <a href={SITE.phoneHref}>Call {SITE.phone}</a>

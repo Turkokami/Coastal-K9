@@ -1,6 +1,8 @@
 'use client';
 import { useEffect } from 'react';
 import { usePathname } from 'next/navigation';
+import { SITE } from '@/lib/site';
+import { track } from '@vercel/analytics';
 import { smsHref, smsBodyFor, SOURCE_KEY, CLICK_IDS, UTMS, type LeadSource } from '@/lib/leads';
 
 // Where the visitor came from, saved on their first page so the lead email can say it (independent deep dive, Dec 2026).
@@ -33,11 +35,19 @@ export default function ClientEnhance() {
     const onClick = (e: MouseEvent) => {
       const t = e.target as HTMLElement;
       // Lead tracking (ChatGPT audit, Dec 2026): count call and text taps in Google Tag Manager next to form leads.
-      const contact = t.closest('a[href^="tel:"], a[href^="sms:"]') as HTMLAnchorElement | null;
+      // Listings/calls audit (Dec 2026): email taps are counted too, and every tap also goes to Vercel Analytics as a custom event.
+      const contact = t.closest('a[href^="tel:"], a[href^="sms:"], a[href^="mailto:"]') as HTMLAnchorElement | null;
       if (contact) {
-        const isText = contact.getAttribute('href')!.startsWith('sms:');
-        if (isText) fillSms(contact);
-        (window as any).dataLayer?.push({ event: isText ? 'text_click' : 'phone_click', contact_method: isText ? 'text' : 'call', link_location: contact.closest('.mobilebar') ? 'mobile_bar' : contact.closest('.site-header') ? 'header' : contact.closest('.ifm') ? 'form' : contact.closest('.site-footer') ? 'footer' : 'page', page_path: window.location.pathname });
+        const href = contact.getAttribute('href')!;
+        const method = href.startsWith('sms:') ? 'text' : href.startsWith('mailto:') ? 'email' : 'call';
+        if (method === 'text') fillSms(contact);
+        // Only Coastal K9's own number and address count as leads (the About page also links a rescue's phone and email).
+        const ours = method === 'email' ? href.toLowerCase().includes(SITE.email.toLowerCase()) : href.replace(/\D/g, '').endsWith(SITE.phone.replace(/\D/g, ''));
+        if (ours) {
+          const where = contact.closest('.mobilebar') ? 'mobile_bar' : contact.closest('.site-header') ? 'header' : contact.closest('.ifm') ? 'form' : contact.closest('.site-footer') ? 'footer' : 'page';
+          (window as any).dataLayer?.push({ event: method === 'text' ? 'text_click' : method === 'email' ? 'email_click' : 'phone_click', contact_method: method, link_location: where, page_path: window.location.pathname });
+          track(method === 'text' ? 'Text tap' : method === 'email' ? 'Email tap' : 'Call tap', { where, page: window.location.pathname });
+        }
       }
       // YouTube facade
       const yt = t.closest('.k-yt') as HTMLElement | null;

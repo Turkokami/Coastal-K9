@@ -19,7 +19,8 @@ export const SITE = {
     { label: 'Saturday', value: '8:00 AM – 4:00 PM', days: ['Saturday'], opens: '08:00', closes: '16:00' },
     { label: 'Sunday', value: 'Closed', days: [], opens: '', closes: '' },
   ],
-  rating: { value: '5.0', count: '22+' },
+  // Count left off (listings audit, Dec 2026): the linked Google listing shows 9 reviews; 18 more sit on the closed UCPaWS listing until Google merges them.
+  rating: { value: '5.0' },
   // Google reviews: Kim's Coastal K9 and Pest Solutions Google Maps listing (Nov 26 2026). leaveReviewUrl = Kim's Google Business Profile "Ask for reviews" link (sent Nov 29 2026).
   readReviewsUrl: 'https://maps.app.goo.gl/abhGg5SKBbWFE7726',
   leaveReviewUrl: 'https://g.page/r/CRcfoVO_d_WOEBE/review',
