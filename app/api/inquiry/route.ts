@@ -29,7 +29,9 @@ export async function POST(req: Request) {
     name: clean(b.name, 120), phone: clean(b.phone, 40), email: clean(b.email, 160), city: clean(b.city, 120),
     propertyType: clean(b.propertyType, 80), service: clean(b.service, 80), address: clean(b.address, 240),
     details: String(b.details ?? '').trim().slice(0, 4000), page: clean(b.page, 200), heard: clean(b.heard, 80),
+    business: clean(b.business, 160), sites: clean(b.sites, 40),
   };
+  const commercial = b.form === 'commercial';
   // Where the lead came from (independent deep dive, Dec 2026): recorded by the browser on the visitor's first page.
   const rawSrc = (b.source && typeof b.source === 'object' ? b.source : {}) as Record<string, unknown>;
   const src: LeadSource = {};
@@ -42,12 +44,17 @@ export async function POST(req: Request) {
     'first visit': src.firstSeen || '(unknown)',
     'ad / campaign tags': [...UTMS, ...CLICK_IDS].filter((k) => src[k]).map((k) => `${k}=${src[k]}`).join(' · ') || '(none)',
   };
-  if (!f.name || !f.phone || !/^\S+@\S+\.\S+$/.test(f.email) || !f.city) return NextResponse.json({ ok: false, error: 'invalid' }, { status: 400 });
+  // Email is optional on the home form (ChatGPT audit, Dec 2026); required, with the business name, on the commercial form.
+  const emailOk = /^\S+@\S+\.\S+$/.test(f.email);
+  if (f.email && !emailOk) return NextResponse.json({ ok: false, error: 'invalid' }, { status: 400 });
+  if (!f.name || !f.phone || !f.city || (commercial && (!emailOk || !f.business))) return NextResponse.json({ ok: false, error: 'invalid' }, { status: 400 });
   const key = process.env.RESEND_API_KEY;
   if (!key) return NextResponse.json({ ok: false, error: 'not configured' }, { status: 503 });
   if (overLimit(req)) return NextResponse.json({ ok: false, error: 'Too many requests. Please try again later or call us.' }, { status: 429 });
   const row = ([k, v]: [string, string]) => `<tr><td style="padding:4px 10px;color:#555">${esc(k)}</td><td style="padding:4px 10px"><b>${esc(v).replace(/\n/g, '<br>')}</b></td></tr>`;
-  const { heard: _heard, ...shown } = f;
+  const { heard: _heard, ...rest } = f;
+  const shown = Object.fromEntries(Object.entries(rest).filter(([k, v]) => v || ['name', 'phone', 'email', 'city', 'service'].includes(k)));
+  if (!shown.email) shown.email = '(not given: call or text them back)';
   const rows = Object.entries(shown).map(row).join('');
   const srcRows = Object.entries(source).map(row).join('');
   // Log only when and where a lead came from, never the customer's details (fix-first review, Dec 2026).
@@ -59,8 +66,8 @@ export async function POST(req: Request) {
     body: JSON.stringify({
       from: process.env.INQUIRY_FROM || 'Coastal K9 Website <inquiries@ck9ps.com>',
       to: (process.env.INQUIRY_TO || 'Kim@ck9ps.com').split(',').map((s) => s.trim()),
-      reply_to: f.email,
-      subject: `Inspection request — ${f.service || 'service'} — ${f.city}`,
+      ...(emailOk ? { reply_to: f.email } : {}),
+      subject: `${commercial ? 'Commercial request' : 'Inspection request'} — ${f.business ? f.business + ' — ' : ''}${f.service || 'service'} — ${f.city}`,
       html: `<h2>New inspection request</h2><table>${rows}</table><h3 style="margin-top:18px">Where this lead came from</h3><table>${srcRows}</table>`,
     }),
   });
@@ -68,7 +75,7 @@ export async function POST(req: Request) {
   // Confirmation to the customer. Best effort: a failure here never fails the request.
   // Bot check: a person takes more than a few seconds to fill the form. Scripts that post straight to this
   // address (no time sent) or fill it instantly still reach Kim, but get no confirmation email.
-  const human = Number(b.t) >= 4000;
+  const human = Number(b.t) >= 4000 && emailOk;
   if (process.env.INQUIRY_CONFIRM !== 'off' && human) {
     // Nothing the visitor typed is repeated in this email, so the form can't be used to send someone else
     // a message in our name. Only a service picked from our own list is named (fix-first review, Dec 2026).
