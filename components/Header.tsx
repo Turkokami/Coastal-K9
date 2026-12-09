@@ -23,6 +23,11 @@ export default function Header() {
           <input type="checkbox" id="navcheck" className="navcheck" aria-label="Open main menu" />
           <label htmlFor="navcheck" className="navtoggle-btn" aria-hidden="true"><span className="burger" aria-hidden="true" /> Menu</label>
           <ul className="navlist">
+              {/* Phone menu (ChatGPT audit, Dec 2026): call and text first, before the service lists. Hidden on desktop. */}
+              <li className="nav-quick">
+                <a className="btn btn-primary" href={SITE.phoneHref}>Call {SITE.phone}</a>
+                <a className="btn btn-teal" href={SITE.smsHref}>Text us</a>
+              </li>
               {NAV.map((n) => (
                 <li key={n.label} className="navitem">
                   <details className="dd">

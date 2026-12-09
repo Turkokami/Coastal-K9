@@ -87,7 +87,8 @@ const COMMERCIAL = [
   { label: 'Nationwide K9 Rodent Program', href: '/nationwide-k9-rodent-detection/' },
 ];
 
-// Menu is organised by the problem a customer has.
+// Menu is organised by the problem a customer has. ChatGPT audit (Dec 2026): trimmed for phones (no item listed twice,
+// guides and galleries live in the footer and on their hub pages, so every page is still linked).
 export const NAV: NavItem[] = [
   {
     label: 'Bed Bugs', href: '/bed-bug-control/', children: [
@@ -95,22 +96,16 @@ export const NAV: NavItem[] = [
       { label: 'Bed Bug Treatment', href: '/bed-bug-treatment/' },
       { label: 'Bite & Pest Monitoring', href: '/bite-and-pest-monitoring/' },
       { label: 'Tournament Week Rentals', href: '/tournament-week-rental-bed-bug-inspection/' },
-      { label: 'Hotels & Hospitality', href: '/hotels-hospitality-pest-control/' },
-      { label: 'Offshore Oil Rigs', href: '/offshore-oil-rig-bed-bug-inspections/' },
     ],
   },
   {
     label: 'Rodents', href: '/rodent-control/', children: [
       { label: 'Rodent Control & Exclusion', href: '/rodent-control/' },
       { label: 'Chicken Coops & Barns', href: '/farm-rodent-control/' },
-      { label: 'K9 Rodent Detection', href: '/k9-rodent-detection-aiken-sc/' },
-      { label: 'Rat & Mouse Control', href: '/rat-mouse-control/' },
+      { label: 'K9 Rodent Detection & Abatement', href: '/k9-rodent-detection-aiken-sc/' },
       { label: 'Rodent Smoke Testing', href: '/rodent-smoke-testing/' },
       { label: 'Repairs & Exclusion', href: '/repairs/' },
       { label: 'Nationwide Rodent Program', href: '/nationwide-k9-rodent-detection/' },
-      { label: 'Norway Rat Burrow Mitigation', href: '/nationwide-k9-rodent-detection/norway-rat-burrow-mitigation/' },
-      { label: 'Food Processing Plants', href: '/nationwide-k9-rodent-detection/food-processing/' },
-      { label: 'Agriculture & Grain', href: '/nationwide-k9-rodent-detection/agriculture-grain/' },
     ],
   },
   {
@@ -129,7 +124,6 @@ export const NAV: NavItem[] = [
       { label: 'Fire Ant Control', href: '/fire-ant-control/' },
       { label: 'Fly Control', href: '/fly-control/' },
       { label: 'Mole Specialist', href: '/mole-control/' },
-      { label: 'Pest Library', href: '/pest-library/' },
       { label: 'All Services', href: '/services/' },
     ],
   },
@@ -140,9 +134,7 @@ export const NAV: NavItem[] = [
       { label: 'About Us', href: '/about/' },
       { label: 'Credentials You Can Trust', href: '/awards-and-recognition/' },
       { label: 'Media & Press', href: '/media-and-press/' },
-      { label: 'Image Gallery', href: '/coastal-k9-image-gallery/' },
-      { label: 'Video Gallery', href: '/k9-detection-video-library/' },
-      { label: 'Gulf Offshore Gallery', href: '/gulf-offshore-gallery/' },
+      { label: 'Photos & Videos', href: '/k9-detection-video-library/' },
       { label: 'Blog', href: '/coastal-k9-blog/' },
       { label: 'Offers & Coupons', href: '/pest-control-coupons/' },
       { label: 'Contact Us', href: '/contact/' },
@@ -151,10 +143,10 @@ export const NAV: NavItem[] = [
 ];
 
 export const FOOTER_GROUPS = [
-  { title: 'Residential', links: [...NAV[0].children!.slice(0, 2), ...NAV[1].children!.slice(0, 4), ...NAV[2].children!.slice(0, 2), ...NAV[3].children!.slice(0, 4)] },
-  { title: 'Commercial & Nationwide', links: [...COMMERCIAL.slice(1, 8), { label: 'Nationwide K9 Rodent Detection', href: '/nationwide-k9-rodent-detection/' }] },
+  { title: 'Residential', links: [...NAV[0].children!.slice(0, 2), ...NAV[1].children!.slice(0, 3), { label: 'Rat & Mouse Control', href: '/rat-mouse-control/' }, ...NAV[2].children!.slice(0, 2), ...NAV[3].children!.slice(0, 4)] },
+  { title: 'Commercial & Nationwide', links: [...COMMERCIAL.slice(1, 8), { label: 'Nationwide K9 Rodent Detection', href: '/nationwide-k9-rodent-detection/' }, { label: 'Food Processing Plants', href: '/nationwide-k9-rodent-detection/food-processing/' }, { label: 'Agriculture & Grain', href: '/nationwide-k9-rodent-detection/agriculture-grain/' }, { label: 'Norway Rat Burrow Mitigation', href: '/nationwide-k9-rodent-detection/norway-rat-burrow-mitigation/' }] },
   { title: 'Service Areas', links: SERVICE_AREAS },
-  { title: 'Company', links: [...NAV[6].children!.slice(0, 5), { label: 'Blog', href: '/coastal-k9-blog/' }, { label: 'Pest Library', href: '/pest-library/' }, { label: 'Offers & Coupons', href: '/pest-control-coupons/' }, { label: 'Contact', href: '/contact/' }] },
+  { title: 'Company', links: [...NAV[6].children!.slice(0, 3), { label: 'Image Gallery', href: '/coastal-k9-image-gallery/' }, { label: 'Video Gallery', href: '/k9-detection-video-library/' }, { label: 'Gulf Offshore Gallery', href: '/gulf-offshore-gallery/' }, { label: 'Blog', href: '/coastal-k9-blog/' }, { label: 'Pest Library', href: '/pest-library/' }, { label: 'Offers & Coupons', href: '/pest-control-coupons/' }, { label: 'Contact', href: '/contact/' }] },
 ];
 
 // Breadcrumb parent per page kind
