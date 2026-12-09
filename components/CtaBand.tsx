@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { SITE } from '@/lib/site';
+import { SITE, REVIEWS } from '@/lib/site';
 export default function CtaBand({ title = 'Not sure what you’re dealing with?', text = 'Let a certified detection team find out — before anyone treats. Same-week inspections across Aiken, the CSRA and the Midlands.' }: { title?: string; text?: string }) {
   return (
     <section className="ctaband" aria-label="Request an inspection">
@@ -13,6 +13,14 @@ export default function CtaBand({ title = 'Not sure what you’re dealing with?'
           <Link className="btn btn-primary btn-lg" href="/contact/#inspection">Request an Inspection</Link>
           <a className="btn btn-outline-light btn-lg" href={SITE.phoneHref}>Call {SITE.phone}</a>
         </div>
+      </div>
+      <div className="wrap ctaband-reviews">
+        {REVIEWS.map((r) => (
+          <figure key={r.name}>
+            <blockquote><span role="img" aria-label="5 out of 5 stars">★★★★★</span> “{r.text}”</blockquote>
+            <figcaption>{r.name}, Google review</figcaption>
+          </figure>
+        ))}
       </div>
     </section>
   );
