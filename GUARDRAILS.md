@@ -8,7 +8,7 @@ Source: live ck9ps.com as published by the client, captured 2026-11-08. Not inde
 | Rating | 5.0 on Google (no count: linked listing shows 9; 18 on the closed UCPaWS listing) | header/hero badge only — NOT marked up as AggregateRating |
 | Founder | Kimberly Camera — FEMA US&R canine handler, 28+ yrs K9 detection, CPDA/ICRWDA (WDDO unconfirmed; NESDCA off the site until certified, Kim 9 Dec 2026), licensed technician | bylines, about, Person schema |
 | Dogs | 18 working detection dogs (Kim confirmed 9 Dec 2026) | proof strip, about |
-| Healthcare response | 4-hour response window for medical facilities in Aiken County and Richland County (Kim 9 Dec 2026; Lexington County unconfirmed) | /bed-bug-control/ |
+| Healthcare response | 4-hour response window for medical facilities in Aiken, Richland and Lexington counties (Kim 9 Dec 2026) | /bed-bug-control/ |
 | Nationwide | "more than 15 companies" supported | homepage, nationwide pages |
 | Socials | Coastal K9 business Page (facebook.com/Ck9ps, Kim 29 Nov 2026, was share link 19jsuB4sPb; replaces her personal profile in the footer), Kim's personal Facebook (facebook.com/share/1Dp7K8SPGU, Kim 29 Nov 2026: About page founder bio next to the business Page link, and Person sameAs), instagram coastalk9ps (Kim renamed it 30 Nov 2026; was ucpaws.k9.rodent.detection), LinkedIn kimberly-camera-7bb49b259 | footer, sameAs |
 | GTM | GTM-NMPGCW4 (from live site) | components/Analytics.tsx |
