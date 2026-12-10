@@ -4167,5 +4167,28 @@
    }
   ],
   "orig": "kim-upload-2026-12-09"
+ },
+ "common-rodents-aiken-csra": {
+  "alt": "Coastal K9 and Pest Solutions infographic of common rodents in Aiken, SC and the CSRA: house mouse (2.5 to 4 inch body, light brown to gray, large ears and eyes, nests in walls, attics and insulation), roof rat (6 to 8 inches, sleek dark brown to black, tail longer than body, excellent climber), Norway rat (7 to 10 inches, brown to gray, thick heavy body, shorter tail, lives at ground level) and cotton rat (5 to 7 inches, coarse grizzled brown fur, mostly outdoors). Also compares relative size and droppings: mouse 1/8 to 1/4 inch, roof rat 1/4 to 1/2 inch, Norway rat 1/2 to 3/4 inch.",
+  "w": 1536,
+  "h": 1024,
+  "sizes": [
+   {
+    "w": 480,
+    "h": 320,
+    "src": "/media/common-rodents-aiken-csra-480.webp"
+   },
+   {
+    "w": 960,
+    "h": 640,
+    "src": "/media/common-rodents-aiken-csra-960.webp"
+   },
+   {
+    "w": 1536,
+    "h": 1024,
+    "src": "/media/common-rodents-aiken-csra-1536.webp"
+   }
+  ],
+  "orig": "kim-upload-2026-12-10"
  }
 }
