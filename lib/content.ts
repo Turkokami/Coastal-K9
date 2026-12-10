@@ -157,8 +157,24 @@ export function related(p: Page, n = 6): Page[] {
     ];
   } else if (p.kind === 'neighborhood') list = pool('neighborhood');
   else if (p.kind === 'city') list = pool('city');
-  else if (p.kind === 'pest') { const g = PEST_GROUPS.find((g) => g.slugs.some((x) => p.path === `/pest-library/${x}/`)); const all = pool('pest'); list = [...all.filter((x) => g?.slugs.some((y) => x.path === `/pest-library/${y}/`)), ...all.filter((x) => !g?.slugs.some((y) => x.path === `/pest-library/${y}/`))]; }
-  else if (p.kind === 'post') { const t = postTopic(p); const all = pool('post'); list = [...all.filter((x) => postTopic(x) === t), ...all.filter((x) => postTopic(x) !== t)]; }
+  else if (p.kind === 'pest') {
+    // Start the group list just after this page and wrap around, so every entry in a group is linked from its neighbours
+    // (site audit, Dec 2026: entries late in a group were only reachable from the pest library index).
+    const g = PEST_GROUPS.find((g) => g.slugs.some((x) => p.path === `/pest-library/${x}/`));
+    const all = pool('pest');
+    const slugs = g ? g.slugs : [];
+    const i = slugs.findIndex((x) => p.path === `/pest-library/${x}/`);
+    const order = i < 0 ? slugs : [...slugs.slice(i + 1), ...slugs.slice(0, i)];
+    const inGroup = order.map((y) => all.find((x) => x.path === `/pest-library/${y}/`)).filter((x): x is Page => !!x);
+    list = [...inGroup, ...all.filter((x) => !slugs.some((y) => x.path === `/pest-library/${y}/`))];
+  }
+  else if (p.kind === 'post') {
+    // Same wrap-around for blog topics, so every post in a topic gets related links (site audit, Dec 2026).
+    const t = postTopic(p); const all = pool('post'); const same = PAGES.filter((x) => x.kind === 'post' && postTopic(x) === t);
+    const i = same.findIndex((x) => x.path === p.path);
+    const order = (i < 0 ? same : [...same.slice(i + 1), ...same.slice(0, i)]).filter((x) => x.path !== p.path);
+    list = [...order, ...all.filter((x) => postTopic(x) !== t)];
+  }
   else if (p.kind === 'commercial') list = pool('commercial');
   else if (p.kind === 'nationwide') list = pool('nationwide');
   else if (p.kind === 'service') {
@@ -240,8 +256,8 @@ export const SERVICE_PESTS: Record<string, string[]> = {
   '/goose-control/': PL('canada-goose'),
   '/hoa-golf-course-goose-management/': PL('canada-goose'),
   '/bird-exclusion/': PL('pigeon', 'european-starling', 'house-sparrow'),
-  '/pest-control/': PL('odorous-house-ant', 'carpenter-ant', 'red-imported-fire-ant', 'german-cockroach', 'american-cockroach', 'yellowjacket', 'paper-wasp', 'lone-star-tick', 'asian-tiger-mosquito', 'cat-flea', 'silverfish', 'eastern-mole'),
-  '/spider-control/': PL('black-widow-spider', 'brown-recluse-spider'),
+  '/pest-control/': PL('odorous-house-ant', 'carpenter-ant', 'acrobat-ant', 'crazy-ant', 'little-black-ant', 'red-imported-fire-ant', 'german-cockroach', 'american-cockroach', 'yellowjacket', 'paper-wasp', 'lone-star-tick', 'asian-tiger-mosquito', 'cat-flea', 'silverfish', 'eastern-mole'),
+  '/spider-control/': PL('black-widow-spider', 'brown-recluse-spider', 'southern-house-spider', 'joro-spider', 'golden-silk-orbweaver', 'yellow-garden-spider', 'fishing-spider'),
   '/cockroach-control/': PL('german-cockroach', 'american-cockroach'),
   '/restaurant-food-service-pest-control/': PL('german-cockroach', 'american-cockroach', 'house-mouse', 'norway-rat', 'house-fly'),
   '/food-processing-manufacturing-pest-control/': PL('norway-rat', 'house-mouse', 'german-cockroach', 'house-fly', 'pigeon', 'house-sparrow'),
