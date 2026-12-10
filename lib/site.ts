@@ -58,6 +58,15 @@ export const SITE = {
   ],
 } as const;
 
+// Real Google reviews, quoted word for word from Kim's Coastal K9 and Pest Solutions listing (read 9 Dec 2026; Kim: "Add them").
+// Shown next to the call buttons. Never marked up as Review/AggregateRating schema (Google ignores self-served reviews).
+// "…" marks a cut; nothing is reworded.
+export const REVIEWS = [
+  { name: 'Jill M.', text: 'Have worked with Kim and Greg for several years for bedbug inspections and education. They are very professional and work hard to keep up to date on information and resources.' },
+  { name: 'Todd L.', text: 'Extremely knowledgeable and very professional group. … Animals and handlers are top-notch' },
+  { name: 'Marcus S.', text: 'I love working with these handlers and their dogs! The best in the business' },
+];
+
 export type NavItem = { label: string; href: string; children?: { label: string; href: string }[] };
 
 const SERVICE_AREAS = [
