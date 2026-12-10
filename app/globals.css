@@ -538,6 +538,13 @@ a.card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); color:
 }
 .ifm-rating a { font-weight: 600; }
 .side-plan .btn { width: 100%; margin-top: 6px; }
+/* Long-form article typeface (Kim, 10 Dec 2026: "more professional"). Serif body, system fonts only, no download. */
+.k-article { font-family: Georgia, 'Times New Roman', Times, serif; font-size: 1.1rem; line-height: 1.75; color: #2b2620; }
+.k-article h2, .k-article h3 { font-family: Georgia, 'Times New Roman', Times, serif; font-weight: 700; letter-spacing: 0; }
+.k-article h2 { font-size: 1.6rem; margin-top: 1.8em; }
+.k-article h3 { font-size: 1.22rem; }
+.k-article figcaption { font-style: italic; font-size: .95rem; }
+.k-article li { margin: .55em 0; }
 
 /* Google review quotes in the call band (Kim, 9 Dec 2026) */
 .ctaband-reviews { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; padding-bottom: 40px; }

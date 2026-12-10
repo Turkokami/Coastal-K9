@@ -4144,5 +4144,28 @@
    }
   ],
   "orig": "Kim Camera, own photo (2026)"
+ },
+ "rodent-entry-points-house": {
+  "alt": "Illustrated house showing where rats and mice can get in: gaps in the roof, eaves, chimney and vents, around gutters, windows, doors and garage doors, where utility lines and pipes enter, foundation and siding cracks, basement windows and crawl space openings. Mice fit through about 1/4 inch and rats about 1/2 inch.",
+  "w": 1536,
+  "h": 1024,
+  "sizes": [
+   {
+    "w": 480,
+    "h": 320,
+    "src": "/media/rodent-entry-points-house-480.webp"
+   },
+   {
+    "w": 960,
+    "h": 640,
+    "src": "/media/rodent-entry-points-house-960.webp"
+   },
+   {
+    "w": 1536,
+    "h": 1024,
+    "src": "/media/rodent-entry-points-house-1536.webp"
+   }
+  ],
+  "orig": "kim-upload-2026-12-09"
  }
 }
