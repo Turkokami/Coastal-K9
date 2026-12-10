@@ -115,6 +115,8 @@ export default async function Route({ params }: { params: Promise<{ slug: string
   const listing =
     p.kind === 'hub-blog' ? (
       <>
+        {/* Kim (10 Dec 2026): newest articles first, at the top of the blog. */}
+        <section aria-labelledby="latest"><h2 id="latest">Latest articles</h2><CardGrid pages={byKind('post').slice().sort((a, b) => (b.date || '').localeCompare(a.date || '')).slice(0, 6)} /></section>
         <nav aria-label="Blog topics"><ul className="chips">{TOPICS.map((t) => <li key={t.key}><a href={`#${t.key}`}>{t.label}</a></li>)}</ul></nav>
         {TOPICS.map((t) => {
           const posts = byKind('post').filter((x) => postTopic(x) === t.key).sort((a, b) => (b.date || '').localeCompare(a.date || ''));
@@ -163,15 +165,15 @@ export default async function Route({ params }: { params: Promise<{ slug: string
   return (
     <>
       {p.bannerAfterHero ? null : banner}
-      <Hero p={p} crumbs={crumbs} aside={p.bannerVideo || (p.banner && p.banner.length) ? 'none' : p.kind === 'pest' || p.kind === 'hub-blog' || p.kind === 'hub-pests' ? 'form' : 'auto'} />
+      {/* Blog posts and the blog page: the article comes first and the inspection form goes at the bottom (Kim, 10 Dec 2026). */}
+      <Hero p={p} crumbs={crumbs} aside={p.kind === 'post' || p.kind === 'hub-blog' ? 'none' : p.bannerVideo || (p.banner && p.banner.length) ? 'none' : p.kind === 'pest' || p.kind === 'hub-pests' ? 'form' : 'auto'} />
       {p.bannerAfterHero ? banner : null}
       <div className={`wrap page${wide ? ' single' : ''}`}>
         <article className="content">
           {LONGFORM.has(p.kind) || p.kind === 'pest' ? <Byline modified={p.modified} label="Reviewed by" /> : null}
           {localCall(p) ? <p className="local-call" dangerouslySetInnerHTML={{ __html: localCall(p)! }} /> : null}
           {CROSS_LINKS[p.path] ? <p className="k-xref" dangerouslySetInnerHTML={{ __html: CROSS_LINKS[p.path] }} /> : null}
-          <div dangerouslySetInnerHTML={{ __html: body }} />
-          {listing}
+          {p.kind === 'hub-blog' ? <>{listing}<div dangerouslySetInnerHTML={{ __html: body }} /></> : <><div dangerouslySetInnerHTML={{ __html: body }} />{listing}</>}
           {['service', 'city-service', 'commercial', 'city', 'neighborhood', 'nationwide'].includes(p.kind) ? <FounderCard /> : null}
           {SERVICE_PESTS[p.path] ? (
             <section aria-labelledby="pests-h" className="k-intro" style={{ marginTop: 32 }}>
@@ -180,6 +182,7 @@ export default async function Route({ params }: { params: Promise<{ slug: string
               <ul className="chips">{SERVICE_PESTS[p.path].map((x) => getPage(x)).filter(Boolean).map((x) => <li key={x!.path}><Link href={x!.path}>{plain(x!.h1).replace(/\s*[—–].*$/, '')}</Link></li>)}</ul>
             </section>
           ) : null}
+          {p.kind === 'post' || p.kind === 'hub-blog' ? <section className="hero-card k-bottom-form" aria-label="Request an inspection"><InspectionForm compact /></section> : null}
           {p.kind === 'pest' ? (
             <p><Link href="/pest-library/">← Back to the pest library</Link></p>
           ) : null}
