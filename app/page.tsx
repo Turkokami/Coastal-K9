@@ -30,6 +30,7 @@ const DIVISIONS: { href: string; img: string; video?: string; poster?: string; t
 const MORE_HOME = [
   { href: '/bed-bug-treatment/', label: 'Bed Bug Treatment' }, { href: '/tournament-week-rental-bed-bug-inspection/', label: 'Tournament Week Rentals' }, { href: '/rat-mouse-control/', label: 'Mouse Removal & Cleanup' }, { href: '/mosquito-control/', label: 'Mosquito Control' },
   { href: '/mole-control/', label: 'Mole Control' }, { href: '/fire-ant-control/', label: 'Fire Ant Control' }, { href: '/cockroach-control/', label: 'Cockroach Control' },
+  { href: '/wildlife-removal/', label: 'Wildlife Inspection & Exclusion' },
 ];
 const MORE_BIZ = [
   { href: '/commercial-pest-control/', label: 'Commercial Programs' }, { href: '/nationwide-k9-rodent-detection/', label: 'Nationwide Rodent Detection' },

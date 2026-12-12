@@ -113,7 +113,8 @@ export function pageGraph(p: Page, crumbs: { label: string; href: string }[]) {
   if (REVIEWED_KINDS.has(p.kind)) { webpage.reviewedBy = { '@id': PERSON_ID }; if (p.modified) webpage.lastReviewed = p.modified.slice(0, 10); }
   graph.push(webpage, imageNode(p.heroImage, url), breadcrumbNode(url, crumbs));
 
-  if (SERVICE_KINDS.has(p.kind)) {
+  // Partner services (falconry, Assignment 002) are arranged by us but not provided by us, so no Service node names us as provider.
+  if (SERVICE_KINDS.has(p.kind) && !p.partner) {
     graph.push({
       '@type': 'Service', '@id': url + '#service', name: plain(p.h1), url, description: p.description,
       provider: { '@id': LB_ID }, serviceType: serviceType(p), areaServed: areaServed(p),

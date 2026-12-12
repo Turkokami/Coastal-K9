@@ -121,6 +121,7 @@ export const NAV: NavItem[] = [
     label: 'Birds & Geese', href: '/goose-control/', children: [
       { label: 'Canada Goose Management', href: '/goose-control/' },
       { label: 'Bird Control & Exclusion', href: '/bird-exclusion/' },
+      { label: 'Falconry (Partner Service)', href: '/falconry-bird-abatement/' },
     ],
   },
   {
@@ -133,6 +134,7 @@ export const NAV: NavItem[] = [
       { label: 'Fire Ant Control', href: '/fire-ant-control/' },
       { label: 'Fly Control', href: '/fly-control/' },
       { label: 'Mole Specialist', href: '/mole-control/' },
+      { label: 'Wildlife Inspection & Exclusion', href: '/wildlife-removal/' },
       { label: 'All Services', href: '/services/' },
     ],
   },

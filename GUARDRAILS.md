@@ -22,11 +22,12 @@ Excluded from the build on purpose: two images that look AI-generated presented 
 ## Service scope (confirmed by Kristofer, 8 Nov 2026)
 | Service | In scope? | How the site says it |
 |---|---|---|
-| Wildlife removal, trapping + exclusion (raccoon, opossum, squirrel, armadillo, bats, snakes) | No (Kim, 30 Nov 2026: not licensed for it right now) | Not offered. /bat-removal/ and the wildlife library entries redirect; town pages say a licensed wildlife operator is needed. Rodent (rats/mice) exclusion stays. |
+| Wildlife inspection + exclusion | Yes, by Coastal K9 and Pest Solutions (Assignment 002, Kim 11 Dec 2026) | /wildlife-removal/ page. Our team inspects and seals entry points. Name no species and give no pricing (unconfirmed). |
+| Wildlife trapping | Through a qualified partner only (Assignment 002, Kim 11 Dec 2026) | Never say or imply Coastal K9 and Pest Solutions traps wildlife. Do not name the partner. /bat-removal/ and the wildlife library entries still redirect (species not confirmed). Rodent (rats/mice) work stays ours. |
 | Mosquito & tick treatment | Yes | Seasonal yard/perimeter treatment under IPM |
 | Lawn pests — fire ants & moles | Yes | Whole-yard fire ant baiting; moles treated in active tunnels with a carbon monoxide burrow machine (BurrowRX), 3 weekly treatments then a check-back, no grub treatment (Kim, 30 Nov 2026). Do not say "EPA approved". Kim (30 Nov 2026): present as "Mole Specialist" |
 | Birds, Canada geese | Yes (Kim, 30 Nov 2026) | Bird exclusion, dog-powered goose hazing |
-| Falconry bird abatement | No (Kim, 30 Nov 2026) | Page removed, redirects to /bird-exclusion/ |
+| Falconry bird abatement | Through a qualified partner only (Assignment 002, Kim 11 Dec 2026) | /falconry-bird-abatement/ restored as a partner page: we do bird inspection and exclusion, the partner flies the birds. No Service schema naming us as provider (`partner: true`). No species lists, pricing, permit claims for us, Georgia or nationwide. |
 | Termites (treatment, bonds, CL-100 / wood infestation reports) | No (Kim, 27 Nov 2026) | Not offered and not referred. Termites are not mentioned on service, city or FAQ pages; the termite library entry redirects to /pest-library/ |
 | Charleston and Greenville, SC | Yes, scheduled work booked in advance (Kim, 4 Dec 2026: "We do both Charleston and Greenville") | Both cities are in SITE.areaServed. Their pages say the work is scheduled, not same-day (about 2.5 to 3 hours from Windsor). |
 | Georgia service | No (Kim, 4 Dec 2026: take GA off the site completely; Kim works for another company in GA) | The 8 GA town pages redirect to /service-areas/. No GA towns in areaServed, menus, service-area lists or titles. Neutral facts that mention Georgia (UGA research, Georgia Avenue in North Augusta, the Masters, licensing differences explained to SC customers) can stay. |
