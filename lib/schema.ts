@@ -26,7 +26,7 @@ export function coreNodes() {
       '@type': ['LocalBusiness', 'ProfessionalService'], '@id': LB_ID, name: SITE.name, alternateName: [...SITE.alternateNames], url: U('/'),
       logo: { '@type': 'ImageObject', url: U(SITE.logo) }, image: U('/brand/og-default.jpg'),
       slogan: SITE.tagline,
-      description: 'Family-owned and woman-owned K9 detection and pest solutions company in Windsor, SC, with certified detection dogs — K9 bed bug and rodent detection, rodent exclusion, Canada goose and bird management for the CSRA and Midlands, plus nationwide K9 rodent detection for food processing and agriculture.',
+      description: 'Family-owned and woman-owned K9 detection and pest solutions company in Windsor, SC, with certified detection dogs — general pest control, bed bug treatment and K9 goose management in South Carolina, plus K9 bed bug detection, K9 rodent detection, K9 rodent abatement and rodent exclusion nationwide.',
       telephone: '+1-' + SITE.phone, email: SITE.email, priceRange: '$$',
       address: { '@type': 'PostalAddress', addressLocality: SITE.address.city, addressRegion: SITE.address.region, postalCode: SITE.address.zip, addressCountry: SITE.address.country },
       openingHoursSpecification: SITE.hours.filter((h) => h.days.length).map((h) => ({ '@type': 'OpeningHoursSpecification', dayOfWeek: h.days, opens: h.opens, closes: h.closes })),

@@ -44,7 +44,7 @@ export default function Footer() {
       </div>
       <div className="wrap foot-legal">
         <span>© {year} {SITE.name}. All rights reserved.</span>
-        <span>K9 detection, bed bug &amp; rodent control serving Aiken, the CSRA &amp; the SC Midlands — nationwide K9 rodent detection for commercial clients.</span>
+        <span>General pest control, bed bug treatment and K9 goose management in South Carolina. K9 bed bug detection, K9 rodent detection and abatement, and rodent exclusion nationwide.</span>
       </div>
     </footer>
   );

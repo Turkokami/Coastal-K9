@@ -55,7 +55,7 @@ export default function Home() {
             <h1 className="hero-h1">Pest Control, Bed Bug &amp; Rodent Specialists in Aiken, SC</h1>
             <p className="hero-tag">A unique pest company that goes beyond pest control using K9 technology. Detection first, every time.</p>
             <p className="hero-what">Full-service residential and commercial pest control, certified K9 bed bug inspections, rodent removal and Canada goose management.</p>
-            <p className="hero-trust">Locally owned, woman-owned, licensed{SITE.insured ? ' and insured' : ''} (South Carolina Pest Control Business License No. {SITE.license.number}). Specialized K9 pest control and professional integrated pest management, serving Aiken, the CSRA and surrounding communities, with nationwide commercial K9 rodent mitigation.</p>
+            <p className="hero-trust">Locally owned, woman-owned, licensed{SITE.insured ? ' and insured' : ''} (South Carolina Pest Control Business License No. {SITE.license.number}). Specialized K9 pest control and professional integrated pest management, serving Aiken, the CSRA and South Carolina, with K9 bed bug detection, K9 rodent detection and abatement, and rodent exclusion nationwide.</p>
             <div className="hero-ctas">
               <a className="btn btn-primary btn-lg" href={SITE.phoneHref}>Call or Text {SITE.phone}</a>
               <a className="btn btn-outline-light btn-lg" href="#inspection">Request an Inspection</a>
@@ -133,7 +133,7 @@ export default function Home() {
           <div className="section-head">
             <span className="kicker">Service area</span>
             <h2 id="h-area">Serving Aiken, the CSRA &amp; the SC Midlands</h2>
-            <p>Same-week service within about 60 miles of our Windsor base, plus scheduled service across South Carolina, including Greenville and Charleston. General pest control is offered in South Carolina only. Nationwide, we provide <Link href="/bed-bug-control/">K9 bed bug inspections</Link> and <Link href="/nationwide-k9-rodent-detection/">K9 rodent detection and removal</Link>.</p>
+            <p>Same-week service within about 60 miles of our Windsor base, plus scheduled service across South Carolina, including Greenville and Charleston. General pest control for homes and businesses, bed bug treatment and K9 goose management are offered in South Carolina only. Nationwide, we provide <Link href="/bed-bug-control/">K9 bed bug detection</Link>, <Link href="/nationwide-k9-rodent-detection/">K9 rodent detection, K9 rodent abatement and rodent exclusion</Link>.</p>
           </div>
           <ul className="chips">
             {AREAS.map(([n, h]) => <li key={n}><Link href={h}>{n}</Link></li>)}
