@@ -24,6 +24,7 @@ Excluded from the build on purpose: two images that look AI-generated presented 
 | Service | In scope? | How the site says it |
 |---|---|---|
 | Wildlife inspection + exclusion | Yes, by Coastal K9 and Pest Solutions (Assignment 002, Kim 11 Dec 2026) | /wildlife-removal/ page. Our team inspects and seals entry points. Name no species and give no pricing (unconfirmed). |
+| Bat exclusion | Yes, by Coastal K9 and Pest Solutions (Kim, 12 Dec 2026) | One-way exits, then seal. No exclusion May through July (flightless pups, SCDNR guidance). Trapping or hand removal only by a licensed partner. Never call it "bat removal" by us. |
 | Wildlife trapping | Through a qualified partner only (Assignment 002, Kim 11 Dec 2026) | Never say or imply Coastal K9 and Pest Solutions traps wildlife. Do not name the partner. /bat-removal/ and the wildlife library entries still redirect (species not confirmed). Rodent (rats/mice) work stays ours. |
 | Mosquito & tick treatment | Yes | Seasonal yard/perimeter treatment under IPM |
 | Lawn pests — fire ants & moles | Yes | Whole-yard fire ant baiting; moles treated in active tunnels with a carbon monoxide burrow machine (BurrowRX), 3 weekly treatments then a check-back, no grub treatment (Kim, 30 Nov 2026). Do not say "EPA approved". Kim (30 Nov 2026): present as "Mole Specialist" |
