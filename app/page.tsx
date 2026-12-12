@@ -34,7 +34,7 @@ const MORE_HOME = [
   { href: '/wildlife-removal/', label: 'Wildlife Inspection & Exclusion' },
 ];
 const MORE_BIZ = [
-  { href: '/commercial-pest-control/', label: 'Commercial Pest Control' }, { href: '/nationwide-k9-rodent-detection/', label: 'Nationwide Rodent Detection' },
+  { href: '/commercial-pest-control/', label: 'Commercial Pest Control' }, { href: '/nationwide-k9-rodent-detection/', label: 'Nationwide K9 Rodent Detection' },
   { href: '/goose-control/', label: 'Canada Goose Management' }, { href: '/bird-exclusion/', label: 'Bird Exclusion' }, { href: '/offshore-oil-rig-bed-bug-inspections/', label: 'Offshore Oil Rig Inspections' },
 ];
 
@@ -55,7 +55,7 @@ export default function Home() {
             <h1 className="hero-h1">Pest Control, Bed Bug &amp; Rodent Specialists in Aiken, SC</h1>
             <p className="hero-tag">Beyond Traditional Pest Control.</p>
             <p className="hero-what">Full-service residential and commercial pest control, certified K9 bed bug inspections, rodent removal and Canada goose management.</p>
-            <p className="hero-trust">Locally owned, woman-owned, licensed{SITE.insured ? ' and insured' : ''} (South Carolina Pest Control Business License No. {SITE.license.number}). Specialized K9 pest control and professional integrated pest management, serving Aiken, the CSRA and surrounding communities, with nationwide commercial rodent mitigation.</p>
+            <p className="hero-trust">Locally owned, woman-owned, licensed{SITE.insured ? ' and insured' : ''} (South Carolina Pest Control Business License No. {SITE.license.number}). Specialized K9 pest control and professional integrated pest management, serving Aiken, the CSRA and surrounding communities, with nationwide commercial K9 rodent mitigation.</p>
             <div className="hero-ctas">
               <a className="btn btn-primary btn-lg" href={SITE.phoneHref}>Call or Text {SITE.phone}</a>
               <a className="btn btn-outline-light btn-lg" href="#inspection">Request an Inspection</a>

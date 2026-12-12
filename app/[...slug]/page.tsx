@@ -42,7 +42,7 @@ function crumbsFor(p: Page) {
   const parent = KIND_PARENT[p.kind];
   if (parent && parent.href !== p.path) c.push(parent);
   if (p.path.startsWith('/nationwide-k9-rodent-detection/') && p.path !== '/nationwide-k9-rodent-detection/' && parent?.href !== '/nationwide-k9-rodent-detection/')
-    c.push({ label: 'Nationwide Rodent', href: '/nationwide-k9-rodent-detection/' });
+    c.push({ label: 'Nationwide K9 Rodent', href: '/nationwide-k9-rodent-detection/' });
   c.push({ label: plain(p.h1).replace(/\s*[—–].*$/, '').slice(0, 60), href: p.path });
   return c;
 }
@@ -224,7 +224,7 @@ export default async function Route({ params }: { params: Promise<{ slug: string
       </div>
       {['commercial', 'nationwide'].includes(p.kind) ? (
         <section className="section soft" aria-label="Request a commercial assessment"><div className="wrap" style={{ maxWidth: 820 }}>
-          <InspectionForm commercial heading={p.kind === 'nationwide' ? 'Scope a nationwide rodent program' : 'Request a commercial assessment'} />
+          <InspectionForm commercial heading={p.kind === 'nationwide' ? 'Scope a nationwide K9 rodent program' : 'Request a commercial assessment'} />
         </div></section>
       ) : null}
       {rel.length && !wide && !(/bed.?bug/i.test(p.path) && p.body.includes('id="related-services"')) ? <Related title={RELATED_TITLE[p.kind] || 'Related'} pages={rel} /> : null}
