@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 // Kim (Dec 2026): the homepage was too busy. It now runs headline + call, services, proof, service area, form.
 // Sections that used to live here (farm steps, detection-before-treatment, nationwide, offshore, blog) have full pages of their own.
 const DIVISIONS: { href: string; img: string; video?: string; poster?: string; title: string; text: string }[] = [
-  { href: '/bed-bug-control/', img: 'dog-insp-bb', video: '/video/banner-desktop.mp4', poster: '/video/banner-poster.jpg', title: 'K9 Bed Bug Detection', text: 'Certified dogs find live bugs and viable eggs room by room. Discreet, documented and fast.' },
+  { href: '/bed-bug-control/', img: 'dog-insp-bb', video: '/video/banner-desktop.mp4', poster: '/video/banner-poster.webp', title: 'K9 Bed Bug Detection', text: 'Certified dogs find live bugs and viable eggs room by room. Discreet, documented and fast.' },
   { href: '/rodent-control/', img: 'img-4512', title: 'Rodent Removal & Exclusion', text: 'We clear rats and mice, seal the gaps they use to get in, and check that it held.' },
   { href: '/farm-rodent-control/', img: 'kim-rats-4', title: 'Chicken Coops, Barns & Hobby Farms', text: 'Rodent extermination around coops, feed rooms and hay lofts, without spreading poison where your animals live.' },
   { href: '/home-pest-plan/', img: 'img-8828', title: 'General Pest Control: Four Seasons Home Plan', text: 'Year-round home pest control for ants, roaches, spiders, wasps and 30+ common household pests, four visits a year. Priced by yard size.' },
@@ -68,7 +68,7 @@ export default function Home() {
 
       {/* Kim (Dec 2026): the facility video (also on About) sits right under the hero. */}
       <section className="home-top-video" aria-label="Our facility">
-        <video src="/video/premier-k9-pest-program.mp4" poster="/video/premier-k9-pest-program.jpg" controls playsInline preload="none" aria-label="The Coastal K9 and Pest Solutions Premier K9 Pest Program: our 12-acre facility in Windsor, SC" />
+        <video src="/video/premier-k9-pest-program.mp4" poster="/video/premier-k9-pest-program.webp" controls playsInline preload="none" aria-label="The Coastal K9 and Pest Solutions Premier K9 Pest Program: our 12-acre facility in Windsor, SC" />
       </section>
 
       <section className="section" aria-labelledby="h-div">

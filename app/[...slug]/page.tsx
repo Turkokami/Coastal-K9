@@ -151,8 +151,8 @@ export default async function Route({ params }: { params: Promise<{ slug: string
   // On some pages the headline and Call button come first and the video sits under them (fix-first review, Dec 2026: phones).
   const banner = p.bannerVideo ? (
         <div className={`video-banner${p.bannerPhoto && img(p.bannerPhoto) ? ' vb-split' : ''}`}>
-          <video className="vb-d" src={`/video/${p.bannerVideo}-desktop.mp4`} poster={`/video/${p.bannerVideo}-poster.jpg`} muted loop playsInline preload="none" aria-label={p.bannerVideoLabel || ''} />
-          <video className="vb-m" src={`/video/${p.bannerVideo}-mobile.mp4`} poster={`/video/${p.bannerVideo}-poster.jpg`} muted loop playsInline preload="none" aria-label={p.bannerVideoLabel || ''} />
+          <video className="vb-d" src={`/video/${p.bannerVideo}-desktop.mp4`} poster={`/video/${p.bannerVideo}-poster.webp`} muted loop playsInline preload="none" aria-label={p.bannerVideoLabel || ''} />
+          <video className="vb-m" src={`/video/${p.bannerVideo}-mobile.mp4`} poster={`/video/${p.bannerVideo}-poster.webp`} muted loop playsInline preload="none" aria-label={p.bannerVideoLabel || ''} />
           {p.bannerVideoCaption ? <p className="vb-caption">{p.bannerVideoCaption}</p> : null}
           {p.bannerPhoto && img(p.bannerPhoto) ? <span className="vb-photo" dangerouslySetInnerHTML={{ __html: imgTag(p.bannerPhoto, undefined, { eager: true, sizes: '(max-width: 900px) 100vw, 42vw' }) }} /> : null}
           <BannerVideo />

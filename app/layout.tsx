@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from 'next';
-import '@fontsource/poppins/600.css';
-import '@fontsource/poppins/700.css';
+import './fonts.css';
 import '@fontsource/great-vibes/latin-400.css';
 import './globals.css';
 import Header from '@/components/Header';
@@ -30,6 +29,11 @@ export const viewport: Viewport = { themeColor: '#221f1a', width: 'device-width'
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en-US">
+      <head>
+        {/* Headings use Poppins; preload the two latin files so headlines don't wait on font discovery (Assignment 002-H). */}
+        <link rel="preload" href="/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        <link rel="preload" href="/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+      </head>
       <body>
         <Masthead />
         <Header />
