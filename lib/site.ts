@@ -13,6 +13,8 @@ export const SITE = {
   phoneHref: 'tel:+18032263155',
   smsHref: 'sms:+18032263155',
   email: 'Kim@ck9ps.com',
+  // SC Pest Control Operator Business License (Kim sent the certificate 12 Dec 2026). Renews every calendar year: update `expires` each January.
+  license: { number: 'B0004241', label: 'SC Pest Control Business License #B0004241', name: 'South Carolina Pest Control Operator Business License', issuer: 'Department of Pesticide Regulation, Clemson University', issuerUrl: 'https://www.clemson.edu/public/regulatory/pesticide-regulation/', expires: '2027-12-31' },
   // Service-area business, not open to the public (Kim, 8 Dec 2026): the street is never shown on the site or in schema.
   address: { street: '320 Wendy Lane', city: 'Windsor', region: 'SC', zip: '29856', country: 'US' },
   hours: [

@@ -33,7 +33,7 @@ export default function Footer() {
       <div className="wrap foot-creds">
         <span>Credentials:</span>
         {SITE.credentials.map((c) => (<a key={c.abbr} href={c.url} rel="noopener" target="_blank" title={c.name}>{c.abbr}</a>))}
-        <span>· FEMA US&amp;R-trained handler · Licensed pest control technician</span>
+        <span>· FEMA US&amp;R-trained handler · Licensed pest control technician · {SITE.license.label}</span>
       </div>
       <div className="wrap foot-legal">
         <span>© {year} {SITE.name}. All rights reserved.</span>
