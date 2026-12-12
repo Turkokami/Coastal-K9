@@ -23,17 +23,18 @@ const DIVISIONS: { href: string; img: string; video?: string; poster?: string; t
   { href: '/bed-bug-control/', img: 'dog-insp-bb', video: '/video/banner-desktop.mp4', poster: '/video/banner-poster.jpg', title: 'K9 Bed Bug Detection', text: 'Certified dogs find live bugs and viable eggs room by room. Discreet, documented and fast.' },
   { href: '/rodent-control/', img: 'img-4512', title: 'Rodent Removal & Exclusion', text: 'We clear rats and mice, seal the gaps they use to get in, and check that it held.' },
   { href: '/farm-rodent-control/', img: 'kim-rats-4', title: 'Chicken Coops, Barns & Hobby Farms', text: 'Rodent extermination around coops, feed rooms and hay lofts, without spreading poison where your animals live.' },
-  { href: '/home-pest-plan/', img: 'img-8828', title: 'Four Seasons Home Plan', text: 'Year-round general pest control for 30+ common household pests, four visits a year. Priced by yard size.' },
+  { href: '/home-pest-plan/', img: 'img-8828', title: 'General Pest Control: Four Seasons Home Plan', text: 'Year-round home pest control for ants, roaches, spiders, wasps and 30+ common household pests, four visits a year. Priced by yard size.' },
 ];
 
+// Checklist (Kim, 12 Dec 2026): General Pest Control chip first so the homepage links /pest-control/.
 // ChatGPT audit (Dec 2026): the "More services" chips split into homes and businesses, same links, no extra sections.
 const MORE_HOME = [
-  { href: '/bed-bug-treatment/', label: 'Bed Bug Treatment' }, { href: '/tournament-week-rental-bed-bug-inspection/', label: 'Tournament Week Rentals' }, { href: '/rat-mouse-control/', label: 'Mouse Removal & Cleanup' }, { href: '/mosquito-control/', label: 'Mosquito Control' },
+  { href: '/pest-control/', label: 'General Pest Control' }, { href: '/bed-bug-treatment/', label: 'Bed Bug Treatment' }, { href: '/tournament-week-rental-bed-bug-inspection/', label: 'Tournament Week Rentals' }, { href: '/rat-mouse-control/', label: 'Mouse Removal & Cleanup' }, { href: '/mosquito-control/', label: 'Mosquito Control' },
   { href: '/mole-control/', label: 'Mole Control' }, { href: '/fire-ant-control/', label: 'Fire Ant Control' }, { href: '/cockroach-control/', label: 'Cockroach Control' },
   { href: '/wildlife-removal/', label: 'Wildlife Inspection & Exclusion' },
 ];
 const MORE_BIZ = [
-  { href: '/commercial-pest-control/', label: 'Commercial Programs' }, { href: '/nationwide-k9-rodent-detection/', label: 'Nationwide Rodent Detection' },
+  { href: '/commercial-pest-control/', label: 'Commercial Pest Control' }, { href: '/nationwide-k9-rodent-detection/', label: 'Nationwide K9 Rodent Detection' },
   { href: '/goose-control/', label: 'Canada Goose Management' }, { href: '/bird-exclusion/', label: 'Bird Exclusion' }, { href: '/offshore-oil-rig-bed-bug-inspections/', label: 'Offshore Oil Rig Inspections' },
 ];
 
@@ -54,7 +55,7 @@ export default function Home() {
             <h1 className="hero-h1">Pest Control, Bed Bug &amp; Rodent Specialists in Aiken, SC</h1>
             <p className="hero-tag">Beyond Traditional Pest Control.</p>
             <p className="hero-what">Full-service residential and commercial pest control, certified K9 bed bug inspections, rodent removal and Canada goose management.</p>
-            <p className="hero-trust">Locally owned, woman-owned, licensed{SITE.insured ? ' and insured' : ''} (South Carolina Pest Control Business License No. {SITE.license.number}). Specialized K9 pest control and professional integrated pest management, serving Aiken, the CSRA and surrounding communities, with nationwide commercial rodent mitigation.</p>
+            <p className="hero-trust">Locally owned, woman-owned, licensed{SITE.insured ? ' and insured' : ''} (South Carolina Pest Control Business License No. {SITE.license.number}). Specialized K9 pest control and professional integrated pest management, serving Aiken, the CSRA and surrounding communities, with nationwide commercial K9 rodent mitigation.</p>
             <div className="hero-ctas">
               <a className="btn btn-primary btn-lg" href={SITE.phoneHref}>Call or Text {SITE.phone}</a>
               <a className="btn btn-outline-light btn-lg" href="#inspection">Request an Inspection</a>
@@ -74,8 +75,8 @@ export default function Home() {
         <div className="wrap">
           <div className="section-head">
             <span className="kicker">What we do</span>
-            <h2 id="h-div">Bed bug and rodent control for homes, farms and businesses</h2>
-            <p>Residential, commercial, multifamily and industrial. A certified detection team confirms what is there and where, before anyone treats.</p>
+            <h2 id="h-div">Pest control, bed bug and rodent services for homes, farms and businesses</h2>
+            <p>General pest control for homes and businesses, with a certified K9 detection team for bed bugs and rodents that confirms what is there and where, before anyone treats.</p>
           </div>
           <div className="cards cards-2">
             {DIVISIONS.map((d) => d.video ? (
@@ -132,7 +133,7 @@ export default function Home() {
           <div className="section-head">
             <span className="kicker">Service area</span>
             <h2 id="h-area">Serving Aiken, the CSRA &amp; the SC Midlands</h2>
-            <p>Same-week service within about 60 miles of our Windsor base, plus scheduled service across South Carolina, including Greenville and Charleston.</p>
+            <p>Same-week service within about 60 miles of our Windsor base, plus scheduled service across South Carolina, including Greenville and Charleston. General pest control is offered in South Carolina only. Nationwide, we provide <Link href="/bed-bug-control/">K9 bed bug inspections</Link> and <Link href="/nationwide-k9-rodent-detection/">K9 rodent detection and removal</Link>.</p>
           </div>
           <ul className="chips">
             {AREAS.map(([n, h]) => <li key={n}><Link href={h}>{n}</Link></li>)}

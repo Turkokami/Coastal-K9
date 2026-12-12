@@ -119,7 +119,7 @@ export const NAV: NavItem[] = [
       { label: 'K9 Rodent Detection & Abatement', href: '/k9-rodent-detection-aiken-sc/' },
       { label: 'Rodent Smoke Testing', href: '/rodent-smoke-testing/' },
       { label: 'Repairs & Exclusion', href: '/repairs/' },
-      { label: 'Nationwide Rodent Program', href: '/nationwide-k9-rodent-detection/' },
+      { label: 'Nationwide K9 Rodent Program', href: '/nationwide-k9-rodent-detection/' },
     ],
   },
   {
@@ -169,7 +169,7 @@ export const FOOTER_GROUPS = [
 export const KIND_PARENT: Record<string, { label: string; href: string } | null> = {
   service: { label: 'Services', href: '/services/' },
   commercial: { label: 'Commercial', href: '/commercial-pest-control/' },
-  nationwide: { label: 'Nationwide Rodent', href: '/nationwide-k9-rodent-detection/' },
+  nationwide: { label: 'Nationwide K9 Rodent', href: '/nationwide-k9-rodent-detection/' },
   'city-service': { label: 'Service Areas', href: '/service-areas/' },
   city: { label: 'Service Areas', href: '/service-areas/' },
   neighborhood: { label: 'Aiken', href: '/pest-control-aiken-south-carolina/' },
