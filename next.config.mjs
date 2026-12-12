@@ -13,10 +13,11 @@ const nextConfig = {
       { source: '/:type(page|post|category|post_tag|author|attachment|service|service-area|coupon)-sitemap:n(\\d*).xml', destination: '/sitemap.xml', permanent: true },
       { source: '/wp-sitemap-:rest(.+).xml', destination: '/sitemap.xml', permanent: true },
       { source: '/pest-library/eastern-subterranean-termite/', destination: '/pest-library/', permanent: true },
-      // wildlife removal taken off the site (Kim, 30 Nov 2026: not licensed for it right now)
+      // Wildlife: inspection & exclusion by Coastal K9 and Pest Solutions, trapping through a qualified partner
+      // (Assignment 002, Kim 11 Dec 2026). /wildlife-removal/ and /falconry-bird-abatement/ are live pages again.
+      // Old species addresses go to the wildlife page; no species is named there. /bat-removal/ stays on /services/.
       { source: '/bat-removal/', destination: '/services/', permanent: true },
-      { source: '/:animal(wildlife|opossum|armadillo|raccoon|squirrel|snake|beaver|coyote|skunk)-removal/', destination: '/services/', permanent: true },
-      { source: '/falconry-bird-abatement/', destination: '/bird-exclusion/', permanent: true },
+      { source: '/:animal(opossum|armadillo|raccoon|squirrel|snake|beaver|coyote|skunk)-removal/', destination: '/wildlife-removal/', permanent: true },
       { source: '/pest-library/:slug(bat|raccoon|eastern-gray-squirrel|virginia-opossum|nine-banded-armadillo)/', destination: '/pest-library/', permanent: true },
       // Georgia service taken off the site (Kim, 4 Dec 2026)
       { source: '/pest-control-:town(augusta|evans|grovetown|harlem|hephzibah|martinez|thomson|waynesboro)-ga/', destination: '/service-areas/', permanent: true },

@@ -24,3 +24,6 @@ had these pages and the wildlife/falconry wording on town, bird and service page
 3. Re-add its menu link in lib/site.ts (and the homepage list in app/page.tsx), and the
    wildlife group in PEST_GROUPS / SERVICE_PESTS in lib/content.ts if needed.
 4. Update the scope table in GUARDRAILS.md. Only do this once Kim confirms the license.
+
+## 11 Dec 2026 (Assignment 002)
+/falconry-bird-abatement/ is live again, rewritten from scratch as a partner service (the archived version claimed our own federal permit, species lists, Georgia and nationwide work, and pricing, so it was not restored as-is). A new /wildlife-removal/ page covers wildlife inspection and exclusion by us, with trapping through a qualified partner. /bat-removal/ and the wildlife pest library entries stay archived.

@@ -16,6 +16,8 @@ export type Page = {
   toc: { id: string; text: string }[]; citations: { name: string; url: string }[]; images: string[];
   date: string; modified: string; excerpt: string; words: number; noindex: boolean;
   citySvc?: { service: string; city: string };
+  /** Delivered by a partner, not by Coastal K9 and Pest Solutions: no Service node naming us as provider. */
+  partner?: boolean;
 };
 // credit: required attribution for photos used under a Creative Commons licence (shown under the image)
 export type Media = { alt: string; w: number; h: number; sizes: { w: number; h: number; src: string }[]; credit?: { text: string; author: string; href: string; license: string; licenseName: string } };
