@@ -335,6 +335,9 @@ a.card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); color:
 .social { display: flex; gap: 14px; flex-wrap: wrap; }
 .foot-creds, .foot-legal { display: flex; flex-wrap: wrap; gap: 8px 14px; border-top: 1px solid rgba(255, 255, 255, .08); padding-top: 16px; padding-bottom: 16px; font-size: .84rem; }
 .foot-creds a { color: var(--teal-300); font-weight: 700; }
+.foot-license { display: flex; flex-wrap: wrap; gap: 6px 14px; border-top: 1px solid rgba(255, 255, 255, .08); padding-top: 16px; padding-bottom: 16px; font-size: .84rem; }
+.foot-license a { color: var(--teal-300); font-weight: 700; text-underline-offset: 2px; }
+.k-docs { margin-top: 28px; font-weight: 600; }
 @media (max-width: 980px) { .foot-grid { grid-template-columns: 1fr 1fr; } .foot-nap { grid-column: 1 / -1; } }
 @media (max-width: 520px) { .foot-grid { grid-template-columns: 1fr; } }
 /* 44px tap targets on touch screens (Keystone audit, Dec 2026) */

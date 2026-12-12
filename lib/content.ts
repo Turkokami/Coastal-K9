@@ -214,7 +214,8 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/goose-control/': 'Canada Goose Control, Aiken & N. Augusta',
   '/repairs/': 'Rodent Exclusion & Pest-Proofing Repairs, Aiken SC',
   '/coastal-k9-blog/': 'K9 Detection & Pest Control Blog',
-  '/norway-rat-burrow-mitigation/': 'Norway Rat Burrows: A Field Guide',
+  '/norway-rat-burrow-mitigation/': 'Norway Rat Burrows: Signs, Behavior & Prevention',
+  '/nationwide-k9-rodent-detection/norway-rat-burrow-mitigation/': 'Commercial Norway Rat Burrow Mitigation with K9s',
   '/rodent-control-for-warehouses/': 'Why Bait Alone Fails in Warehouses',
   '/nationwide-k9-rodent-detection/food-processing/': 'Nationwide K9 Rodent Detection, Food Plants',
   '/food-processing-manufacturing-pest-control/': 'Food Plant Pest Control in South Carolina',
@@ -282,5 +283,5 @@ export const CROSS_LINKS: Record<string, string> = {
   '/pest-control-aiken-south-carolina/': 'Near campus? See <a href="/pest-control-usc-aiken-sc/">pest control around USC Aiken</a>.',
   '/pest-control-lexington-sc/': 'Also serving nearby <a href="/pest-control-gilbert-sc/">Gilbert, SC</a>.',
   '/norway-rat-burrow-mitigation/': 'This is our field guide to Norway rat burrows for homes and local properties. Running a food plant, farm or multi-site operation? See our <a href="/nationwide-k9-rodent-detection/norway-rat-burrow-mitigation/">commercial Norway rat burrow mitigation program</a>.',
-  '/nationwide-k9-rodent-detection/norway-rat-burrow-mitigation/': 'This page covers our commercial and nationwide burrow program. For a plain-language guide to spotting and dealing with Norway rat burrows around a home, read <a href="/norway-rat-burrow-mitigation/">Norway rat burrows: identify, treat &amp; prevent</a>.',
+  '/nationwide-k9-rodent-detection/norway-rat-burrow-mitigation/': 'This page covers our commercial and nationwide burrow program. For a plain-language guide to spotting and dealing with Norway rat burrows around a home, read our <a href="/norway-rat-burrow-mitigation/">Norway rat burrow field guide</a>.',
 };
