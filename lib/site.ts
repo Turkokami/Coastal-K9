@@ -51,7 +51,7 @@ export const SITE = {
   ],
   credentials: [
     { abbr: 'CPDA', name: 'Canine Pest Detection Association', url: 'https://www.caninepestdetection.org/' },
-    { abbr: 'ICRWDA', name: 'International Casino Resort Working Dogs Association', url: 'https://icrwda.org/' },
+    { abbr: 'ICRWDA', name: 'International Casino & Resort Working Dog Association', url: 'https://icrwda.org/' },
   ],
   logo: '/brand/logo.webp',
   areaServed: [
