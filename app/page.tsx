@@ -53,7 +53,7 @@ export default function Home() {
             {/* Kim (7 Dec 2026): title block from her suggested layout, brand written in full. */}
             <p className="hero-brand">Coastal K9 <span className="hero-brand-2">and Pest Solutions</span></p>
             <h1 className="hero-h1">Pest Control, Bed Bug &amp; Rodent Specialists in Aiken, SC</h1>
-            <p className="hero-tag">Beyond Traditional Pest Control.</p>
+            <p className="hero-tag">A unique pest company that goes beyond pest control using K9 technology. Detection first, every time.</p>
             <p className="hero-what">Full-service residential and commercial pest control, certified K9 bed bug inspections, rodent removal and Canada goose management.</p>
             <p className="hero-trust">Locally owned, woman-owned, licensed{SITE.insured ? ' and insured' : ''} (South Carolina Pest Control Business License No. {SITE.license.number}). Specialized K9 pest control and professional integrated pest management, serving Aiken, the CSRA and surrounding communities, with nationwide commercial K9 rodent mitigation.</p>
             <div className="hero-ctas">
