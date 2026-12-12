@@ -9,7 +9,7 @@ export const SITE = {
   formerName: 'UCPaWS',
   alternateNames: ['UCPaWS'],
   renamePath: '/ucpaws/',
-  tagline: 'Detection Before Treatment. Every Time.',
+  tagline: 'A unique pest company that goes beyond pest control using K9 technology. Detection first, every time.',
   phone: '803-226-3155',
   phoneHref: 'tel:+18032263155',
   smsHref: 'sms:+18032263155',
