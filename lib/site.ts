@@ -3,7 +3,8 @@ export const SITE = {
   url: 'https://ck9ps.com',
   name: 'Coastal K9 and Pest Solutions',
   shortName: 'Coastal K9 and Pest Solutions',
-  legalName: 'Coastal K9 and Pest Solutions',
+  // Legal entity exactly as printed on SC license B0004241. The public brand name stays `name`.
+  legalName: 'Coastal K9 & Pest Solutions LLC',
   // Former name (rebrand). Shown in the footer, the About page and /ucpaws/, and as schema alternateName.
   formerName: 'UCPaWS',
   alternateNames: ['UCPaWS'],
@@ -15,8 +16,9 @@ export const SITE = {
   email: 'Kim@ck9ps.com',
   // SC Pest Control Operator Business License (Kim sent the certificate 12 Dec 2026). Renews every calendar year: update `expires` each January.
   license: { number: 'B0004241', label: 'SC Pest Control Business License #B0004241', name: 'South Carolina Pest Control Operator Business License', issuer: "Clemson University's Department of Pesticide Regulation", issuerUrl: 'https://www.clemson.edu/public/regulatory/pesticide-regulation/licensing/index.html', expires: '2027-12-31' },
-  // Assignment 002-B: "Licensed and Insured" wording. Insurance coverage is confirmed by Kim's merge OK of PR 117; no policy numbers are ever shown.
-  insured: true,
+  // Assignment 002-C: keep false until Kim confirms current insurance coverage. When true, the footer says "Licensed and Insured"
+  // and the homepage trust line adds "fully insured". Never show policy numbers.
+  insured: false,
   // Service-area business, not open to the public (Kim, 8 Dec 2026): the street is never shown on the site or in schema.
   address: { street: '320 Wendy Lane', city: 'Windsor', region: 'SC', zip: '29856', country: 'US' },
   hours: [

@@ -33,6 +33,7 @@ export function coreNodes() {
       areaServed: SITE.areaServed.map((c) => ({ '@type': 'City', name: c.includes(',') ? c : `${c}, SC` })),
       founder: { '@id': PERSON_ID },
       foundingDate: '2020',
+      legalName: SITE.legalName,
       identifier: { '@type': 'PropertyValue', propertyID: 'SC Pest Control Business License', value: SITE.license.number },
       hasCredential: { '@type': 'EducationalOccupationalCredential', credentialCategory: 'license', name: SITE.license.name, identifier: SITE.license.number, validIn: { '@type': 'AdministrativeArea', name: 'South Carolina' }, recognizedBy: { '@type': 'GovernmentOrganization', name: SITE.license.issuer, url: SITE.license.issuerUrl } },
       // the business's own profiles plus its Google Maps listing; Kim's personal LinkedIn stays on the founder node
