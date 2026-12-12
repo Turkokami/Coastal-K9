@@ -192,6 +192,10 @@ export const shortTitle = (p: Page) => plain(p.h1 || p.title).replace(/\s*[—�
 
 const BRAND = ' | Coastal K9 and Pest Solutions';
 const TITLE_OVERRIDES: Record<string, string> = {
+  '/commercial-pest-compliance-in-south-carolina/': 'Commercial Pest Compliance in SC: What Auditors Check',
+  '/white-nose-syndrome/': 'White-Nose Syndrome in South Carolina Bats: What to Know',
+  '/banana-spider-in-south-carolina-the-beneficial-giant-in-your-backyard/': 'Banana Spiders in SC: Identification, Bites & When to Act',
+  '/bird-control-north-augusta-sc/': 'Bird Control in North Augusta, SC: Pigeons & Starlings',
   // Keyword pass (Kim, 30 Nov 2026): use the phrases people search, e.g. removal and inspection.
   '/rodent-control/': 'Rodent Removal & Exclusion Specialists, Aiken SC',
   '/bed-bug-control/': 'Bed Bug Exterminator in Aiken, SC: K9 Inspection',
@@ -219,14 +223,14 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/rodent-control-for-warehouses/': 'Why Bait Alone Fails in Warehouses',
   '/nationwide-k9-rodent-detection/food-processing/': 'Nationwide K9 Rodent Detection, Food Plants',
   '/food-processing-manufacturing-pest-control/': 'Food Plant Pest Control in South Carolina',
-  '/brown-recluse-spiders-natural-history-behavior-and-the-truth-about-south-carolina/': 'Brown Recluse Spiders in South Carolina: The Truth',
+  '/brown-recluse-spiders-natural-history-behavior-and-the-truth-about-south-carolina/': 'Brown Recluse in South Carolina: How to Identify It',
   '/signs-of-bed-bugs-in-your-south-carolina-home-and-what-to-do-next/': 'Signs of Bed Bugs in Your SC Home and What to Do',
   '/k9-bed-bug-inspections-for-healthcare-facilities/': 'K9 Bed Bug Inspections for Healthcare & Senior Living',
   '/bird-control-for-commercial-rooftops/': 'Bird Control for Commercial Rooftops & Loading Docks',
   '/10-questions-about-selecting-training-and-hiring-detection-dogs/': '10 Questions About Hiring Detection Dogs',
   '/14-questions-about-bed-bug-treatment-prevention-and-protection/': '14 Questions About Bed Bug Treatment & Prevention',
   '/black-widow-spiders-in-aiken-county/': 'Black Widow Spiders in Aiken County',
-  '/k9-bed-bug-inspections-for-hotels/': 'K9 Bed Bug Inspections for Hotels',
+  '/k9-bed-bug-inspections-for-hotels/': 'Hotel Bed Bug Inspections with K9 Teams: A Manager’s Guide',
   '/rodent-smoke-testing/': 'Rodent Smoke Testing for Sewer Rats in South Carolina',
   '/goose-control-for-hoas-parks-schools/': 'Goose Control for HOAs, Parks & Schools',
   '/fire-ant-control/': 'Fire Ant Control & Treatment in Aiken, SC',
