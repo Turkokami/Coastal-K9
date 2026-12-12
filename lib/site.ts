@@ -98,7 +98,7 @@ const COMMERCIAL = [
   { label: 'Schools & Student Housing', href: '/schools-student-housing-pest-control/' },
   { label: 'HOAs, Golf Courses & Campuses', href: '/hoa-golf-course-goose-management/' },
   { label: 'Offshore Oil Rigs', href: '/offshore-oil-rig-bed-bug-inspections/' },
-  { label: 'Nationwide K9 Rodent Program', href: '/nationwide-k9-rodent-detection/' },
+  { label: 'Nationwide Services', href: '/nationwide-k9-rodent-detection/' },
 ];
 
 // Menu is organised by the problem a customer has. ChatGPT audit (Dec 2026): trimmed for phones (no item listed twice,
@@ -119,7 +119,7 @@ export const NAV: NavItem[] = [
       { label: 'K9 Rodent Detection & Abatement', href: '/k9-rodent-detection-aiken-sc/' },
       { label: 'Rodent Smoke Testing', href: '/rodent-smoke-testing/' },
       { label: 'Repairs & Exclusion', href: '/repairs/' },
-      { label: 'Nationwide K9 Rodent Program', href: '/nationwide-k9-rodent-detection/' },
+      { label: 'Nationwide Services', href: '/nationwide-k9-rodent-detection/' },
     ],
   },
   {
