@@ -33,7 +33,14 @@ export default function Footer() {
       <div className="wrap foot-creds">
         <span>Credentials:</span>
         {SITE.credentials.map((c) => (<a key={c.abbr} href={c.url} rel="noopener" target="_blank" title={c.name}>{c.abbr}</a>))}
-        <span>· FEMA US&amp;R-trained handler · Licensed pest control technician · {SITE.license.label}</span>
+        <span>· FEMA US&amp;R-trained handler · Licensed pest control technician</span>
+      </div>
+      {/* Assignment 002-B: license block on every page, with a link to the licensing authority's "Verify a license" page. */}
+      <div className="wrap foot-license">
+        <b>{SITE.name}</b>
+        {SITE.insured ? <span>Licensed and Insured</span> : <span>Licensed</span>}
+        <span>South Carolina Pest Control Business License No. {SITE.license.number}</span>
+        <span>Licensed through {SITE.license.issuer}. <a href={SITE.license.issuerUrl} target="_blank" rel="noopener">Verify licensing</a></span>
       </div>
       <div className="wrap foot-legal">
         <span>© {year} {SITE.name}. All rights reserved.</span>

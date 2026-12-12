@@ -93,6 +93,7 @@ export default async function Route({ params }: { params: Promise<{ slug: string
             <p><b>{SITE.name}</b><br />{SITE.address.city}, {SITE.address.region} {SITE.address.zip}<br />
               <a href={SITE.phoneHref}>{SITE.phone}</a> · <a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
             <p>{SITE.hours.map((h) => `${h.label}: ${h.value}`).join(' · ')}</p>
+            <p>South Carolina Pest Control Business License No. {SITE.license.number}, issued by {SITE.license.issuer}. <a href={SITE.license.issuerUrl} target="_blank" rel="noopener">Verify licensing</a></p>
             <iframe loading="lazy" title="Map: Coastal K9 and Pest Solutions, Windsor SC" src="https://www.google.com/maps?q=Windsor,+SC+29856&output=embed" style={{ width: '100%', minHeight: 360, border: 0, borderRadius: 14 }} />
           </article>
         </div>
@@ -174,6 +175,7 @@ export default async function Route({ params }: { params: Promise<{ slug: string
           {localCall(p) ? <p className="local-call" dangerouslySetInnerHTML={{ __html: localCall(p)! }} /> : null}
           {CROSS_LINKS[p.path] ? <p className="k-xref" dangerouslySetInnerHTML={{ __html: CROSS_LINKS[p.path] }} /> : null}
           {p.kind === 'hub-blog' ? <>{listing}<div dangerouslySetInnerHTML={{ __html: body }} /></> : <><div dangerouslySetInnerHTML={{ __html: body }} />{listing}</>}
+          {['commercial', 'nationwide'].includes(p.kind) ? <p className="k-docs">Professional licensing, insurance documentation and applicable K9 certifications are available upon request.</p> : null}
           {['service', 'city-service', 'commercial', 'city', 'neighborhood', 'nationwide'].includes(p.kind) ? <FounderCard /> : null}
           {SERVICE_PESTS[p.path] ? (
             <section aria-labelledby="pests-h" className="k-intro" style={{ marginTop: 32 }}>
