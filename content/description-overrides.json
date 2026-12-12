@@ -1,7 +1,7 @@
 {
  "_note": "Meta descriptions that replace the legacy ones in pages.json (Bing flagged them as too short, Nov 2026). Applied at runtime in lib/content.ts, so re-running tools/extract.py does not undo them. Keep each page-specific, 120-160 characters, and true to what the page says.",
  "/bird-exclusion-explained/": "Bird exclusion explained: when to use netting, spikes or wire, why scare devices fail, and how the right spec stops pigeons and starlings from coming back.",
- "/brown-recluse-spiders-natural-history-behavior-and-the-truth-about-south-carolina/": "Brown recluse natural history and behavior, how to tell it from look-alikes, and what peer-reviewed records show: verified finds in South Carolina are rare.",
+ "/brown-recluse-spiders-natural-history-behavior-and-the-truth-about-south-carolina/": "Brown recluse spiders in South Carolina: how to identify one by its eyes, the common look-alike, what research shows, and what to do if you find one.",
  "/joro-spider-in-sc/": "The Joro spider in South Carolina: where this invasive orbweaver came from, how it spreads and behaves, and what the scary flying-spider headlines get wrong.",
  "/pest-control-charleston-sc/": "Pest control in Charleston, SC: cockroaches, rodents, ants and exclusion, plus K9 bed bug screening, and why humid coastal nights keep buildings damp.",
  "/pest-control-greenville-sc/": "Pest control in Greenville, SC, including converted mill apartments: roaches, rodents, ants and exclusion, plus K9 bed bug screening across shared buildings.",
@@ -40,9 +40,9 @@
  "/k9-rodent-detection-aiken-sc/": "Rat and mouse removal in Aiken: certified K9 teams find live activity in barns, crawl spaces and walls, then we seal the building. Call 803-226-3155.",
  "/k9-rodent-detection-columbia-sc/": "Rat and mouse removal in Columbia, from Olympia mill village crawl spaces to restaurants: K9 teams find live activity, then we seal the building.",
  "/k9-rodent-detection-lexington-sc/": "Rat and mouse removal in Lexington and the western Midlands: K9 teams pinpoint live activity, then we seal the gaps that let rodents inside.",
- "/k9-rodent-detection-north-augusta-sc/": "Rat and mouse removal in North Augusta: K9 teams locate live activity inside walls and crawl spaces, then we seal the entry points for good.",
+ "/k9-rodent-detection-north-augusta-sc/": "Rat and mouse removal in North Augusta, SC. K9 detection, targeted rodent removal and exclusion to help reduce the risk of reinfestation.",
  "/k9-bed-bug-detection-aiken-sc/": "Bed bug inspection in Aiken with certified K9s, from Winter Colony homes to downtown rentals and inns. Live bugs and eggs found room by room.",
- "/k9-bed-bug-detection-columbia-sc/": "Bed bug inspection in Columbia with certified K9s: student rentals near USC, Shandon and Rosewood homes, hotels and senior living. Discreet.",
+ "/k9-bed-bug-detection-columbia-sc/": "K9 bed bug inspections in Columbia, SC for apartments, student rentals, hotels and care homes. Certified dogs find live bed bugs; dated, photographed results.",
  "/k9-bed-bug-detection-lexington-sc/": "Bed bug inspection in Lexington and around Lake Murray with certified K9s: homes, short-term rentals and inns screened room by room, discreetly.",
  "/k9-bed-bug-detection-north-augusta-sc/": "Bed bug inspection in North Augusta with certified K9s, from Hammond's Ferry and Riverside Village to river-corridor rentals. Room by room.",
  "/pest-control-graniteville-sc/": "Pest control and rodent removal for Graniteville's mill-village cottages: ants, roaches, spiders, rats, mice and bed bugs, with K9 detection.",
@@ -89,5 +89,12 @@
  "/pest-library/carpenter-bee-vs-bumble-bee/": "Carpenter bee or bumble bee? Tell them apart by the shiny bare abdomen, nesting habits and the round holes in wood, with a side-by-side chart for SC homes.",
  "/ucpaws/": "UCPaWS (Urban Canine Pest and Wildlife Solutions) is now Coastal K9 and Pest Solutions: the same family-owned K9 pest company in Windsor, SC. Call 803-226-3155.",
  "/pest-library/smokybrown-vs-american-cockroach/": "Smokybrown or American cockroach? Compare size, color and where each lives around SC homes, from mulch beds to drains, with a side-by-side chart.",
- "/10-questions-about-selecting-training-and-hiring-detection-dogs/": "Answers to 10 common questions about selecting, training, certifying and hiring professional detection dogs, from hunt drive and breed to certification."
+ "/10-questions-about-selecting-training-and-hiring-detection-dogs/": "Answers to 10 common questions about selecting, training, certifying and hiring professional detection dogs, from hunt drive and breed to certification.",
+ "/bird-control-north-augusta-sc/": "Bird control in North Augusta, SC: pigeons, starlings and sparrows identified first, then netting, ledge conversion and vent sealing to keep them out.",
+ "/banana-spider-in-south-carolina-the-beneficial-giant-in-your-backyard/": "How to identify banana spiders (golden silk orbweavers) in South Carolina, how they differ from Joro spiders, whether they bite, and when to call.",
+ "/k9-bed-bug-inspections-for-hotels/": "A hotel manager’s guide to bed bugs: why clean hotels still get them, what an incident costs, how K9 inspection programs work, and a response checklist.",
+ "/pest-control-trenton-sc/": "Pest control in Trenton, SC for older homes, farms and outbuildings: rodent removal and sealing, roach control and K9 bed bug detection. 803-226-3155.",
+ "/white-nose-syndrome/": "White-nose syndrome has killed millions of bats and reached South Carolina in 2013. What the disease is, how it spreads, and what to do if bats are near you.",
+ "/commercial-pest-compliance-in-south-carolina/": "What South Carolina food inspectors and third-party auditors look for in a commercial pest program, why documentation matters, and how to prepare.",
+ "/14-questions-about-bed-bug-treatment-prevention-and-protection/": "Fourteen answers on bed bug treatment and prevention: heat, steam and other options, travel and furniture risks, encasements, and why self-treatment fails."
 }
