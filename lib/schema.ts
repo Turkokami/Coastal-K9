@@ -1,5 +1,6 @@
 import { SITE } from './site';
 import { MEDIA, Page, plain, PAGES } from './content';
+import { offerCatalog } from './territory';
 
 const U = (p: string) => SITE.url + p;
 export const LB_ID = U('/#localbusiness');
@@ -26,7 +27,7 @@ export function coreNodes() {
       '@type': ['LocalBusiness', 'ProfessionalService'], '@id': LB_ID, name: SITE.name, alternateName: [...SITE.alternateNames], url: U('/'),
       logo: { '@type': 'ImageObject', url: U(SITE.logo) }, image: U('/brand/og-default.jpg'),
       slogan: SITE.tagline,
-      description: 'Family-owned and woman-owned K9 detection and pest solutions company in Windsor, SC, with certified detection dogs — general pest control, bed bug treatment and K9 goose management in South Carolina, plus K9 bed bug detection, K9 rodent detection, K9 rodent abatement and rodent exclusion nationwide.',
+      description: 'Family-owned and woman-owned K9 detection and pest solutions company in Windsor, SC, with certified detection dogs — general pest control within about 50 miles of Windsor (Aiken, North Augusta, Graniteville, Columbia and Lexington), bed bug treatment and K9 goose management across South Carolina, plus K9 bed bug detection, K9 rodent detection, K9 rodent abatement, rodent exclusion and rodent repairs nationwide.',
       telephone: '+1-' + SITE.phone, email: SITE.email, priceRange: '$$',
       address: { '@type': 'PostalAddress', addressLocality: SITE.address.city, addressRegion: SITE.address.region, postalCode: SITE.address.zip, addressCountry: SITE.address.country },
       openingHoursSpecification: SITE.hours.filter((h) => h.days.length).map((h) => ({ '@type': 'OpeningHoursSpecification', dayOfWeek: h.days, opens: h.opens, closes: h.closes })),
@@ -40,6 +41,8 @@ export function coreNodes() {
       hasMap: SITE.readReviewsUrl,
       sameAs: [...SITE.social.filter((s) => s.name !== 'LinkedIn').map((s) => s.url), SITE.readReviewsUrl, SITE.bbb.url],
       knowsAbout: ['Canine scent detection', 'Bed bug detection', 'Rodent detection', 'Mole control', 'Norway rat burrow mitigation', 'Integrated pest management', 'Canada goose management', 'Bird exclusion', 'Rodent exclusion'],
+      // Revision 3-B.4: cumulative service territories (Kim, 13 Dec 2026) — nationwide, plus South Carolina, plus the ~50-mile local area
+      hasOfferCatalog: offerCatalog(),
     },
     { '@type': 'WebSite', '@id': WEBSITE_ID, url: U('/'), name: SITE.name, publisher: { '@id': LB_ID }, inLanguage: 'en-US' },
     {
@@ -80,6 +83,9 @@ const CITY_SERVICE_TYPE: Record<string, string> = {
 };
 /** The service a page offers, in plain words (the hero eyebrow is a display label, not a service type). */
 function serviceType(p: Page): string {
+  // Revision 3-B.4: a page can name its own service type, e.g. Charleston/Greenville offer specialty services only (no general pest control).
+  const own = (p as Page & { serviceType?: string }).serviceType;
+  if (own) return own;
   if (p.kind === 'city' || p.kind === 'neighborhood') return 'Pest control';
   if (p.citySvc && CITY_SERVICE_TYPE[p.citySvc.service]) return CITY_SERVICE_TYPE[p.citySvc.service];
   return plain(p.h1).replace(/\s+(in|for|across)\s+.*$/i, '').replace(/\s*[—–:|].*$/, '').trim();
@@ -101,6 +107,8 @@ function areaServed(p: Page) {
     return { '@type': 'Place', name: `${place}, SC`, containedInPlace: { '@type': 'AdministrativeArea', name: 'Aiken County, SC' } };
   }
   if (p.kind === 'nationwide') return { '@type': 'Country', name: 'United States' };
+  if (p.area === 'United States') return { '@type': 'Country', name: 'United States' };
+  if (p.area === 'South Carolina') return { '@type': 'State', name: 'South Carolina' };
   return { '@type': 'AdministrativeArea', name: 'CSRA and South Carolina Midlands' };
 }
 

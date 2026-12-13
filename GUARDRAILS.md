@@ -14,8 +14,8 @@ Source: live ck9ps.com as published by the client, captured 2026-11-08. Not inde
 | K9 rodent abatement | OK to say "K9 rodent detection and abatement" (Kim 9 Dec 2026) | /k9-rodent-detection-aiken-sc/, menu |
 | Bed bug follow-up | Follow-up verification inspection is included in the treatment price (Kim 9 Dec 2026) | /bed-bug-control/, /bed-bug-treatment/ |
 | Nationwide | "more than 15 companies" supported | homepage, nationwide pages |
-| Geographic service policy (Kim, owner-approved, 12 Dec 2026) | Nationwide: K9 bed bug detection, K9 rodent detection, K9 rodent abatement, rodent exclusion. South Carolina only: residential and commercial general pest control, bed bug treatment, K9 goose management. Never imply pesticide licensing outside SC (pesticide work elsewhere is done by a company licensed in that state). Do not restrict nationwide services to commercial rodent detection only. Detection, abatement and exclusion are separate but complementary. No permanent exclusion guarantees or "rodents will never return". | homepage, footer, contact, services, nationwide, rodent, bed bug, commercial, media, About, schema |
-| Geographic wording, K9 terms (Assignment 002-H, Kim 12 Dec 2026) | Standard wording: "Coastal K9 & Pest Solutions provides nationwide K9 bed bug detection, K9 rodent detection, K9 rodent abatement and rodent exclusion. Residential and commercial general pest control, bed bug treatment and K9 goose management are available in South Carolina." (or an accurate variation). K9 bed bug detection, K9 rodent detection and K9 rodent abatement always carry "K9". Rodent exclusion stands on its own: never call it "K9 rodent exclusion" unless that job actually uses dogs, and never imply dogs are required for exclusion. Definitions: K9 detection = trained dogs locate and confirm evidence of target pest activity; K9 rodent abatement = trained dogs track down live rodents and assist in their removal; rodent exclusion = finding and correcting entry points, with removal and inspection so no animals are sealed inside. Never market exclusion as a permanent guarantee. | site-wide |
+| Geographic service policy | SUPERSEDED 13 Dec 2026 by the cumulative matrix in "Service territories" below (the 12 Dec "South Carolina only: general pest control" wording is no longer correct). Still applies: never imply pesticide licensing outside SC (pesticide work elsewhere is done by a company licensed in that state); do not restrict nationwide services to commercial rodent detection only; detection, abatement and exclusion are separate but complementary; no permanent exclusion guarantees or "rodents will never return". | site-wide |
+| Geographic wording, K9 terms (Assignment 002-H, Kim 12 Dec 2026) | Standard wording: "Coastal K9 & Pest Solutions provides K9 bed bug detection, K9 rodent detection, K9 rodent abatement, rodent exclusion and rodent repairs nationwide. Anywhere in South Carolina we add bed bug treatment and K9 goose management, and within about 50 miles of our Windsor base, general pest control." (or an accurate variation that follows the cumulative matrix below). K9 bed bug detection, K9 rodent detection and K9 rodent abatement always carry "K9". Rodent exclusion stands on its own: never call it "K9 rodent exclusion" unless that job actually uses dogs, and never imply dogs are required for exclusion. Definitions: K9 detection = trained dogs locate and confirm evidence of target pest activity; K9 rodent abatement = trained dogs track down live rodents and assist in their removal; rodent exclusion = finding and correcting entry points, with removal and inspection so no animals are sealed inside. Never market exclusion as a permanent guarantee. | site-wide |
 | Other companies (Kim, 12 Dec 2026) | Never criticize or compare Coastal K9 with other pest control companies ("Just simply say what we do"). Other pest companies hire Coastal K9 as a vendor. Describe only our own process. | site-wide |
 | Socials | Coastal K9 business Page (facebook.com/Ck9ps, Kim 29 Nov 2026, was share link 19jsuB4sPb; replaces her personal profile in the footer), Kim's personal Facebook (facebook.com/share/1Dp7K8SPGU, Kim 29 Nov 2026: About page founder bio next to the business Page link, and Person sameAs), instagram coastalk9ps (Kim renamed it 30 Nov 2026; was ucpaws.k9.rodent.detection), LinkedIn kimberly-camera-7bb49b259 | footer, sameAs |
 | GTM | GTM-NMPGCW4 (from live site) | components/Analytics.tsx |
@@ -40,3 +40,23 @@ Excluded from the build on purpose: two images that look AI-generated presented 
 The legacy city/neighborhood pages said the opposite in ~69 places ("we do not offer mosquito programs or lawn work",
 "we do not trap … a raccoon"). Those sentences are rewritten at build time from
 `content/scope-fixes.json` (applied to body text and FAQ answers before schema is generated).
+
+## Service territories (cumulative) — AUTHORITATIVE (Kim, Revision 3-B.4, 13 Dec 2026)
+Territories build on each other; they are not separate or mutually exclusive. Every website change, SEO change, geographic expansion and marketing activity must follow this matrix. Code: `lib/territory.ts` (lists, `ServiceCoverage` block, LocalBusiness `hasOfferCatalog`).
+
+| Service | Nationwide | Anywhere in South Carolina | Local area (about 50 miles of Windsor) |
+|---|---|---|---|
+| K9 bed bug detection | Yes | Yes | Yes |
+| K9 rodent detection | Yes | Yes | Yes |
+| K9 rodent abatement | Yes | Yes | Yes |
+| Rodent exclusion | Yes | Yes | Yes |
+| Rodent repairs | Yes | Yes | Yes |
+| Bed bug treatment | No | Yes | Yes |
+| K9 goose management | No | Yes | Yes |
+| General pest control (incl. ant, cockroach, spider, mosquito control) | No | No | Yes |
+| Termite services | Never | Never | Never |
+
+- Local area = within about 50 miles of Windsor, SC: Aiken, North Augusta, Graniteville, Columbia, Lexington (Kim, 13 Dec 2026), plus the CSRA/Midlands towns that have pages on the site. Charleston and Greenville are South Carolina tier (no general pest control there).
+- South Carolina pages must not leave out nationwide services because they are "national". Local pages must not leave out specialty services because they are "pest control" pages.
+- Never label a South Carolina service (bed bug treatment, goose management) or a local service as nationwide.
+- Homepage "same-week service within about 60 miles" stays (Kim, 13 Dec 2026); it is a scheduling promise, not the general pest boundary.
