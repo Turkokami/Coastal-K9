@@ -556,3 +556,8 @@ a.card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); color:
 .ctaband-reviews blockquote span { color: #f5b942; letter-spacing: 1px; margin-right: 4px; }
 .ctaband-reviews figcaption { margin-top: 8px; font-size: .85rem; color: #d9cdb8; }
 .k-bottom-form { margin: 40px 0 8px; }
+/* Rev 3-B.5: service coverage block — chips wrap in rows on phones instead of one per line */
+.content .k-coverage ul.chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0 0 14px; list-style: none; }
+.content .k-coverage ul.chips li { margin: 0; padding: 0; list-style: none; }
+.content .k-coverage ul.chips li::before { content: none; }
+.content .k-coverage h3 { font-size: 1rem; margin: 14px 0 8px; }
