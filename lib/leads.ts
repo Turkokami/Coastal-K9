@@ -22,7 +22,7 @@ const TOPICS: { re: RegExp; service: string; sms: string }[] = [
   { re: /cockroach|roach/, service: 'Cockroach Control', sms: 'cockroach' },
   { re: /fly-control/, service: 'Fly Control', sms: 'fly' },
   { re: /goose/, service: 'Goose Management', sms: 'goose' },
-  { re: /falconry/, service: 'Falconry Bird Abatement (Partner)', 'Armadillo Removal & Exclusion', sms: 'falconry bird abatement' },
+  { re: /falconry/, service: 'Falconry Bird Abatement (Partner)', sms: 'falconry bird abatement' },
   { re: /wildlife|armadillo/, service: 'Armadillo Removal & Exclusion', sms: 'armadillo' },
   { re: /bird/, service: 'Bird Exclusion', sms: 'bird' },
 ];
