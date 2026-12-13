@@ -57,6 +57,9 @@ Territories build on each other; they are not separate or mutually exclusive. Ev
 | Termite services | Never | Never | Never |
 
 - Local area = within about 50 miles of Windsor, SC: Aiken, North Augusta, Graniteville, Columbia, Lexington (Kim, 13 Dec 2026), plus the CSRA/Midlands towns that have pages on the site. Charleston and Greenville are South Carolina tier (no general pest control there).
+- Boundary basis (Rev 3-B.5): straight-line distance from Windsor town centre; every town page except Charleston (~104 mi) and Greenville (~107 mi) is inside 50 miles (Irmo ~46, Columbia ~45, Orangeburg ~38). Driving distances are longer; Irmo and Orangeburg await Kim's confirmation. The ~60-mile same-week wording never widens the general pest area.
+- Statewide pages name Charleston, Greenville, Myrtle Beach, Hilton Head Island, Columbia, Lexington, Aiken, North Augusta, Graniteville, Wagener and Williston as examples; the services cover all of South Carolina.
+- Structured data: name places only. Never publish coordinates, a map point or a GeoCircle centre for the business (privacy, Rev 3-B.5).
 - South Carolina pages must not leave out nationwide services because they are "national". Local pages must not leave out specialty services because they are "pest control" pages.
 - Never label a South Carolina service (bed bug treatment, goose management) or a local service as nationwide.
 - Homepage "same-week service within about 60 miles" stays (Kim, 13 Dec 2026); it is a scheduling promise, not the general pest boundary.

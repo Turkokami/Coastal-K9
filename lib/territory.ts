@@ -1,3 +1,4 @@
+import { SITE } from './site';
 /**
  * Cumulative service territory matrix — AUTHORITATIVE business rule (Kim, 13 Dec 2026, Revision 3-B.4).
  * Territories build on each other: South Carolina gets every nationwide service plus the SC services;
@@ -20,7 +21,7 @@ export const SOUTH_CAROLINA: Svc[] = [
 ];
 export const LOCAL: Svc[] = [
   { label: 'General pest control', href: '/pest-control/' },
-  { label: 'Ant control', href: '/fire-ant-control/' },
+  { label: 'Ant control', href: '/pest-control/' }, // general ant work (incl. fire and carpenter ants) is on /pest-control/; /fire-ant-control/ is lawn fire ants only
   { label: 'Cockroach control', href: '/cockroach-control/' },
   { label: 'Spider control', href: '/spider-control/' },
   { label: 'Mosquito control', href: '/mosquito-control/' },
@@ -37,8 +38,14 @@ export const SERVICE_TIER: Record<string, Tier> = {
   '/pest-control/': 'local', '/home-pest-plan/': 'local', '/cockroach-control/': 'local', '/spider-control/': 'local', '/mosquito-control/': 'local', '/fire-ant-control/': 'local',
 };
 
-/** Windsor, SC and a ~50-mile (80.5 km) radius, for structured data. */
-export const LOCAL_GEO = { '@type': 'GeoCircle', geoMidpoint: { '@type': 'GeoCoordinates', latitude: 33.4785, longitude: -81.5109 }, geoRadius: 80467 };
+/** Statewide (SC tier) pages name these places; the services are available anywhere in South Carolina, not only here (Rev 3-B.5). */
+export const SC_PLACES = 'Charleston, Greenville, Myrtle Beach, Hilton Head Island, Columbia, Lexington, Aiken, North Augusta, Graniteville, Wagener and Williston';
+
+/**
+ * Local area for structured data: the towns we serve within about 50 miles of Windsor, as named places.
+ * Rev 3-B.5 privacy check: no coordinates or map point are published (a centre point could be mistaken for a private address).
+ */
+export const LOCAL_TOWNS = SITE.areaServed.filter((c) => c !== 'Charleston' && c !== 'Greenville');
 
 export function offerCatalog() {
   const cat = (name: string, area: object, list: Svc[]) => ({
@@ -50,7 +57,7 @@ export function offerCatalog() {
     itemListElement: [
       cat('Nationwide services', { '@type': 'Country', name: 'United States' }, NATIONWIDE),
       cat('South Carolina services (in addition to all nationwide services)', { '@type': 'State', name: 'South Carolina' }, SOUTH_CAROLINA),
-      cat('Local services within about 50 miles of Windsor, SC (in addition to all nationwide and South Carolina services)', LOCAL_GEO, LOCAL),
+      cat('Local services within about 50 miles of Windsor, SC (in addition to all nationwide and South Carolina services)', LOCAL_TOWNS.map((c) => ({ '@type': 'City', name: `${c}, SC` })), LOCAL),
     ],
   };
 }
