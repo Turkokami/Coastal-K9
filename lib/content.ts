@@ -18,7 +18,7 @@ export type Page = {
   citySvc?: { service: string; city: string };
   /** Delivered by a partner, not by Coastal K9 and Pest Solutions: no Service node naming us as provider. */
   partner?: boolean;
-  /** Service area for the Service schema when it is wider than the CSRA/Midlands default, e.g. 'South Carolina' (Revision 3-B). */
+  /** Service area for the Service schema when it is wider than the CSRA/Midlands default: 'South Carolina' or 'United States' (nationwide K9 detection) (Revision 3-B). */
   area?: string;
 };
 // credit: required attribution for photos used under a Creative Commons licence (shown under the image)

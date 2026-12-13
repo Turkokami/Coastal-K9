@@ -99,6 +99,7 @@ function areaServed(p: Page) {
     return { '@type': 'Place', name: `${place}, SC`, containedInPlace: { '@type': 'AdministrativeArea', name: 'Aiken County, SC' } };
   }
   if (p.kind === 'nationwide') return { '@type': 'Country', name: 'United States' };
+  if (p.area === 'United States') return { '@type': 'Country', name: 'United States' };
   if (p.area === 'South Carolina') return { '@type': 'State', name: 'South Carolina' };
   return { '@type': 'AdministrativeArea', name: 'CSRA and South Carolina Midlands' };
 }
