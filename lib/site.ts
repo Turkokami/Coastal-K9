@@ -19,7 +19,7 @@ export const SITE = {
   // Insurance coverage confirmed current by Kim (12 Dec 2026). Footer says "Licensed and Insured"; homepage adds "fully insured". Never show policy numbers.
   insured: true,
   // Service-area business, not open to the public (Kim, 8 Dec 2026): the street is never shown on the site or in schema.
-  address: { street: '320 Wendy Lane', city: 'Windsor', region: 'SC', zip: '29856', country: 'US' },
+  address: { city: 'Windsor', region: 'SC', zip: '29856', country: 'US' },
   // Matches Kim's Google Business Profile hours (Kim, 13 Dec 2026: "Mon through Friday 8am-7pm. sat 10-3 Sunday 1-5"). Eastern time.
   hours: [
     { label: 'Monday–Friday', value: '8:00 AM – 7:00 PM', days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '08:00', closes: '19:00' },
