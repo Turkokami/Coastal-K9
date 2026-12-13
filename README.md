@@ -10,7 +10,8 @@ reproduced at the **same path** (trailing slash kept), so no page redirects are 
    - `RESEND_API_KEY` — sending key from the turkokami Resend team
    - `INQUIRY_TO` — `Kim@ck9ps.com` (comma-separate for more)
    - `INQUIRY_FROM` — e.g. `Coastal K9 Website <inquiries@ck9ps.com>` (domain must be verified in Resend)
-   - `NEXT_PUBLIC_GTM_ID` — optional; defaults to the live container `GTM-NMPGCW4`
+   - `NEXT_PUBLIC_GA4_ID` — optional; Kim's own GA4 measurement ID (loads gtag.js directly)
+   - `NEXT_PUBLIC_GTM_ID` — optional; only a GTM container Kim owns (no default: the old vendor container is no longer loaded)
 4. `npx vercel --prod` (or push to GitHub and connect the repo)
 5. Check the preview URL, then add `ck9ps.com` + `www.ck9ps.com` as project domains and repoint DNS.
    Canonical host in code is `https://ck9ps.com` (apex) — make www redirect to apex.

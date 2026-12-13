@@ -4,6 +4,7 @@ import { usePathname } from 'next/navigation';
 import { SITE } from '@/lib/site';
 import { topicFor, smsHref, SOURCE_KEY, SERVICES as SERVICE, type LeadSource } from '@/lib/leads';
 import { track } from '@vercel/analytics';
+import { leadEvent } from '@/lib/lead-event';
 
 const PROPERTY_COMMERCIAL = ['Commercial Property', 'Food Processing / Agriculture', 'Warehouse', 'Restaurant', 'Hotel/Motel', 'Healthcare Facility', 'School', 'Apartment Community / Property Management', 'Farm, Barn or Coop', 'Pest Control Company (Partner)', 'Other'];
 const HEARD = ['Google search', 'Google Maps', 'Facebook', 'Instagram', 'Friend, family or neighbor', 'Nextdoor', 'Saw your truck or a sign', 'Another pest company referred me', 'ChatGPT or another AI assistant', 'BBB', 'Returning customer', 'Other'];
@@ -31,7 +32,7 @@ export default function InspectionForm({ compact = false, heading = 'Request an 
       const r = await fetch('/api/inquiry/', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...data, form: commercial ? 'commercial' : 'home', page: window.location.pathname, source: readSource(), t: Date.now() - shownAt }) });
       const j = await r.json().catch(() => ({}));
       if (!r.ok || !j.ok) throw new Error(j.error || 'send failed');
-      (window as any).dataLayer?.push({ event: 'generate_lead', form: commercial ? 'commercial' : 'inspection' });
+      leadEvent('generate_lead', { form: commercial ? 'commercial' : 'inspection' });
       track('Form lead', { page: window.location.pathname });
       window.location.assign('/thank-you/');
     } catch (ex: any) {
