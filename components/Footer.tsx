@@ -44,7 +44,7 @@ export default function Footer() {
       </div>
       <div className="wrap foot-legal">
         <span>© {year} {SITE.name}. All rights reserved.</span>
-        <span>General pest control, bed bug treatment and K9 goose management in South Carolina. K9 bed bug detection, K9 rodent detection and abatement, and rodent exclusion nationwide.</span>
+        <span>General pest control within about 50 miles of Windsor. Bed bug treatment and K9 goose management across South Carolina. K9 bed bug detection, K9 rodent detection and abatement, and rodent exclusion nationwide.</span>
       </div>
     </footer>
   );
