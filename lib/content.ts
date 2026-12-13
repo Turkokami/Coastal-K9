@@ -228,7 +228,7 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/nationwide-k9-rodent-detection/norway-rat-burrow-mitigation/': 'Commercial Norway Rat Burrow Mitigation with K9s',
   '/rodent-control-for-warehouses/': 'Why Bait Alone Fails in Warehouses',
   '/nationwide-k9-rodent-detection/food-processing/': 'Nationwide K9 Rodent Detection, Food Plants',
-  '/food-processing-manufacturing-pest-control/': 'Food Plant Pest Control in South Carolina',
+  '/food-processing-manufacturing-pest-control/': 'Food Plant Pest Control & K9 Rodent Detection',
   '/brown-recluse-spiders-natural-history-behavior-and-the-truth-about-south-carolina/': 'Brown Recluse in South Carolina: How to Identify It',
   '/signs-of-bed-bugs-in-your-south-carolina-home-and-what-to-do-next/': 'Signs of Bed Bugs in Your SC Home and What to Do',
   '/k9-bed-bug-inspections-for-healthcare-facilities/': 'K9 Bed Bug Inspections for Healthcare & Senior Living',
