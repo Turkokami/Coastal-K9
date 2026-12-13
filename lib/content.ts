@@ -18,6 +18,8 @@ export type Page = {
   citySvc?: { service: string; city: string };
   /** Delivered by a partner, not by Coastal K9 and Pest Solutions: no Service node naming us as provider. */
   partner?: boolean;
+  /** Service area for the Service schema when it is wider than the CSRA/Midlands default, e.g. 'South Carolina' (Revision 3-B). */
+  area?: string;
 };
 // credit: required attribution for photos used under a Creative Commons licence (shown under the image)
 export type Media = { alt: string; w: number; h: number; sizes: { w: number; h: number; src: string }[]; credit?: { text: string; author: string; href: string; license: string; licenseName: string } };
@@ -198,7 +200,10 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/bird-control-north-augusta-sc/': 'Bird Control in North Augusta, SC: Pigeons & Starlings',
   // Keyword pass (Kim, 30 Nov 2026): use the phrases people search, e.g. removal and inspection.
   '/rodent-control/': 'Rodent Exterminator: Control, Removal & Trapping, Aiken SC',
-  '/bed-bug-control/': 'Bed Bug Exterminator in Aiken, SC: K9 Inspection',
+  // Revision 3-B (13 Dec 2026): detection intent on the K9 page, exterminator/treatment intent on the treatment page.
+  '/bed-bug-control/': 'K9 Bed Bug Inspection: Sniffing Dog Detection, Aiken SC',
+  '/bed-bug-treatment/': 'Bed Bug Exterminator & Treatment in Aiken, SC',
+  '/hotels-hospitality-pest-control/': 'Hotel Bed Bug Inspections with K9s in South Carolina',
   '/services/': 'Our Services: Bed Bug & Rodent Specialists',
   '/k9-rodent-detection-aiken-sc/': 'Rat & Mouse Exterminator in Aiken, SC, with K9s',
   '/k9-bed-bug-detection-aiken-sc/': 'K9 Bed Bug Detection & Inspection in Aiken, SC',
