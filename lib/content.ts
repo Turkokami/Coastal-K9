@@ -237,7 +237,7 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/14-questions-about-bed-bug-treatment-prevention-and-protection/': '14 Questions About Bed Bug Treatment & Prevention',
   '/black-widow-spiders-in-aiken-county/': 'Black Widow Spiders in Aiken County',
   '/k9-bed-bug-inspections-for-hotels/': 'Hotel Bed Bug Inspections with K9 Teams: A Manager’s Guide',
-  '/rodent-smoke-testing/': 'Rodent Smoke Testing for Sewer Rats in South Carolina',
+  '/rodent-smoke-testing/': 'Plumbing Smoke Testing for Rodents & Sewer Rats',
   '/goose-control-for-hoas-parks-schools/': 'Goose Control for HOAs, Parks & Schools',
   '/fire-ant-control/': 'Fire Ant Control & Treatment in Aiken, SC',
   // Deep dive (3 Dec 2026): give overlapping pages their own search, add farm, tick and exterminator phrases.

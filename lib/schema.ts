@@ -1,6 +1,6 @@
 import { SITE } from './site';
 import { MEDIA, Page, plain, PAGES } from './content';
-import { offerCatalog } from './territory';
+import { offerCatalog, SERVICE_TIER } from './territory';
 
 const U = (p: string) => SITE.url + p;
 export const LB_ID = U('/#localbusiness');
@@ -27,7 +27,7 @@ export function coreNodes() {
       '@type': ['LocalBusiness', 'ProfessionalService'], '@id': LB_ID, name: SITE.name, alternateName: [...SITE.alternateNames], url: U('/'),
       logo: { '@type': 'ImageObject', url: U(SITE.logo) }, image: U('/brand/og-default.jpg'),
       slogan: SITE.tagline,
-      description: 'Family-owned and woman-owned K9 detection and pest solutions company in Windsor, SC, with certified detection dogs — general pest control within about 50 miles of Windsor (Aiken, North Augusta, Graniteville, Columbia and Lexington), bed bug treatment and K9 goose management across South Carolina, plus K9 bed bug detection, K9 rodent detection, K9 rodent abatement, rodent exclusion and rodent repairs nationwide.',
+      description: 'Family-owned and woman-owned K9 detection and pest solutions company in Windsor, SC, with certified detection dogs — general pest control within about 50 miles of Windsor (Aiken, North Augusta, Graniteville, Columbia and Lexington), bed bug treatment and K9 goose management across South Carolina, plus K9 bed bug inspections and all rodent services (K9 rodent detection and abatement, rat and mouse control, farm and agricultural rodent control, rodent exclusion and repairs, and plumbing smoke testing) nationwide.',
       telephone: '+1-' + SITE.phone, email: SITE.email, priceRange: '$$',
       address: { '@type': 'PostalAddress', addressLocality: SITE.address.city, addressRegion: SITE.address.region, postalCode: SITE.address.zip, addressCountry: SITE.address.country },
       openingHoursSpecification: SITE.hours.filter((h) => h.days.length).map((h) => ({ '@type': 'OpeningHoursSpecification', dayOfWeek: h.days, opens: h.opens, closes: h.closes })),
@@ -105,6 +105,9 @@ function areaServed(p: Page) {
     return { '@type': 'Place', name: `${place}, SC`, containedInPlace: { '@type': 'AdministrativeArea', name: 'Aiken County, SC' } };
   }
   if (p.kind === 'nationwide') return { '@type': 'Country', name: 'United States' };
+  // Final 3-B.5: single-service pages follow the territory matrix (all rodent services and K9 bed bug inspections nationwide).
+  if (SERVICE_TIER[p.path] === 'nationwide') return { '@type': 'Country', name: 'United States' };
+  if (SERVICE_TIER[p.path] === 'sc') return { '@type': 'State', name: 'South Carolina' };
   if (p.area === 'United States') return { '@type': 'Country', name: 'United States' };
   if (p.area === 'South Carolina') return { '@type': 'State', name: 'South Carolina' };
   return { '@type': 'AdministrativeArea', name: 'CSRA and South Carolina Midlands' };

@@ -12,7 +12,7 @@ export function ServiceCoverage({ place, tier }: { place?: string; tier: 'local'
     <section aria-labelledby="coverage-h" className="k-intro k-coverage" style={{ marginTop: 32 }}>
       <h2 id="coverage-h" style={{ marginTop: 0 }}>{place ? `Services available ${where}` : 'Where we offer each service'}</h2>
       {tier === 'all' ? <p>Our service areas build on each other: South Carolina gets every nationwide service, and our local area gets every service we offer.</p> : null}
-      <h3>K9 detection, abatement, exclusion and repairs{tier === 'all' ? ' (nationwide)' : ''}</h3>
+      <h3>K9 bed bug inspections and all rodent services{tier === 'all' ? ' (nationwide)' : ''}</h3>
       <Chips list={NATIONWIDE} />
       <h3>Bed bug treatment and goose management{tier === 'all' ? ' (anywhere in South Carolina)' : ''}</h3>
       <Chips list={SOUTH_CAROLINA} />
@@ -34,8 +34,8 @@ export function ServiceCoverage({ place, tier }: { place?: string; tier: 'local'
 export function coverageLine(path: string): string | null {
   const t = SERVICE_TIER[path];
   if (t === 'nationwide') return `Where we offer this: nationwide, including all of South Carolina (${SC_PLACES} and everywhere in between).`;
-  if (t === 'sc') return `Where we offer this: anywhere in South Carolina, including ${SC_PLACES}. Our K9 bed bug detection, K9 rodent detection, K9 rodent abatement, rodent exclusion and rodent repairs are also available nationwide.`;
-  if (t === 'local') return `Where we offer this: ${LOCAL_AREA_TEXT}. Customers here also get our South Carolina services (bed bug treatment and K9 goose management) and our nationwide K9 detection, K9 rodent abatement, rodent exclusion and rodent repairs.`;
+  if (t === 'sc') return `Where we offer this: anywhere in South Carolina, including ${SC_PLACES}. Our K9 bed bug inspections and all of our rodent services are also available nationwide.`;
+  if (t === 'local') return `Where we offer this: ${LOCAL_AREA_TEXT}. Customers here also get our South Carolina services (bed bug treatment and K9 goose management) and our nationwide K9 bed bug inspections and all rodent services.`;
   return null;
 }
 
