@@ -26,7 +26,7 @@ Excluded from the build on purpose: two images that look AI-generated presented 
 ## Service scope (confirmed by Kristofer, 8 Nov 2026)
 | Service | In scope? | How the site says it |
 |---|---|---|
-| Wildlife inspection + exclusion | NO as of 13 Dec 2026 (Kim, final 3-B.5: removed as an advertised service; was yes per Assignment 002, 11 Dec) | /wildlife-removal/ page. Our team inspects and seals entry points. Name no species and give no pricing (unconfirmed). |
+| Wildlife inspection + exclusion | NO as of 13 Dec 2026 (Kim, final 3-B.5: removed as an advertised service; was yes per Assignment 002, 11 Dec) | /wildlife-removal/ now 301s to /rodent-control/ and /bite-and-pest-monitoring/ to /bed-bug-control/ (held for Kim's go live). Formerly: our team inspects and seals entry points. Name no species and give no pricing (unconfirmed). |
 | Bat exclusion | NO as of 13 Dec 2026 (part of general wildlife exclusion, removed by Kim in final 3-B.5; was yes 12 Dec) | One-way exits, then seal. No exclusion May through July (flightless pups, SCDNR guidance). Trapping or hand removal only by a licensed partner. Never call it "bat removal" by us. |
 | Wildlife trapping | Through a qualified partner only (Assignment 002, Kim 11 Dec 2026) | Never say or imply Coastal K9 and Pest Solutions traps wildlife. Do not name the partner. /bat-removal/ and the wildlife library entries still redirect (species not confirmed). Rodent (rats/mice) work stays ours. |
 | Mosquito & tick treatment | Yes | Seasonal yard/perimeter treatment under IPM |

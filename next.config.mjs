@@ -17,7 +17,11 @@ const nextConfig = {
       // (Assignment 002, Kim 11 Dec 2026). /wildlife-removal/ and /falconry-bird-abatement/ are live pages again.
       // Old species addresses go to the wildlife page; no species is named there. /bat-removal/ stays on /services/.
       { source: '/bat-removal/', destination: '/services/', permanent: true },
-      { source: '/:animal(opossum|armadillo|raccoon|squirrel|snake|beaver|coyote|skunk)-removal/', destination: '/wildlife-removal/', permanent: true },
+      // Kim, final 3-B.5 (13 Dec 2026): general wildlife removal/exclusion and bite & pest monitoring are no longer offered.
+      // Their pages redirect to the closest service we still offer (GSC: wildlife page 19 queries, 0 clicks in 28 days; bite page 0 queries).
+      { source: '/wildlife-removal/', destination: '/rodent-control/', permanent: true },
+      { source: '/bite-and-pest-monitoring/', destination: '/bed-bug-control/', permanent: true },
+      { source: '/:animal(opossum|armadillo|raccoon|squirrel|snake|beaver|coyote|skunk)-removal/', destination: '/rodent-control/', permanent: true },
       { source: '/pest-library/:slug(bat|raccoon|eastern-gray-squirrel|virginia-opossum|nine-banded-armadillo)/', destination: '/pest-library/', permanent: true },
       // Georgia service taken off the site (Kim, 4 Dec 2026)
       { source: '/pest-control-:town(augusta|evans|grovetown|harlem|hephzibah|martinez|thomson|waynesboro)-ga/', destination: '/service-areas/', permanent: true },
