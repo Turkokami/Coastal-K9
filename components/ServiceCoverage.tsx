@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { NATIONWIDE, SOUTH_CAROLINA, LOCAL, LOCAL_AREA_TEXT, SERVICE_TIER, SC_TIER_TOWNS } from '@/lib/territory';
+import { NATIONWIDE, SOUTH_CAROLINA, LOCAL, LOCAL_AREA_TEXT, SERVICE_TIER, SC_TIER_TOWNS, SC_PLACES } from '@/lib/territory';
 
 const Chips = ({ list }: { list: { label: string; href: string }[] }) => (
   <ul className="chips">{list.map((s) => <li key={s.label}><Link href={s.href}>{s.label}</Link></li>)}</ul>
@@ -33,8 +33,8 @@ export function ServiceCoverage({ place, tier }: { place?: string; tier: 'local'
 /** One-line note for single-tier service pages. */
 export function coverageLine(path: string): string | null {
   const t = SERVICE_TIER[path];
-  if (t === 'nationwide') return 'Where we offer this: nationwide, including all of South Carolina.';
-  if (t === 'sc') return 'Where we offer this: anywhere in South Carolina. Our K9 bed bug detection, K9 rodent detection, K9 rodent abatement, rodent exclusion and rodent repairs are also available nationwide.';
+  if (t === 'nationwide') return `Where we offer this: nationwide, including all of South Carolina (${SC_PLACES} and everywhere in between).`;
+  if (t === 'sc') return `Where we offer this: anywhere in South Carolina, including ${SC_PLACES}. Our K9 bed bug detection, K9 rodent detection, K9 rodent abatement, rodent exclusion and rodent repairs are also available nationwide.`;
   if (t === 'local') return `Where we offer this: ${LOCAL_AREA_TEXT}. Customers here also get our South Carolina services (bed bug treatment and K9 goose management) and our nationwide K9 detection, K9 rodent abatement, rodent exclusion and rodent repairs.`;
   return null;
 }
