@@ -197,7 +197,7 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/banana-spider-in-south-carolina-the-beneficial-giant-in-your-backyard/': 'Banana Spiders in SC: Identification, Bites & When to Act',
   '/bird-control-north-augusta-sc/': 'Bird Control in North Augusta, SC: Pigeons & Starlings',
   // Keyword pass (Kim, 30 Nov 2026): use the phrases people search, e.g. removal and inspection.
-  '/rodent-control/': 'Rodent Exterminator & Exclusion in Aiken, SC',
+  '/rodent-control/': 'Rodent Exterminator: Control, Removal & Trapping, Aiken SC',
   '/bed-bug-control/': 'Bed Bug Exterminator in Aiken, SC: K9 Inspection',
   '/services/': 'Our Services: Bed Bug & Rodent Specialists',
   '/k9-rodent-detection-aiken-sc/': 'Rat & Mouse Exterminator in Aiken, SC, with K9s',
