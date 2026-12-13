@@ -216,7 +216,7 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/rat-mouse-control/': 'Rats in the Attic or Mice in the Walls? Aiken SC',
   '/bird-exclusion/': 'Bird Control & Exclusion, Aiken SC',
   '/goose-control/': 'Canada Goose Control, Aiken & N. Augusta',
-  '/repairs/': 'Rodent Exclusion & Pest-Proofing Repairs, Aiken SC',
+  '/repairs/': 'Rodent Exclusion & Repairs, Nationwide and SC',
   '/coastal-k9-blog/': 'K9 Detection & Pest Control Blog',
   '/norway-rat-burrow-mitigation/': 'Norway Rat Burrows: Signs, Behavior & Prevention',
   '/nationwide-k9-rodent-detection/norway-rat-burrow-mitigation/': 'Commercial Norway Rat Burrow Mitigation with K9s',

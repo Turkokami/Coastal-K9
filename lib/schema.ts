@@ -86,6 +86,8 @@ function serviceType(p: Page): string {
 }
 function areaServed(p: Page) {
   const h1 = plain(p.h1);
+  // Rev 3-B.3: rodent exclusion is a nationwide service (Kim, 13 Dec 2026).
+  if (p.path === '/repairs/') return { '@type': 'Country', name: 'United States' };
   if (p.citySvc) {
     const town = p.citySvc.city.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
     return { '@type': 'City', name: `${town}, SC`, ...county(town) };
