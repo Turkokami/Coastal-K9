@@ -222,7 +222,7 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/bird-exclusion/': 'Bird Control & Exclusion, Aiken SC',
   '/goose-control/': 'Canada Goose Control in South Carolina', // Revision 3-B: statewide goose policy
   '/hoa-golf-course-goose-management/': 'Goose Management for HOAs & Golf Courses in SC',
-  '/repairs/': 'Rodent Exclusion & Pest-Proofing Repairs, Aiken SC',
+  '/repairs/': 'Rodent Exclusion & Repairs, Nationwide and SC',
   '/coastal-k9-blog/': 'K9 Detection & Pest Control Blog',
   '/norway-rat-burrow-mitigation/': 'Norway Rat Burrows: Signs, Behavior & Prevention',
   '/nationwide-k9-rodent-detection/norway-rat-burrow-mitigation/': 'Commercial Norway Rat Burrow Mitigation with K9s',
