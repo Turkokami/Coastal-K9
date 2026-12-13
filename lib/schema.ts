@@ -1,6 +1,6 @@
 import { SITE } from './site';
 import { MEDIA, Page, plain, PAGES } from './content';
-import { offerCatalog } from './territory';
+import { offerCatalog, SERVICE_TIER } from './territory';
 
 const U = (p: string) => SITE.url + p;
 export const LB_ID = U('/#localbusiness');
@@ -105,6 +105,9 @@ function areaServed(p: Page) {
     return { '@type': 'Place', name: `${place}, SC`, containedInPlace: { '@type': 'AdministrativeArea', name: 'Aiken County, SC' } };
   }
   if (p.kind === 'nationwide') return { '@type': 'Country', name: 'United States' };
+  // Final 3-B.5: single-service pages follow the territory matrix (all rodent services and K9 bed bug inspections nationwide).
+  if (SERVICE_TIER[p.path] === 'nationwide') return { '@type': 'Country', name: 'United States' };
+  if (SERVICE_TIER[p.path] === 'sc') return { '@type': 'State', name: 'South Carolina' };
   if (p.area === 'United States') return { '@type': 'Country', name: 'United States' };
   if (p.area === 'South Carolina') return { '@type': 'State', name: 'South Carolina' };
   return { '@type': 'AdministrativeArea', name: 'CSRA and South Carolina Midlands' };
