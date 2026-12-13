@@ -2,6 +2,8 @@ import { SITE } from './site';
 /**
  * Cumulative service territory matrix — AUTHORITATIVE business rule (Kim, 13 Dec 2026, Revision 3-B.4; final 3-B.5: ALL rodent services
  * (K9, conventional rat and mouse, farm/agricultural, exclusion and repairs, plumbing smoke testing) are nationwide).
+ * Final owner decisions (20:49 UTC): falconry bird abatement (partner) nationwide; bird exclusion + mole control SC-wide;
+ * fly control local. Bite & pest monitoring and wildlife removal/exclusion are NOT offered.
  * Territories build on each other: South Carolina gets every nationwide service plus the SC services;
  * the local area gets everything plus general pest control. See GUARDRAILS.md "Service territories".
  * Never offer termite services anywhere.
@@ -18,10 +20,13 @@ export const NATIONWIDE: Svc[] = [
   { label: 'Farm and agricultural rodent control', href: '/farm-rodent-control/' },
   { label: 'Rodent exclusion and repairs', href: '/repairs/' },
   { label: 'Plumbing smoke testing', href: '/rodent-smoke-testing/' },
+  { label: 'Falconry bird abatement (partner)', href: '/falconry-bird-abatement/' },
 ];
 export const SOUTH_CAROLINA: Svc[] = [
   { label: 'Bed bug treatment', href: '/bed-bug-treatment/' },
   { label: 'K9 goose management', href: '/goose-control/' },
+  { label: 'Bird exclusion', href: '/bird-exclusion/' },
+  { label: 'Mole control', href: '/mole-control/' },
 ];
 export const LOCAL: Svc[] = [
   { label: 'General pest control', href: '/pest-control/' },
@@ -29,6 +34,7 @@ export const LOCAL: Svc[] = [
   { label: 'Cockroach control', href: '/cockroach-control/' },
   { label: 'Spider control', href: '/spider-control/' },
   { label: 'Mosquito control', href: '/mosquito-control/' },
+  { label: 'Fly control', href: '/fly-control/' },
 ];
 export const LOCAL_AREA_TEXT = 'within about 50 miles of our Windsor base, including Aiken, North Augusta, Graniteville, Columbia and Lexington';
 
@@ -39,6 +45,7 @@ export const SC_TIER_TOWNS = new Set(['/pest-control-charleston-sc/', '/pest-con
 export const SERVICE_TIER: Record<string, Tier> = {
   '/bed-bug-control/': 'nationwide', '/rodent-control/': 'nationwide', '/repairs/': 'nationwide', '/nationwide-k9-rodent-detection/': 'nationwide',
   '/rat-mouse-control/': 'nationwide', '/farm-rodent-control/': 'nationwide', '/rodent-smoke-testing/': 'nationwide', '/tournament-week-rental-bed-bug-inspection/': 'nationwide',
+  '/falconry-bird-abatement/': 'nationwide', '/offshore-oil-rig-bed-bug-inspections/': 'nationwide', '/bird-exclusion/': 'sc', '/mole-control/': 'sc', '/fly-control/': 'local',
   '/bed-bug-treatment/': 'sc', '/goose-control/': 'sc', '/hoa-golf-course-goose-management/': 'sc',
   '/pest-control/': 'local', '/home-pest-plan/': 'local', '/cockroach-control/': 'local', '/spider-control/': 'local', '/mosquito-control/': 'local', '/fire-ant-control/': 'local',
 };
