@@ -110,6 +110,8 @@ function areaServed(p: Page) {
   if (SERVICE_TIER[p.path] === 'sc') return { '@type': 'State', name: 'South Carolina' };
   if (p.area === 'United States') return { '@type': 'Country', name: 'United States' };
   if (p.area === 'South Carolina') return { '@type': 'State', name: 'South Carolina' };
+  // Final 3-B.5: industry pages cover every tier (K9 and rodent work nationwide); the per-tier areas are in the Service's hasOfferCatalog.
+  if (p.kind === 'commercial') return { '@type': 'Country', name: 'United States' };
   return { '@type': 'AdministrativeArea', name: 'CSRA and South Carolina Midlands' };
 }
 
@@ -131,7 +133,7 @@ export function pageGraph(p: Page, crumbs: { label: string; href: string }[]) {
   if (SERVICE_KINDS.has(p.kind) && !p.partner) {
     graph.push({
       '@type': 'Service', '@id': url + '#service', name: plain(p.h1), url, description: p.description,
-      provider: { '@id': LB_ID }, serviceType: serviceType(p), areaServed: areaServed(p),
+      provider: { '@id': LB_ID }, serviceType: serviceType(p), areaServed: areaServed(p), ...(p.kind === 'commercial' && !SERVICE_TIER[p.path] && !p.area ? { hasOfferCatalog: offerCatalog() } : {}),
       mainEntityOfPage: { '@id': url + '#webpage' },
     });
   }
