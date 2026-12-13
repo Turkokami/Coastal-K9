@@ -20,7 +20,7 @@ export function ServiceCoverage({ place, tier }: { place?: string; tier: 'local'
         <p>General pest control, including ants, cockroaches, spiders and mosquitoes, is offered {LOCAL_AREA_TEXT}.</p>
       ) : (
         <>
-          <h3>General pest control{tier === 'all' ? ` (${LOCAL_AREA_TEXT.replace(/, including.*/, '')})` : ''}</h3>
+          <h3>Local pest control{tier === 'all' ? ` (${LOCAL_AREA_TEXT.replace(/, including.*/, '')})` : ''}</h3>
           <Chips list={LOCAL} />
           {tier === 'all' ? <p>Local means {LOCAL_AREA_TEXT}.</p> : null}
         </>
