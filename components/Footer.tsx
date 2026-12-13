@@ -44,7 +44,7 @@ export default function Footer() {
       </div>
       <div className="wrap foot-legal">
         <span>© {year} {SITE.name}. All rights reserved.</span>
-        <span>General pest control within about 50 miles of Windsor. Bed bug treatment, K9 goose management, bird exclusion and mole control across South Carolina. K9 bed bug inspections, all rodent services and falconry bird abatement (partner) nationwide.</span>
+        <span>General pest control within about 50 miles of Windsor. Bed bug treatment, K9 goose management, bird exclusion, mole control and armadillo removal across South Carolina. K9 bed bug inspections, all rodent services and falconry bird abatement (partner) nationwide.</span>
       </div>
     </footer>
   );
