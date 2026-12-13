@@ -26,13 +26,13 @@ Excluded from the build on purpose: two images that look AI-generated presented 
 ## Service scope (confirmed by Kristofer, 8 Nov 2026)
 | Service | In scope? | How the site says it |
 |---|---|---|
-| Wildlife inspection + exclusion | Yes, by Coastal K9 and Pest Solutions (Assignment 002, Kim 11 Dec 2026) | /wildlife-removal/ page. Our team inspects and seals entry points. Name no species and give no pricing (unconfirmed). |
-| Bat exclusion | Yes, by Coastal K9 and Pest Solutions (Kim, 12 Dec 2026) | One-way exits, then seal. No exclusion May through July (flightless pups, SCDNR guidance). Trapping or hand removal only by a licensed partner. Never call it "bat removal" by us. |
+| Wildlife inspection + exclusion | NO as of 13 Dec 2026 (Kim, final 3-B.5: removed as an advertised service; was yes per Assignment 002, 11 Dec) | /wildlife-removal/ now 301s to /rodent-control/ and /bite-and-pest-monitoring/ to /bed-bug-control/ (held for Kim's go live). Formerly: our team inspects and seals entry points. Name no species and give no pricing (unconfirmed). |
+| Bat exclusion | NO as of 13 Dec 2026 (part of general wildlife exclusion, removed by Kim in final 3-B.5; was yes 12 Dec) | One-way exits, then seal. No exclusion May through July (flightless pups, SCDNR guidance). Trapping or hand removal only by a licensed partner. Never call it "bat removal" by us. |
 | Wildlife trapping | Through a qualified partner only (Assignment 002, Kim 11 Dec 2026) | Never say or imply Coastal K9 and Pest Solutions traps wildlife. Do not name the partner. /bat-removal/ and the wildlife library entries still redirect (species not confirmed). Rodent (rats/mice) work stays ours. |
 | Mosquito & tick treatment | Yes | Seasonal yard/perimeter treatment under IPM |
 | Lawn pests — fire ants & moles | Yes | Whole-yard fire ant baiting; moles treated in active tunnels with a carbon monoxide burrow machine (BurrowRX), 3 weekly treatments then a check-back, no grub treatment (Kim, 30 Nov 2026). Do not say "EPA approved". Kim (30 Nov 2026): present as "Mole Specialist" |
 | Birds, Canada geese | Yes (Kim, 30 Nov 2026) | Bird exclusion, dog-powered goose hazing |
-| Falconry bird abatement | Through a qualified partner only (Assignment 002, Kim 11 Dec 2026) | /falconry-bird-abatement/ restored as a partner page: we do bird inspection and exclusion, the partner flies the birds. No Service schema naming us as provider (`partner: true`). No species lists, pricing, permit claims for us, Georgia or nationwide. |
+| Falconry bird abatement | Through a qualified partner only (Assignment 002, Kim 11 Dec 2026) | /falconry-bird-abatement/ restored as a partner page: we do bird inspection and exclusion, the partner flies the birds. No Service schema naming us as provider (`partner: true`). No species lists, pricing, permit claims for us or Georgia. Territory: nationwide (Kim, final 3-B.5, 13 Dec 2026), still delivered by the partner. |
 | Termites: control, inspections, treatments, prevention, bonds, warranties, CL-100 / wood infestation reports | **No, never** (Kim, 27 Nov 2026; reconfirmed as a permanent owner rule 13 Dec 2026) | Not offered and not referred. Never advertise or imply termite services anywhere: page copy, navigation, footer, service packages and plans, location pages, SEO titles, meta descriptions, structured data (Service, OfferCatalog, serviceType, knowsAbout), FAQs, internal link text, Google Business Profile services or categories. Allowed: plain statements that we do not do termite work, and educational mentions that do not suggest we provide the service (e.g. carpenter ant vs termite look-alike tables). The old termite library entry redirects to /pest-library/ and stays out of the sitemap. |
 | Charleston and Greenville, SC | Yes, scheduled work booked in advance (Kim, 4 Dec 2026: "We do both Charleston and Greenville") | Both cities are in SITE.areaServed. Their pages say the work is scheduled, not same-day (about 2.5 to 3 hours from Windsor). |
 | Georgia service | No (Kim, 4 Dec 2026: take GA off the site completely; Kim works for another company in GA) | The 8 GA town pages redirect to /service-areas/. No GA towns in areaServed, menus, service-area lists or titles. Neutral facts that mention Georgia (UGA research, Georgia Avenue in North Augusta, the Masters, licensing differences explained to SC customers) can stay. |
@@ -48,14 +48,20 @@ Territories build on each other; they are not separate or mutually exclusive. Ev
 |---|---|---|---|
 | K9 bed bug inspections (incl. vacation rentals, sporting and special events) | Yes | Yes | Yes |
 | ALL rodent services (Kim, final 3-B.5, 13 Dec 2026): K9 rodent detection and abatement, conventional rodent control, rat and mouse control, farm and agricultural rodent control, rodent exclusion and repairs, plumbing smoke testing; residential, commercial and industrial | Yes | Yes | Yes |
+| Falconry bird abatement (through a qualified partner) | Yes | Yes | Yes |
 | Bed bug treatment | No | Yes | Yes |
 | K9 goose management | No | Yes | Yes |
-| General pest control (incl. ant, cockroach, spider, mosquito control) | No | No | Yes |
+| Bird exclusion | No | Yes | Yes |
+| Mole control | No | Yes | Yes |
+| General pest control (incl. ant, cockroach, spider, mosquito and fly control) | No | No | Yes |
+| Bite and pest monitoring (as an advertised service) | Never | Never | Never |
+| General wildlife removal and exclusion (incl. bats) | Never | Never | Never |
 | Termite services | Never | Never | Never |
 
 - Local area = within about 50 miles of Windsor, SC: Aiken, North Augusta, Graniteville, Columbia, Lexington (Kim, 13 Dec 2026), plus the CSRA/Midlands towns that have pages on the site. Charleston and Greenville are South Carolina tier (no general pest control there).
 - Boundary basis (Rev 3-B.5): straight-line distance from Windsor town centre; every town page except Charleston (~104 mi) and Greenville (~107 mi) is inside 50 miles (Irmo ~46, Columbia ~45, Orangeburg ~38). Driving distances are longer; Irmo and Orangeburg await Kim's confirmation. The ~60-mile same-week wording never widens the general pest area.
 - Final 3-B.5 (Kim, 13 Dec 2026, 20:29 UTC): do not restrict conventional rodent work to local markets. Service names: "Plumbing Smoke Testing" (URL /rodent-smoke-testing/ kept) and "K9 Bed Bug Inspections for Vacation Rentals, Sporting and Special Events" (URL /tournament-week-rental-bed-bug-inspection/ kept). Services not in this matrix (moles, birds, flies, wildlife inspection/exclusion, bite monitoring, falconry partner) keep their current wording until Kim assigns a territory.
+- Final owner decisions (Kim, 13 Dec 2026, 20:49 UTC): falconry nationwide (partner delivers), bird exclusion and moles SC-wide, flies local. Bite and pest monitoring and general wildlife removal/exclusion are removed as advertised services; retain rodent exclusion, rodent repairs and bird exclusion. Bats were part of wildlife exclusion and are no longer advertised. Educational wildlife/bat content can stay if it offers no service.
 - Statewide pages name Charleston, Greenville, Myrtle Beach, Hilton Head Island, Columbia, Lexington, Aiken, North Augusta, Graniteville, Wagener and Williston as examples; the services cover all of South Carolina.
 - Structured data: name places only. Never publish coordinates, a map point or a GeoCircle centre for the business (privacy, Rev 3-B.5).
 - South Carolina pages must not leave out nationwide services because they are "national". Local pages must not leave out specialty services because they are "pest control" pages.

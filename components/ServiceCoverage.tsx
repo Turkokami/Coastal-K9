@@ -12,12 +12,12 @@ export function ServiceCoverage({ place, tier }: { place?: string; tier: 'local'
     <section aria-labelledby="coverage-h" className="k-intro k-coverage" style={{ marginTop: 32 }}>
       <h2 id="coverage-h" style={{ marginTop: 0 }}>{place ? `Services available ${where}` : 'Where we offer each service'}</h2>
       {tier === 'all' ? <p>Our service areas build on each other: South Carolina gets every nationwide service, and our local area gets every service we offer.</p> : null}
-      <h3>K9 bed bug inspections and all rodent services{tier === 'all' ? ' (nationwide)' : ''}</h3>
+      <h3>K9 bed bug inspections, all rodent services and falconry bird abatement{tier === 'all' ? ' (nationwide)' : ''}</h3>
       <Chips list={NATIONWIDE} />
-      <h3>Bed bug treatment and goose management{tier === 'all' ? ' (anywhere in South Carolina)' : ''}</h3>
+      <h3>Bed bug treatment, goose management, bird exclusion and mole control{tier === 'all' ? ' (anywhere in South Carolina)' : ''}</h3>
       <Chips list={SOUTH_CAROLINA} />
       {tier === 'sc' ? (
-        <p>General pest control, including ants, cockroaches, spiders and mosquitoes, is offered {LOCAL_AREA_TEXT}.</p>
+        <p>General pest control, including ants, cockroaches, spiders, mosquitoes and flies, is offered {LOCAL_AREA_TEXT}.</p>
       ) : (
         <>
           <h3>Local pest control{tier === 'all' ? ` (${LOCAL_AREA_TEXT.replace(/, including.*/, '')})` : ''}</h3>
@@ -34,8 +34,8 @@ export function ServiceCoverage({ place, tier }: { place?: string; tier: 'local'
 export function coverageLine(path: string): string | null {
   const t = SERVICE_TIER[path];
   if (t === 'nationwide') return `Where we offer this: nationwide, including all of South Carolina (${SC_PLACES} and everywhere in between).`;
-  if (t === 'sc') return `Where we offer this: anywhere in South Carolina, including ${SC_PLACES}. Our K9 bed bug inspections and all of our rodent services are also available nationwide.`;
-  if (t === 'local') return `Where we offer this: ${LOCAL_AREA_TEXT}. Customers here also get our South Carolina services (bed bug treatment and K9 goose management) and our nationwide K9 bed bug inspections and all rodent services.`;
+  if (t === 'sc') return `Where we offer this: anywhere in South Carolina, including ${SC_PLACES}. Our K9 bed bug inspections, falconry bird abatement (through a qualified partner) and all of our rodent services are also available nationwide.`;
+  if (t === 'local') return `Where we offer this: ${LOCAL_AREA_TEXT}. Customers here also get our South Carolina services (bed bug treatment, K9 goose management, bird exclusion and mole control) and our nationwide services (K9 bed bug inspections, all rodent services and falconry bird abatement through a qualified partner).`;
   return null;
 }
 
