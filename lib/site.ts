@@ -140,6 +140,7 @@ export const NAV: NavItem[] = [
       { label: 'Fire Ant Control', href: '/fire-ant-control/' },
       { label: 'Fly Control', href: '/fly-control/' },
       { label: 'Mole Specialist', href: '/mole-control/' },
+      { label: 'Armadillo Removal & Exclusion', href: '/wildlife-removal/' },
       { label: 'All Services', href: '/services/' },
     ],
   },
