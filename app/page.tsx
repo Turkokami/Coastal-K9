@@ -133,7 +133,7 @@ export default function Home() {
           <div className="section-head">
             <span className="kicker">Service area</span>
             <h2 id="h-area">Serving Aiken, the CSRA &amp; the SC Midlands</h2>
-            <p>Same-week service within about 60 miles of our Windsor base, plus scheduled service across South Carolina, including Greenville and Charleston. General pest control for homes and businesses, bed bug treatment and K9 goose management are offered in South Carolina only. Nationwide, we provide <Link href="/bed-bug-control/">K9 bed bug detection</Link>, <Link href="/nationwide-k9-rodent-detection/">K9 rodent detection, K9 rodent abatement and rodent exclusion</Link>.</p>
+            <p>Same-week service within about 60 miles of our Windsor base, plus scheduled service across South Carolina, including Greenville and Charleston. General pest control for homes and businesses is offered within about 50 miles of Windsor, including Aiken, North Augusta, Graniteville, Columbia and Lexington. Bed bug treatment and K9 goose management are offered across South Carolina. Nationwide, we provide <Link href="/bed-bug-control/">K9 bed bug detection</Link>, <Link href="/nationwide-k9-rodent-detection/">K9 rodent detection, K9 rodent abatement and rodent exclusion</Link>.</p>
           </div>
           <ul className="chips">
             {AREAS.map(([n, h]) => <li key={n}><Link href={h}>{n}</Link></li>)}
