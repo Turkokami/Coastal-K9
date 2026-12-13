@@ -220,7 +220,8 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/pest-control/': 'Home Pest Control & Exterminator in Aiken, SC',
   '/rat-mouse-control/': 'Rats in the Attic or Mice in the Walls? Aiken SC',
   '/bird-exclusion/': 'Bird Control & Exclusion, Aiken SC',
-  '/goose-control/': 'Canada Goose Control, Aiken & N. Augusta',
+  '/goose-control/': 'Canada Goose Control in South Carolina', // Revision 3-B: statewide goose policy
+  '/hoa-golf-course-goose-management/': 'Goose Management for HOAs & Golf Courses in SC',
   '/repairs/': 'Rodent Exclusion & Pest-Proofing Repairs, Aiken SC',
   '/coastal-k9-blog/': 'K9 Detection & Pest Control Blog',
   '/norway-rat-burrow-mitigation/': 'Norway Rat Burrows: Signs, Behavior & Prevention',
