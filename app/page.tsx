@@ -30,7 +30,7 @@ const DIVISIONS: { href: string; img: string; video?: string; poster?: string; t
 // ChatGPT audit (Dec 2026): the "More services" chips split into homes and businesses, same links, no extra sections.
 const MORE_HOME = [
   { href: '/pest-control/', label: 'General Pest Control' }, { href: '/bed-bug-treatment/', label: 'Bed Bug Treatment' }, { href: '/tournament-week-rental-bed-bug-inspection/', label: 'Vacation Rental & Event Inspections' }, { href: '/rat-mouse-control/', label: 'Mouse Removal & Cleanup' }, { href: '/mosquito-control/', label: 'Mosquito Control' },
-  { href: '/mole-control/', label: 'Mole Control' }, { href: '/fire-ant-control/', label: 'Fire Ant Control' }, { href: '/cockroach-control/', label: 'Cockroach Control' }, { href: '/fly-control/', label: 'Fly Control' },
+  { href: '/mole-control/', label: 'Mole Control' }, { href: '/fire-ant-control/', label: 'Fire Ant Control' }, { href: '/cockroach-control/', label: 'Cockroach Control' }, { href: '/fly-control/', label: 'Fly Control' }, { href: '/wildlife-removal/', label: 'Armadillo Removal' },
 ];
 const MORE_BIZ = [
   { href: '/commercial-pest-control/', label: 'Commercial Pest Control' }, { href: '/nationwide-k9-rodent-detection/', label: 'Nationwide K9 Rodent Detection' },
@@ -54,7 +54,7 @@ export default function Home() {
             <h1 className="hero-h1">Pest Control, Bed Bug &amp; Rodent Specialists in Aiken, SC</h1>
             <p className="hero-tag">A unique pest company that goes beyond pest control using K9 technology. Detection first, every time.</p>
             <p className="hero-what">Full-service residential and commercial pest control, certified K9 bed bug inspections, rodent removal and Canada goose management.</p>
-            <p className="hero-trust">Locally owned, woman-owned, licensed{SITE.insured ? ' and insured' : ''} (South Carolina Pest Control Business License No. {SITE.license.number}). Professional integrated pest management in Aiken and the CSRA (within about 50 miles of Windsor), bed bug treatment, K9 goose management, bird exclusion and mole control across South Carolina, and K9 bed bug inspections, all rodent services and falconry bird abatement (through a partner) nationwide.</p>
+            <p className="hero-trust">Locally owned, woman-owned, licensed{SITE.insured ? ' and insured' : ''} (South Carolina Pest Control Business License No. {SITE.license.number}). Professional integrated pest management in Aiken and the CSRA (within about 50 miles of Windsor), bed bug treatment, K9 goose management, bird exclusion, mole control and armadillo removal across South Carolina, and K9 bed bug inspections, all rodent services and falconry bird abatement (through a partner) nationwide.</p>
             <div className="hero-ctas">
               <a className="btn btn-primary btn-lg" href={SITE.phoneHref}>Call or Text {SITE.phone}</a>
               <a className="btn btn-outline-light btn-lg" href="#inspection">Request an Inspection</a>
@@ -132,7 +132,7 @@ export default function Home() {
           <div className="section-head">
             <span className="kicker">Service area</span>
             <h2 id="h-area">Serving Aiken, the CSRA &amp; the SC Midlands</h2>
-            <p>Same-week service within about 60 miles of our Windsor base, plus scheduled service across South Carolina, including Greenville and Charleston. General pest control for homes and businesses is offered within about 50 miles of Windsor, including Aiken, North Augusta, Graniteville, Columbia and Lexington. Bed bug treatment, K9 goose management, bird exclusion and mole control are offered across South Carolina. Nationwide, we provide <Link href="/bed-bug-control/">K9 bed bug inspections</Link> and <Link href="/nationwide-k9-rodent-detection/">all of our rodent services</Link>: K9 rodent detection and abatement, rat and mouse control, farm and agricultural rodent control, rodent exclusion and repairs, and plumbing smoke testing. Falconry bird abatement is arranged nationwide through a qualified partner.</p>
+            <p>Same-week service within about 60 miles of our Windsor base, plus scheduled service across South Carolina, including Greenville and Charleston. General pest control for homes and businesses is offered within about 50 miles of Windsor, including Aiken, North Augusta, Graniteville, Columbia and Lexington. Bed bug treatment, K9 goose management, bird exclusion, mole control and armadillo removal are offered across South Carolina. Nationwide, we provide <Link href="/bed-bug-control/">K9 bed bug inspections</Link> and <Link href="/nationwide-k9-rodent-detection/">all of our rodent services</Link>: K9 rodent detection and abatement, rat and mouse control, farm and agricultural rodent control, rodent exclusion and repairs, and plumbing smoke testing. Falconry bird abatement is arranged nationwide through a qualified partner.</p>
           </div>
           <ul className="chips">
             {AREAS.map(([n, h]) => <li key={n}><Link href={h}>{n}</Link></li>)}
