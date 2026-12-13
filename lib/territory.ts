@@ -1,6 +1,7 @@
 import { SITE } from './site';
 /**
- * Cumulative service territory matrix — AUTHORITATIVE business rule (Kim, 13 Dec 2026, Revision 3-B.4).
+ * Cumulative service territory matrix — AUTHORITATIVE business rule (Kim, 13 Dec 2026, Revision 3-B.4; final 3-B.5: ALL rodent services
+ * (K9, conventional rat and mouse, farm/agricultural, exclusion and repairs, plumbing smoke testing) are nationwide).
  * Territories build on each other: South Carolina gets every nationwide service plus the SC services;
  * the local area gets everything plus general pest control. See GUARDRAILS.md "Service territories".
  * Never offer termite services anywhere.
@@ -9,11 +10,14 @@ export type Tier = 'nationwide' | 'sc' | 'local';
 export type Svc = { label: string; href: string };
 
 export const NATIONWIDE: Svc[] = [
-  { label: 'K9 bed bug detection', href: '/bed-bug-control/' },
+  { label: 'K9 bed bug inspections', href: '/bed-bug-control/' },
   { label: 'K9 rodent detection', href: '/nationwide-k9-rodent-detection/' },
   { label: 'K9 rodent abatement', href: '/nationwide-k9-rodent-detection/' },
-  { label: 'Rodent exclusion', href: '/rodent-control/' },
-  { label: 'Rodent repairs', href: '/repairs/' },
+  { label: 'Rodent control', href: '/rodent-control/' },
+  { label: 'Rat and mouse control', href: '/rat-mouse-control/' },
+  { label: 'Farm and agricultural rodent control', href: '/farm-rodent-control/' },
+  { label: 'Rodent exclusion and repairs', href: '/repairs/' },
+  { label: 'Plumbing smoke testing', href: '/rodent-smoke-testing/' },
 ];
 export const SOUTH_CAROLINA: Svc[] = [
   { label: 'Bed bug treatment', href: '/bed-bug-treatment/' },
@@ -34,6 +38,7 @@ export const SC_TIER_TOWNS = new Set(['/pest-control-charleston-sc/', '/pest-con
 /** Single-tier service pages: the one-line "Where we offer this" note. */
 export const SERVICE_TIER: Record<string, Tier> = {
   '/bed-bug-control/': 'nationwide', '/rodent-control/': 'nationwide', '/repairs/': 'nationwide', '/nationwide-k9-rodent-detection/': 'nationwide',
+  '/rat-mouse-control/': 'nationwide', '/farm-rodent-control/': 'nationwide', '/rodent-smoke-testing/': 'nationwide', '/tournament-week-rental-bed-bug-inspection/': 'nationwide',
   '/bed-bug-treatment/': 'sc', '/goose-control/': 'sc', '/hoa-golf-course-goose-management/': 'sc',
   '/pest-control/': 'local', '/home-pest-plan/': 'local', '/cockroach-control/': 'local', '/spider-control/': 'local', '/mosquito-control/': 'local', '/fire-ant-control/': 'local',
 };

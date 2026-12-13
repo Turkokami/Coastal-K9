@@ -111,7 +111,7 @@ export const NAV: NavItem[] = [
       { label: 'K9 Bed Bug Detection', href: '/bed-bug-control/' },
       { label: 'Bed Bug Treatment', href: '/bed-bug-treatment/' },
       { label: 'Bite & Pest Monitoring', href: '/bite-and-pest-monitoring/' },
-      { label: 'Tournament Week Rentals', href: '/tournament-week-rental-bed-bug-inspection/' },
+      { label: 'Vacation Rental & Event Inspections', href: '/tournament-week-rental-bed-bug-inspection/' },
     ],
   },
   {
@@ -119,7 +119,7 @@ export const NAV: NavItem[] = [
       { label: 'Rodent Control & Exclusion', href: '/rodent-control/' },
       { label: 'Chicken Coops & Barns', href: '/farm-rodent-control/' },
       { label: 'K9 Rodent Detection & Abatement', href: '/k9-rodent-detection-aiken-sc/' },
-      { label: 'Rodent Smoke Testing', href: '/rodent-smoke-testing/' },
+      { label: 'Plumbing Smoke Testing', href: '/rodent-smoke-testing/' },
       { label: 'Repairs & Exclusion', href: '/repairs/' },
       { label: 'Nationwide Services', href: '/nationwide-k9-rodent-detection/' },
     ],
