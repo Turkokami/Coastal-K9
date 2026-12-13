@@ -83,7 +83,7 @@ export default function InspectionForm({ compact = false, heading = 'Request an 
         {state === 'sending' ? 'Sending…' : commercial ? 'Request My Assessment' : 'Request My Inspection'}
       </button>
       <p className="ifm-alt ifm-rating"><a href={SITE.readReviewsUrl} target="_blank" rel="noopener">Rated {SITE.rating.value}★ on Google · Read our reviews</a></p>
-      <p className="ifm-alt">Prefer to talk? Call <a href={SITE.phoneHref}>{SITE.phone}</a> or <a href={SITE.smsHref}>send us a text</a> · Mon–Fri 8–6, Sat 8–4</p>
+      <p className="ifm-alt">Prefer to talk? Call <a href={SITE.phoneHref}>{SITE.phone}</a> or <a href={SITE.smsHref}>send us a text</a> · {SITE.hoursShort}</p>
       <p role="alert" aria-live="assertive" className="ifm-err">{state === 'error' ? err : ''}</p>
       {state === 'error' && fallback ? <p className="ifm-alt"><a className="btn btn-teal" href={fallback}>Text us this request instead</a></p> : null}
     </form>

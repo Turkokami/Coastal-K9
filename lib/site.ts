@@ -20,11 +20,13 @@ export const SITE = {
   insured: true,
   // Service-area business, not open to the public (Kim, 8 Dec 2026): the street is never shown on the site or in schema.
   address: { street: '320 Wendy Lane', city: 'Windsor', region: 'SC', zip: '29856', country: 'US' },
+  // Matches Kim's Google Business Profile hours (Kim, 13 Dec 2026: "Mon through Friday 8am-7pm. sat 10-3 Sunday 1-5"). Eastern time.
   hours: [
-    { label: 'Monday–Friday', value: '8:00 AM – 6:00 PM', days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '08:00', closes: '18:00' },
-    { label: 'Saturday', value: '8:00 AM – 4:00 PM', days: ['Saturday'], opens: '08:00', closes: '16:00' },
-    { label: 'Sunday', value: 'Closed', days: [], opens: '', closes: '' },
+    { label: 'Monday–Friday', value: '8:00 AM – 7:00 PM', days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '08:00', closes: '19:00' },
+    { label: 'Saturday', value: '10:00 AM – 3:00 PM', days: ['Saturday'], opens: '10:00', closes: '15:00' },
+    { label: 'Sunday', value: '1:00 PM – 5:00 PM', days: ['Sunday'], opens: '13:00', closes: '17:00' },
   ],
+  hoursShort: 'Mon–Fri 8–7, Sat 10–3, Sun 1–5',
   // Count left off (listings audit, Dec 2026): the linked Google listing shows 9 reviews; 18 more sit on the closed UCPaWS listing until Google merges them.
   rating: { value: '5.0' },
   // Google reviews: Kim's Coastal K9 and Pest Solutions Google Maps listing (Nov 26 2026). leaveReviewUrl = Kim's Google Business Profile "Ask for reviews" link (sent Nov 29 2026).

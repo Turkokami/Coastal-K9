@@ -88,7 +88,7 @@ export async function POST(req: Request) {
         to: [f.email],
         reply_to: SITE.email,
         subject: 'We got your request | Coastal K9 and Pest Solutions',
-        html: `<p>Hello,</p><p>Thanks for contacting Coastal K9 and Pest Solutions. We got your request${svc ? ` for <b>${esc(svc)}</b>` : ''} and will call you back, usually the same business day.</p><p>Need us sooner? Call or text <a href="${SITE.phoneHref}">${SITE.phone}</a>. Photos help a lot: text us a picture of what you're seeing, or reply to this email with one.</p><p>Hours: Mon–Fri 8–6, Sat 8–4.</p><p>Coastal K9 and Pest Solutions<br>${SITE.address.city}, ${SITE.address.region} · <a href="${SITE.url}">ck9ps.com</a></p>`,
+        html: `<p>Hello,</p><p>Thanks for contacting Coastal K9 and Pest Solutions. We got your request${svc ? ` for <b>${esc(svc)}</b>` : ''} and will call you back, usually the same business day.</p><p>Need us sooner? Call or text <a href="${SITE.phoneHref}">${SITE.phone}</a>. Photos help a lot: text us a picture of what you're seeing, or reply to this email with one.</p><p>Hours: ${SITE.hoursShort}.</p><p>Coastal K9 and Pest Solutions<br>${SITE.address.city}, ${SITE.address.region} · <a href="${SITE.url}">ck9ps.com</a></p>`,
       }),
     }).catch(() => null);
   }
