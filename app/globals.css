@@ -259,6 +259,8 @@ a.k-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); colo
 /* ---------- sections / cards (templates) ---------- */
 .section { padding: 64px 0; }
 .section.soft { background: var(--soft); }
+/* Rev 3-B.2 speed (preview only): the browser skips layout and paint for sections that are off screen until they scroll near. Text stays in the page for Google, screen readers and find-in-page. */
+.section, .site-footer { content-visibility: auto; contain-intrinsic-size: auto 720px; }
 .section.dark { background: var(--navy-900); color: #ddd3c1; }
 .section.dark h2, .section.dark h3 { color: #fff; }
 .section-head { max-width: 760px; margin: 0 0 28px; }
