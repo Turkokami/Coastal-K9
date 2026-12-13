@@ -43,7 +43,8 @@ export default function ClientEnhance() {
         const method = href.startsWith('sms:') ? 'text' : href.startsWith('mailto:') ? 'email' : 'call';
         if (method === 'text') fillSms(contact);
         // Only Coastal K9's own number and address count as leads (the About page also links a rescue's phone and email).
-        const ours = method === 'email' ? href.toLowerCase().includes(SITE.email.toLowerCase()) : href.replace(/\D/g, '').endsWith(SITE.phone.replace(/\D/g, ''));
+        // Rev 3-B.3 fix: compare only the number before '?', because text links carry a prefilled message whose digits broke the match (text taps were never counted).
+        const ours = method === 'email' ? href.toLowerCase().includes(SITE.email.toLowerCase()) : href.split('?')[0].replace(/\D/g, '').endsWith(SITE.phone.replace(/\D/g, ''));
         if (ours) {
           const where = contact.closest('.mobilebar') ? 'mobile_bar' : contact.closest('.site-header') ? 'header' : contact.closest('.ifm') ? 'form' : contact.closest('.site-footer') ? 'footer' : 'page';
           leadEvent(method === 'text' ? 'text_click' : method === 'email' ? 'email_click' : 'phone_click', { contact_method: method, link_location: where, page_path: window.location.pathname });
