@@ -6,9 +6,15 @@
  * Params never include the visitor's name, phone, email or message.
  */
 const GTM = process.env.NEXT_PUBLIC_GTM_ID || '';
-export function leadEvent(name: string, params: Record<string, string>) {
+export function leadEvent(name: string, params: Record<string, string>, done?: () => void) {
   if (typeof window === 'undefined') return;
   const w = window as any;
-  if (GTM) { (w.dataLayer = w.dataLayer || []).push({ event: name, ...params }); return; }
-  if (typeof w.gtag === 'function') w.gtag('event', name, params);
+  // done() runs once the event is sent (or after 800 ms at most), so a page change right after
+  // a form success does not cut the event off.
+  let called = false;
+  const finish = () => { if (!called) { called = true; done?.(); } };
+  if (done) setTimeout(finish, 800);
+  if (GTM) { (w.dataLayer = w.dataLayer || []).push({ event: name, ...params, eventCallback: finish, eventTimeout: 800 }); return; }
+  if (typeof w.gtag === 'function') w.gtag('event', name, { ...params, transport_type: 'beacon', event_callback: finish });
+  else finish();
 }

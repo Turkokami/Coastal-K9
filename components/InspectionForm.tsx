@@ -32,9 +32,8 @@ export default function InspectionForm({ compact = false, heading = 'Request an 
       const r = await fetch('/api/inquiry/', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...data, form: commercial ? 'commercial' : 'home', page: window.location.pathname, source: readSource(), t: Date.now() - shownAt }) });
       const j = await r.json().catch(() => ({}));
       if (!r.ok || !j.ok) throw new Error(j.error || 'send failed');
-      leadEvent('generate_lead', { form: commercial ? 'commercial' : 'inspection' });
       track('Form lead', { page: window.location.pathname });
-      window.location.assign('/thank-you/');
+      leadEvent('generate_lead', { form: commercial ? 'commercial' : 'inspection' }, () => window.location.assign('/thank-you/'));
     } catch (ex: any) {
       setState('error');
       // Backup: if the email can't be sent, the visitor can send the same request by text in one tap.

@@ -10,7 +10,9 @@ import Script from 'next/script';
 // Use one of the two for GA4, not both, or page views are counted twice.
 // With neither set, no Google script loads; Vercel Web Analytics (layout.tsx) keeps counting
 // visits and Call/Text/Email/Form taps.
-const GA4 = process.env.NEXT_PUBLIC_GA4_ID || '';
+// Kim's own GA4 property (created 13 Dec 2026). A Measurement ID is public by design (it is visible in
+// every page's HTML), so it is safe in code. NEXT_PUBLIC_GA4_ID in Vercel can still override it.
+const GA4 = process.env.NEXT_PUBLIC_GA4_ID || 'G-7YSBX8B2BS';
 const GTM = process.env.NEXT_PUBLIC_GTM_ID || '';
 
 export default function Analytics() {
@@ -20,7 +22,7 @@ export default function Analytics() {
       {GA4 ? (
         <>
           <Script id="ga4-src" src={`https://www.googletagmanager.com/gtag/js?id=${GA4}`} strategy="afterInteractive" />
-          <Script id="ga4" strategy="afterInteractive">{`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','${GA4}');`}</Script>
+          <Script id="ga4" strategy="afterInteractive">{`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','${GA4}',{allow_google_signals:false,allow_ad_personalization_signals:false});`}</Script>
         </>
       ) : null}
       {GTM ? (
