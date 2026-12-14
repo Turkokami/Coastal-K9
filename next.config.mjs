@@ -15,10 +15,15 @@ const nextConfig = {
       { source: '/pest-library/eastern-subterranean-termite/', destination: '/pest-library/', permanent: true },
       // Wildlife: inspection & exclusion by Coastal K9 and Pest Solutions, trapping through a qualified partner
       // (Assignment 002, Kim 11 Dec 2026). /wildlife-removal/ and /falconry-bird-abatement/ are live pages again.
-      // Old species addresses go to the wildlife page; no species is named there. /bat-removal/ stays on /services/.
-      { source: '/bat-removal/', destination: '/services/', permanent: true },
-      { source: '/:animal(opossum|armadillo|raccoon|squirrel|snake|beaver|coyote|skunk)-removal/', destination: '/wildlife-removal/', permanent: true },
-      { source: '/pest-library/:slug(bat|raccoon|eastern-gray-squirrel|virginia-opossum|nine-banded-armadillo)/', destination: '/pest-library/', permanent: true },
+      // Old species addresses: armadillo goes to the armadillo page (/wildlife-removal/); the rest are retired (see below).
+      // Kim, final 3-B.5 (13 Dec 2026): general wildlife removal/exclusion and bite & pest monitoring are no longer offered.
+      // /bite-and-pest-monitoring/ redirects (GSC: 0 queries). /wildlife-removal/ is now the armadillo page (Kim, 20:56 UTC).
+      { source: '/bite-and-pest-monitoring/', destination: '/bed-bug-control/', permanent: true },
+      { source: '/armadillo-removal/', destination: '/wildlife-removal/', permanent: true },
+      // Kim, final 3-B.5 (13 Dec 2026, sec. 4): no relevant replacement exists for bat, opossum, raccoon, squirrel, snake, beaver,
+      // coyote or skunk removal (not offered), so those legacy WordPress URLs are retired: no redirect, they return 404.
+      { source: '/pest-library/nine-banded-armadillo/', destination: '/wildlife-removal/', permanent: true },
+      { source: '/pest-library/:slug(bat|raccoon|eastern-gray-squirrel|virginia-opossum)/', destination: '/pest-library/', permanent: true },
       // Georgia service taken off the site (Kim, 4 Dec 2026)
       { source: '/pest-control-:town(augusta|evans|grovetown|harlem|hephzibah|martinez|thomson|waynesboro)-ga/', destination: '/service-areas/', permanent: true },
       // Masters page renamed to tournament week (fix-first review, Dec 2026: keep Augusta National's mark out of names)

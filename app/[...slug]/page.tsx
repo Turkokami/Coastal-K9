@@ -12,6 +12,7 @@ import CtaBand from '@/components/CtaBand';
 import Byline from '@/components/Byline';
 import Related, { CardGrid } from '@/components/Related';
 import InspectionForm from '@/components/InspectionForm';
+import { ServiceCoverage, coverageLine, coverageTier } from '@/components/ServiceCoverage';
 
 export const dynamicParams = false;
 
@@ -63,6 +64,13 @@ function localCall(p: Page): string | null {
   if (/spider/.test(s)) return 'Spiders in your home in Aiken, North Augusta or Columbia? <a href="tel:8032263155">Call or text 803-226-3155</a> or see <a href="/spider-control/">spider control</a>.';
   if (/rat|rodent/.test(s)) return 'Rats or mice in Aiken, North Augusta or Columbia? <a href="tel:8032263155">Call or text 803-226-3155</a> or see <a href="/rat-mouse-control/">rat &amp; mouse control</a>.';
   return null;
+}
+
+/** Town or neighborhood name for the coverage block ("Aiken, SC"); none on commercial, nationwide and hub pages. */
+function placeName(p: Page): string | undefined {
+  if (p.citySvc) return p.citySvc.city.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()) + ', SC';
+  if (p.kind === 'city' || p.kind === 'neighborhood') return plain(p.h1).replace(/^.* in (the )?/i, '').replace(/^(The )/, 'the ');
+  return undefined;
 }
 
 export default async function Route({ params }: { params: Promise<{ slug: string[] }> }) {
@@ -175,6 +183,9 @@ export default async function Route({ params }: { params: Promise<{ slug: string
           {localCall(p) ? <p className="local-call" dangerouslySetInnerHTML={{ __html: localCall(p)! }} /> : null}
           {CROSS_LINKS[p.path] ? <p className="k-xref" dangerouslySetInnerHTML={{ __html: CROSS_LINKS[p.path] }} /> : null}
           {p.kind === 'hub-blog' ? <>{listing}<div dangerouslySetInnerHTML={{ __html: body }} /></> : <><div dangerouslySetInnerHTML={{ __html: body }} />{listing}</>}
+          {/* Revision 3-B.4: cumulative service territories (Kim, 13 Dec 2026). */}
+          {coverageLine(p.path) ? <p className="k-area k-coverage-line">{coverageLine(p.path)}</p> : null}
+          {coverageTier(p) ? <ServiceCoverage tier={coverageTier(p)!} place={placeName(p)} /> : null}
           {['commercial', 'nationwide'].includes(p.kind) ? <p className="k-docs">Professional licensing, insurance documentation and applicable K9 certifications are available upon request.</p> : null}
           {['service', 'city-service', 'commercial', 'city', 'neighborhood', 'nationwide'].includes(p.kind) ? <FounderCard /> : null}
           {SERVICE_PESTS[p.path] ? (

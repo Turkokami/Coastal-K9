@@ -18,6 +18,8 @@ export type Page = {
   citySvc?: { service: string; city: string };
   /** Delivered by a partner, not by Coastal K9 and Pest Solutions: no Service node naming us as provider. */
   partner?: boolean;
+  /** Service area for the Service schema when it is wider than the CSRA/Midlands default: 'South Carolina' or 'United States' (nationwide K9 detection) (Revision 3-B). */
+  area?: string;
 };
 // credit: required attribution for photos used under a Creative Commons licence (shown under the image)
 export type Media = { alt: string; w: number; h: number; sizes: { w: number; h: number; src: string }[]; credit?: { text: string; author: string; href: string; license: string; licenseName: string } };
@@ -198,7 +200,10 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/bird-control-north-augusta-sc/': 'Bird Control in North Augusta, SC: Pigeons & Starlings',
   // Keyword pass (Kim, 30 Nov 2026): use the phrases people search, e.g. removal and inspection.
   '/rodent-control/': 'Rodent Exterminator: Control, Removal & Trapping, Aiken SC',
-  '/bed-bug-control/': 'Bed Bug Exterminator in Aiken, SC: K9 Inspection',
+  // Revision 3-B (13 Dec 2026): detection intent on the K9 page, exterminator/treatment intent on the treatment page.
+  '/bed-bug-control/': 'K9 Bed Bug Inspection: Sniffing Dog Detection, Aiken SC',
+  '/bed-bug-treatment/': 'Bed Bug Exterminator & Treatment in Aiken, SC',
+  '/hotels-hospitality-pest-control/': 'Hotel Bed Bug Inspections with K9s in South Carolina',
   '/services/': 'Our Services: Bed Bug & Rodent Specialists',
   '/k9-rodent-detection-aiken-sc/': 'Rat & Mouse Exterminator in Aiken, SC, with K9s',
   '/k9-bed-bug-detection-aiken-sc/': 'K9 Bed Bug Detection & Inspection in Aiken, SC',
@@ -215,14 +220,15 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/pest-control/': 'Home Pest Control & Exterminator in Aiken, SC',
   '/rat-mouse-control/': 'Rats in the Attic or Mice in the Walls? Aiken SC',
   '/bird-exclusion/': 'Bird Control & Exclusion, Aiken SC',
-  '/goose-control/': 'Canada Goose Control, Aiken & N. Augusta',
-  '/repairs/': 'Rodent Exclusion & Pest-Proofing Repairs, Aiken SC',
+  '/goose-control/': 'Canada Goose Control in South Carolina', // Revision 3-B: statewide goose policy
+  '/hoa-golf-course-goose-management/': 'Goose Management for HOAs & Golf Courses in SC',
+  '/repairs/': 'Rodent Exclusion & Repairs, Nationwide and SC',
   '/coastal-k9-blog/': 'K9 Detection & Pest Control Blog',
   '/norway-rat-burrow-mitigation/': 'Norway Rat Burrows: Signs, Behavior & Prevention',
   '/nationwide-k9-rodent-detection/norway-rat-burrow-mitigation/': 'Commercial Norway Rat Burrow Mitigation with K9s',
   '/rodent-control-for-warehouses/': 'Why Bait Alone Fails in Warehouses',
   '/nationwide-k9-rodent-detection/food-processing/': 'Nationwide K9 Rodent Detection, Food Plants',
-  '/food-processing-manufacturing-pest-control/': 'Food Plant Pest Control in South Carolina',
+  '/food-processing-manufacturing-pest-control/': 'Food Plant Pest Control & K9 Rodent Detection',
   '/brown-recluse-spiders-natural-history-behavior-and-the-truth-about-south-carolina/': 'Brown Recluse in South Carolina: How to Identify It',
   '/signs-of-bed-bugs-in-your-south-carolina-home-and-what-to-do-next/': 'Signs of Bed Bugs in Your SC Home and What to Do',
   '/k9-bed-bug-inspections-for-healthcare-facilities/': 'K9 Bed Bug Inspections for Healthcare & Senior Living',
@@ -231,7 +237,7 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/14-questions-about-bed-bug-treatment-prevention-and-protection/': '14 Questions About Bed Bug Treatment & Prevention',
   '/black-widow-spiders-in-aiken-county/': 'Black Widow Spiders in Aiken County',
   '/k9-bed-bug-inspections-for-hotels/': 'Hotel Bed Bug Inspections with K9 Teams: A Manager’s Guide',
-  '/rodent-smoke-testing/': 'Rodent Smoke Testing for Sewer Rats in South Carolina',
+  '/rodent-smoke-testing/': 'Plumbing Smoke Testing for Rodents & Sewer Rats',
   '/goose-control-for-hoas-parks-schools/': 'Goose Control for HOAs, Parks & Schools',
   '/fire-ant-control/': 'Fire Ant Control & Treatment in Aiken, SC',
   // Deep dive (3 Dec 2026): give overlapping pages their own search, add farm, tick and exterminator phrases.
