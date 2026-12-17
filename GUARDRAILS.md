@@ -68,3 +68,9 @@ Territories build on each other; they are not separate or mutually exclusive. Ev
 - South Carolina pages must not leave out nationwide services because they are "national". Local pages must not leave out specialty services because they are "pest control" pages.
 - Never label a South Carolina service (bed bug treatment, goose management) or a local service as nationwide.
 - Homepage "same-week service within about 60 miles" stays (Kim, 13 Dec 2026); it is a scheduling promise, not the general pest boundary.
+
+## Wording rules carried from Phase 2 (Kim, 11 Dec 2026; published state depends on the 16 Dec audit PR)
+- Never claim a property is clear of rodents: say remove, follow up, and what the inspection found on that day.
+- Detection dogs indicate "rodent activity" (old and new odor), not "live activity"; abatement dogs work live animals.
+- Rodenticide is a last resort: non-toxic pre-bait, trapping and exclusion first. Exclusion where needed, not on every job.
+- Gregg Park is not mentioned anywhere; its old address redirects to /pest-control-graniteville-sc/.

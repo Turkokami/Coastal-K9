@@ -28,6 +28,8 @@ const nextConfig = {
       { source: '/pest-control-:town(augusta|evans|grovetown|harlem|hephzibah|martinez|thomson|waynesboro)-ga/', destination: '/service-areas/', permanent: true },
       // Masters page renamed to tournament week (fix-first review, Dec 2026: keep Augusta National's mark out of names)
       { source: '/masters-rental-bed-bug-inspection/', destination: '/tournament-week-rental-bed-bug-inspection/', permanent: true },
+      // Gregg Park folded into Graniteville (Kim, 11 Dec 2026)
+      { source: '/pest-control-gregg-park-aiken-sc/', destination: '/pest-control-graniteville-sc/', permanent: true },
       { source: '/nationwide-rodent-mitigation/', destination: '/nationwide-k9-rodent-detection/', permanent: true },
       { source: '/bed-bugs-hotels-multifamily-playbook/', destination: '/hotels-hospitality-pest-control/', permanent: true },
       { source: '/profile/kim-camera/', destination: '/about/', permanent: true },
@@ -47,6 +49,8 @@ const nextConfig = {
       { source: '/author/:slug*', destination: '/about/', permanent: true },
       { source: '/blog/', destination: '/coastal-k9-blog/', permanent: true },
       { source: '/coastal-k9-blog/page/:n', destination: '/coastal-k9-blog/', permanent: true },
+      // Old WordPress service addresses go to the matching page (independent audit, 16 Dec 2026); anything else falls through to /services/
+      { source: '/service/:slug(hoa-golf-course-goose-management|warehouse-distribution-pest-control|hotels-hospitality-pest-control|restaurant-food-service-pest-control|multifamily-property-management-pest-control|food-processing-manufacturing-pest-control|schools-student-housing-pest-control|repairs|bird-exclusion|healthcare-senior-living-pest-control|rodent-control|bed-bug-control|goose-control|commercial-pest-control)/', destination: '/:slug/', permanent: true },
       { source: '/service/:slug*', destination: '/services/', permanent: true },
       { source: '/service-area/:slug*', destination: '/service-areas/', permanent: true },
       { source: '/coupon/:slug*', destination: '/pest-control-coupons/', permanent: true },
