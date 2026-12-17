@@ -33,7 +33,7 @@ const MORE_HOME = [
   { href: '/mole-control/', label: 'Mole Control' }, { href: '/fire-ant-control/', label: 'Fire Ant Control' }, { href: '/cockroach-control/', label: 'Cockroach Control' }, { href: '/fly-control/', label: 'Fly Control' }, { href: '/wildlife-removal/', label: 'Armadillo Removal' },
 ];
 const MORE_BIZ = [
-  { href: '/commercial-pest-control/', label: 'Commercial Pest Control' }, { href: '/nationwide-k9-rodent-detection/', label: 'Nationwide K9 Rodent Detection' },
+  { href: '/commercial-pest-control/', label: 'Commercial Pest Control' }, { href: '/nationwide-k9-rodent-detection/', label: 'Nationwide Services' },
   { href: '/goose-control/', label: 'Canada Goose Management' }, { href: '/bird-exclusion/', label: 'Bird Exclusion' }, { href: '/offshore-oil-rig-bed-bug-inspections/', label: 'Offshore Oil Rig Inspections' },
 ];
 
