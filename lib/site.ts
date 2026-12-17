@@ -29,8 +29,9 @@ export const SITE = {
   hoursShort: 'Mon–Fri 8–7, Sat 10–3, Sun 1–5',
   // Count left off (listings audit, Dec 2026): the linked Google listing shows 9 reviews; 18 more sit on the closed UCPaWS listing until Google merges them.
   rating: { value: '5.0' },
+  // Never use the maps.app.goo.gl share link here: it redirects to a URL that spells out the private street address (17 Dec 2026).
   // Google reviews: Kim's Coastal K9 and Pest Solutions Google Maps listing (Nov 26 2026). leaveReviewUrl = Kim's Google Business Profile "Ask for reviews" link (sent Nov 29 2026).
-  readReviewsUrl: 'https://maps.app.goo.gl/abhGg5SKBbWFE7726',
+  readReviewsUrl: 'https://g.page/r/CRcfoVO_d_WOEBE',
   leaveReviewUrl: 'https://g.page/r/CRcfoVO_d_WOEBE/review',
   // BBB profile is still under the former name (Kim, 4 Dec 2026). A+, accredited since 3/14/2022.
   bbb: { url: 'https://www.bbb.org/us/sc/windsor/profile/education/urban-canine-pest-and-wildlife-solutions-0743-112922', listedAs: 'UCPaWS' },
