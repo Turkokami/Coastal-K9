@@ -162,7 +162,7 @@ export const NAV: NavItem[] = [
 
 export const FOOTER_GROUPS = [
   { title: 'Residential', links: [...NAV[0].children!.slice(0, 2), ...NAV[1].children!.slice(0, 3), { label: 'Rat & Mouse Control', href: '/rat-mouse-control/' }, ...NAV[2].children!.slice(0, 2), ...NAV[3].children!.slice(0, 4)] },
-  { title: 'Commercial & Nationwide', links: [...COMMERCIAL.slice(1, 8), { label: 'Nationwide K9 Rodent Detection', href: '/nationwide-k9-rodent-detection/' }, { label: 'Food Processing Plants', href: '/nationwide-k9-rodent-detection/food-processing/' }, { label: 'Agriculture & Grain', href: '/nationwide-k9-rodent-detection/agriculture-grain/' }, { label: 'Norway Rat Burrow Mitigation', href: '/nationwide-k9-rodent-detection/norway-rat-burrow-mitigation/' }] },
+  { title: 'Commercial & Nationwide', links: [...COMMERCIAL.slice(1, 8), { label: 'Nationwide Services', href: '/nationwide-k9-rodent-detection/' }, { label: 'Food Processing Plants', href: '/nationwide-k9-rodent-detection/food-processing/' }, { label: 'Agriculture & Grain', href: '/nationwide-k9-rodent-detection/agriculture-grain/' }, { label: 'Norway Rat Burrow Mitigation', href: '/nationwide-k9-rodent-detection/norway-rat-burrow-mitigation/' }] },
   { title: 'Service Areas', links: SERVICE_AREAS },
   { title: 'Company', links: [...NAV[6].children!.slice(0, 3), { label: 'Image Gallery', href: '/coastal-k9-image-gallery/' }, { label: 'Video Gallery', href: '/k9-detection-video-library/' }, { label: 'Gulf Offshore Gallery', href: '/gulf-offshore-gallery/' }, { label: 'Blog', href: '/coastal-k9-blog/' }, { label: 'Pest Library', href: '/pest-library/' }, { label: 'Offers & Coupons', href: '/pest-control-coupons/' }, { label: 'Contact', href: '/contact/' }] },
 ];
