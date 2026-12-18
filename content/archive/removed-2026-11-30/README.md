@@ -27,3 +27,6 @@ had these pages and the wildlife/falconry wording on town, bird and service page
 
 ## 11 Dec 2026 (Assignment 002)
 /falconry-bird-abatement/ is live again, rewritten from scratch as a partner service (the archived version claimed our own federal permit, species lists, Georgia and nationwide work, and pricing, so it was not restored as-is). A new /wildlife-removal/ page covers wildlife inspection and exclusion by us, with trapping through a qualified partner. /bat-removal/ and the wildlife pest library entries stay archived.
+
+## 17 Dec 2026 (Assignment 004-A)
+/bat-removal/ is live again, rewritten from scratch (the archived copy served "Aiken, Augusta and the Midlands" and claimed no-return sealing). Now: our own team, Aiken County and Lexington County only, SCDNR maternity-season timing. /pest-library/bat/ redirects to it. The archived bat library entry stays archived.

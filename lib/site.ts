@@ -142,6 +142,7 @@ export const NAV: NavItem[] = [
       { label: 'Fly Control', href: '/fly-control/' },
       { label: 'Mole Specialist', href: '/mole-control/' },
       { label: 'Armadillo Removal & Exclusion', href: '/wildlife-removal/' },
+      { label: 'Bat Removal (Aiken & Lexington Co.)', href: '/bat-removal/' },
       { label: 'All Services', href: '/services/' },
     ],
   },

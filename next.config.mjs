@@ -20,10 +20,12 @@ const nextConfig = {
       // /bite-and-pest-monitoring/ redirects (GSC: 0 queries). /wildlife-removal/ is now the armadillo page (Kim, 20:56 UTC).
       { source: '/bite-and-pest-monitoring/', destination: '/bed-bug-control/', permanent: true },
       { source: '/armadillo-removal/', destination: '/wildlife-removal/', permanent: true },
-      // Kim, final 3-B.5 (13 Dec 2026, sec. 4): no relevant replacement exists for bat, opossum, raccoon, squirrel, snake, beaver,
+      // Kim, final 3-B.5 (13 Dec 2026, sec. 4): no relevant replacement exists for opossum, raccoon, squirrel, snake, beaver,
       // coyote or skunk removal (not offered), so those legacy WordPress URLs are retired: no redirect, they return 404.
       { source: '/pest-library/nine-banded-armadillo/', destination: '/wildlife-removal/', permanent: true },
-      { source: '/pest-library/:slug(bat|raccoon|eastern-gray-squirrel|virginia-opossum)/', destination: '/pest-library/', permanent: true },
+      // Assignment 004-A (Kim, 17 Dec 2026): bat removal and exclusion is back (Aiken and Lexington counties), so the old bat library entry goes to it
+      { source: '/pest-library/bat/', destination: '/bat-removal/', permanent: true },
+      { source: '/pest-library/:slug(raccoon|eastern-gray-squirrel|virginia-opossum)/', destination: '/pest-library/', permanent: true },
       // Georgia service taken off the site (Kim, 4 Dec 2026)
       { source: '/pest-control-:town(augusta|evans|grovetown|harlem|hephzibah|martinez|thomson|waynesboro)-ga/', destination: '/service-areas/', permanent: true },
       // Masters page renamed to tournament week (fix-first review, Dec 2026: keep Augusta National's mark out of names)

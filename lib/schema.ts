@@ -1,6 +1,6 @@
 import { SITE } from './site';
 import { MEDIA, Page, plain, PAGES } from './content';
-import { offerCatalog, SERVICE_TIER } from './territory';
+import { offerCatalog, SERVICE_TIER, COUNTY, countyAreas } from './territory';
 
 const U = (p: string) => SITE.url + p;
 export const LB_ID = U('/#localbusiness');
@@ -27,7 +27,7 @@ export function coreNodes() {
       '@type': ['LocalBusiness', 'ProfessionalService'], '@id': LB_ID, name: SITE.name, alternateName: [...SITE.alternateNames], url: U('/'),
       logo: { '@type': 'ImageObject', url: U(SITE.logo) }, image: U('/brand/og-default.jpg'),
       slogan: SITE.tagline,
-      description: 'Family-owned and woman-owned K9 detection and pest solutions company in Windsor, SC, with certified detection dogs — general pest control within about 50 miles of Windsor (Aiken, North Augusta, Graniteville, Columbia and Lexington), bed bug treatment, K9 goose management, bird exclusion, mole control and armadillo removal and exclusion across South Carolina, plus K9 bed bug inspections, falconry bird abatement (through a qualified partner) and all rodent services (K9 rodent detection and abatement, rat and mouse control, farm and agricultural rodent control, rodent exclusion and repairs, and plumbing smoke testing) nationwide.',
+      description: 'Family-owned and woman-owned K9 detection and pest solutions company in Windsor, SC, with certified detection dogs — general pest control within about 50 miles of Windsor (Aiken, North Augusta, Graniteville, Columbia and Lexington), bed bug treatment, K9 goose management, bird exclusion, mole control and armadillo removal and exclusion across South Carolina, bat removal and exclusion in Aiken County and Lexington County only, plus K9 bed bug inspections, falconry bird abatement (through a qualified partner) and all rodent services (K9 rodent detection and abatement, rat and mouse control, farm and agricultural rodent control, rodent exclusion and repairs, and plumbing smoke testing) nationwide.',
       telephone: '+1-' + SITE.phone, email: SITE.email, priceRange: '$$',
       address: { '@type': 'PostalAddress', addressLocality: SITE.address.city, addressRegion: SITE.address.region, postalCode: SITE.address.zip, addressCountry: SITE.address.country },
       openingHoursSpecification: SITE.hours.filter((h) => h.days.length).map((h) => ({ '@type': 'OpeningHoursSpecification', dayOfWeek: h.days, opens: h.opens, closes: h.closes })),
@@ -40,7 +40,7 @@ export function coreNodes() {
       // the business's own profiles plus its Google Maps listing; Kim's personal LinkedIn stays on the founder node
       hasMap: SITE.readReviewsUrl,
       sameAs: [...SITE.social.filter((s) => s.name !== 'LinkedIn').map((s) => s.url), SITE.readReviewsUrl, SITE.bbb.url],
-      knowsAbout: ['Canine scent detection', 'Bed bug detection', 'Rodent detection', 'Mole control', 'Norway rat burrow mitigation', 'Integrated pest management', 'Canada goose management', 'Bird exclusion', 'Rodent exclusion'],
+      knowsAbout: ['Canine scent detection', 'Bed bug detection', 'Rodent detection', 'Mole control', 'Norway rat burrow mitigation', 'Integrated pest management', 'Canada goose management', 'Bird exclusion', 'Rodent exclusion', 'Bat exclusion'],
       // Revision 3-B.4: cumulative service territories (Kim, 13 Dec 2026) — nationwide, plus South Carolina, plus the ~50-mile local area
       hasOfferCatalog: offerCatalog(),
     },
@@ -68,14 +68,6 @@ export function breadcrumbNode(url: string, crumbs: { label: string; href: strin
 
 const REVIEWED_KINDS = new Set(['service', 'commercial', 'nationwide', 'city-service', 'city', 'neighborhood', 'post', 'pest']);
 const SERVICE_KINDS = new Set(['service', 'commercial', 'nationwide', 'city-service', 'city', 'neighborhood']);
-/** County for each town page, so a town's Service node names the town, not the whole region (Keystone audit, Dec 2026). */
-const COUNTY: Record<string, string> = {
-  Aiken: 'Aiken', 'Beech Island': 'Aiken', Graniteville: 'Aiken', Jackson: 'Aiken', 'New Ellenton': 'Aiken', 'North Augusta': 'Aiken',
-  Salley: 'Aiken', Wagener: 'Aiken', Warrenville: 'Aiken', Windsor: 'Aiken', Barnwell: 'Barnwell', Blackville: 'Barnwell', Williston: 'Barnwell',
-  Edgefield: 'Edgefield', Johnston: 'Edgefield', Trenton: 'Edgefield', Lexington: 'Lexington', Cayce: 'Lexington', 'West Columbia': 'Lexington',
-  Gilbert: 'Lexington', Irmo: 'Lexington', 'Batesburg-Leesville': 'Lexington', Columbia: 'Richland', Orangeburg: 'Orangeburg',
-  Charleston: 'Charleston', Greenville: 'Greenville',
-};
 const county = (town: string) => (COUNTY[town] ? { containedInPlace: { '@type': 'AdministrativeArea', name: `${COUNTY[town]} County, SC` } } : {});
 const CITY_SERVICE_TYPE: Record<string, string> = {
   'bird-control': 'Bird control and exclusion', 'goose-control': 'Canada goose management',
@@ -110,6 +102,8 @@ function areaServed(p: Page) {
   // Final 3-B.5: single-service pages follow the territory matrix (all rodent services and K9 bed bug inspections nationwide).
   if (SERVICE_TIER[p.path] === 'nationwide') return { '@type': 'Country', name: 'United States' };
   if (SERVICE_TIER[p.path] === 'sc') return { '@type': 'State', name: 'South Carolina' };
+  // Assignment 004-A: bat removal and exclusion, Aiken County and Lexington County only
+  if (SERVICE_TIER[p.path] === 'counties') return countyAreas();
   if (p.area === 'United States') return { '@type': 'Country', name: 'United States' };
   if (p.area === 'South Carolina') return { '@type': 'State', name: 'South Carolina' };
   // Final 3-B.5: industry pages cover every tier (K9 and rodent work nationwide); the per-tier areas are in the Service's hasOfferCatalog.

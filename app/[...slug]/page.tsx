@@ -13,6 +13,7 @@ import Byline from '@/components/Byline';
 import Related, { CardGrid } from '@/components/Related';
 import InspectionForm from '@/components/InspectionForm';
 import { ServiceCoverage, coverageLine, coverageTier } from '@/components/ServiceCoverage';
+import { inBatCounty } from '@/lib/territory';
 
 export const dynamicParams = false;
 
@@ -59,7 +60,7 @@ const LONGFORM = new Set(['service', 'commercial', 'nationwide', 'city-service',
 function localCall(p: Page): string | null {
   if (p.kind !== 'post') return null;
   const s = p.path;
-  // no bat call-out: bats are not a confirmed species; wildlife trapping is through a partner only (Assignment 002, 11 Dec 2026)
+  // no extra bat call-out: every bat article opens with its own box linking /bat-removal/ (Assignment 004-A, 17 Dec 2026)
   if (/bat|white-nose/.test(s)) return null;
   if (/spider/.test(s)) return 'Spiders in your home in Aiken, North Augusta or Columbia? <a href="tel:8032263155">Call or text 803-226-3155</a> or see <a href="/spider-control/">spider control</a>.';
   if (/rat|rodent/.test(s)) return 'Rats or mice in Aiken, North Augusta or Columbia? <a href="tel:8032263155">Call or text 803-226-3155</a> or see <a href="/rat-mouse-control/">rat &amp; mouse control</a>.';
@@ -71,6 +72,12 @@ function placeName(p: Page): string | undefined {
   if (p.citySvc) return p.citySvc.city.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()) + ', SC';
   if (p.kind === 'city' || p.kind === 'neighborhood') return plain(p.h1).replace(/^.* in (the )?/i, '').replace(/^(The )/, 'the ');
   return undefined;
+}
+
+/** Assignment 004-A: town and neighborhood pages in Aiken County or Lexington County also list bat removal. */
+function batTown(p: Page): boolean {
+  if (p.kind === 'neighborhood') return true; // every neighborhood page is in Aiken
+  return inBatCounty(placeName(p)?.replace(/,\s*(SC|South Carolina)$/i, ''));
 }
 
 export default async function Route({ params }: { params: Promise<{ slug: string[] }> }) {
@@ -185,7 +192,7 @@ export default async function Route({ params }: { params: Promise<{ slug: string
           {p.kind === 'hub-blog' ? <>{listing}<div dangerouslySetInnerHTML={{ __html: body }} /></> : <><div dangerouslySetInnerHTML={{ __html: body }} />{listing}</>}
           {/* Revision 3-B.4: cumulative service territories (Kim, 13 Dec 2026). */}
           {coverageLine(p.path) ? <p className="k-area k-coverage-line">{coverageLine(p.path)}</p> : null}
-          {coverageTier(p) ? <ServiceCoverage tier={coverageTier(p)!} place={placeName(p)} /> : null}
+          {coverageTier(p) ? <ServiceCoverage tier={coverageTier(p)!} place={placeName(p)} bats={batTown(p)} /> : null}
           {['commercial', 'nationwide'].includes(p.kind) ? <p className="k-docs">Professional licensing, insurance documentation and applicable K9 certifications are available upon request.</p> : null}
           {['service', 'city-service', 'commercial', 'city', 'neighborhood', 'nationwide'].includes(p.kind) ? <FounderCard /> : null}
           {SERVICE_PESTS[p.path] ? (

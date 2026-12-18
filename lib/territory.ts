@@ -4,11 +4,13 @@ import { SITE } from './site';
  * (K9, conventional rat and mouse, farm/agricultural, exclusion and repairs, plumbing smoke testing) are nationwide).
  * Final owner decisions (20:49 UTC): falconry bird abatement (partner) nationwide; bird exclusion + mole control SC-wide;
  * fly control local; armadillo removal + exclusion SC-wide (20:56 UTC). Bite & pest monitoring and other wildlife work are NOT offered.
+ * Assignment 004-A (Kim, 17 Dec 2026): bat removal and exclusion by our own team, Aiken County and Lexington County, SC ONLY
+ * (never statewide, nationwide or Georgia). No other wildlife is reinstated.
  * Territories build on each other: South Carolina gets every nationwide service plus the SC services;
  * the local area gets everything plus general pest control. See GUARDRAILS.md "Service territories".
  * Never offer termite services anywhere.
  */
-export type Tier = 'nationwide' | 'sc' | 'local';
+export type Tier = 'nationwide' | 'sc' | 'local' | 'counties';
 export type Svc = { label: string; href: string };
 
 export const NATIONWIDE: Svc[] = [
@@ -37,6 +39,24 @@ export const LOCAL: Svc[] = [
   { label: 'Mosquito control', href: '/mosquito-control/' },
   { label: 'Fly control', href: '/fly-control/' },
 ];
+/** Assignment 004-A: services limited to named counties (not a tier of the cumulative matrix; narrower than the local area). */
+export const COUNTY_SERVICES: Svc[] = [
+  { label: 'Bat removal and exclusion', href: '/bat-removal/' },
+];
+export const BAT_COUNTIES = ['Aiken', 'Lexington'] as const;
+export const COUNTY_AREA_TEXT = 'Aiken County and Lexington County, South Carolina only';
+
+/** County for each town page (schema containedInPlace, and the county-limited bat service). */
+export const COUNTY: Record<string, string> = {
+  Aiken: 'Aiken', 'Beech Island': 'Aiken', Graniteville: 'Aiken', Jackson: 'Aiken', 'New Ellenton': 'Aiken', 'North Augusta': 'Aiken',
+  Salley: 'Aiken', Wagener: 'Aiken', Warrenville: 'Aiken', Windsor: 'Aiken', Barnwell: 'Barnwell', Blackville: 'Barnwell', Williston: 'Barnwell',
+  Edgefield: 'Edgefield', Johnston: 'Edgefield', Trenton: 'Edgefield', Lexington: 'Lexington', Cayce: 'Lexington', 'West Columbia': 'Lexington',
+  Gilbert: 'Lexington', Irmo: 'Lexington', 'Batesburg-Leesville': 'Lexington', Columbia: 'Richland', Orangeburg: 'Orangeburg',
+  Charleston: 'Charleston', Greenville: 'Greenville',
+};
+/** True when a town page is in Aiken County or Lexington County (bat removal is offered there only). */
+export const inBatCounty = (town: string | undefined) => !!town && (BAT_COUNTIES as readonly string[]).includes(COUNTY[town] ?? '');
+
 export const LOCAL_AREA_TEXT = 'within about 50 miles of our Windsor base, including Aiken, North Augusta, Graniteville, Columbia and Lexington';
 
 /** Town pages outside the local area (South Carolina tier). Every other SC town page on the site is inside the local area. */
@@ -47,6 +67,7 @@ export const SERVICE_TIER: Record<string, Tier> = {
   '/bed-bug-control/': 'nationwide', '/rodent-control/': 'nationwide', '/repairs/': 'nationwide', '/nationwide-k9-rodent-detection/': 'nationwide',
   '/rat-mouse-control/': 'nationwide', '/farm-rodent-control/': 'nationwide', '/rodent-smoke-testing/': 'nationwide', '/tournament-week-rental-bed-bug-inspection/': 'nationwide',
   '/falconry-bird-abatement/': 'nationwide', '/offshore-oil-rig-bed-bug-inspections/': 'nationwide', '/bird-exclusion/': 'sc', '/mole-control/': 'sc', '/wildlife-removal/': 'sc', '/fly-control/': 'local',
+  '/bat-removal/': 'counties',
   '/bed-bug-treatment/': 'sc', '/goose-control/': 'sc', '/hoa-golf-course-goose-management/': 'sc',
   '/pest-control/': 'local', '/home-pest-plan/': 'local', '/cockroach-control/': 'local', '/spider-control/': 'local', '/mosquito-control/': 'local', '/fire-ant-control/': 'local',
 };
@@ -60,6 +81,9 @@ export const SC_PLACES = 'Charleston, Greenville, Myrtle Beach, Hilton Head Isla
  */
 export const LOCAL_TOWNS = SITE.areaServed.filter((c) => c !== 'Charleston' && c !== 'Greenville');
 
+/** Aiken County and Lexington County as schema.org places (Assignment 004-A). */
+export const countyAreas = () => BAT_COUNTIES.map((c) => ({ '@type': 'AdministrativeArea', name: `${c} County, SC`, containedInPlace: { '@type': 'State', name: 'South Carolina' } }));
+
 export function offerCatalog() {
   const cat = (name: string, area: object, list: Svc[]) => ({
     '@type': 'OfferCatalog', name, areaServed: area,
@@ -71,6 +95,7 @@ export function offerCatalog() {
       cat('Nationwide services', { '@type': 'Country', name: 'United States' }, NATIONWIDE),
       cat('South Carolina services (in addition to all nationwide services)', { '@type': 'State', name: 'South Carolina' }, SOUTH_CAROLINA),
       cat('Local services within about 50 miles of Windsor, SC (in addition to all nationwide and South Carolina services)', LOCAL_TOWNS.map((c) => ({ '@type': 'City', name: `${c}, SC` })), LOCAL),
+      cat('Aiken County and Lexington County, SC only', countyAreas(), COUNTY_SERVICES),
     ],
   };
 }
