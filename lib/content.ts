@@ -217,7 +217,8 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/pest-library/eastern-mole/': 'Eastern Mole: Signs, Look-Alikes & Control',
   '/mole-control/': 'Mole Control & Removal in Aiken, SC',
   '/restaurant-food-service-pest-control/': 'Restaurant Pest Control, Aiken & N. Augusta',
-  '/pest-control/': 'Home Pest Control & Exterminator in Aiken, SC',
+  // Kim, 18 Dec 2026: stop this page competing with the Aiken town page for "pest control aiken sc".
+  '/pest-control/': 'Home Pest Control: Ants, Roaches, Spiders & Wasps',
   '/rat-mouse-control/': 'Rats in the Attic or Mice in the Walls? Aiken SC',
   '/bird-exclusion/': 'Bird Control & Exclusion, Aiken SC',
   '/goose-control/': 'Canada Goose Control in South Carolina', // Revision 3-B: statewide goose policy
@@ -241,7 +242,8 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/goose-control-for-hoas-parks-schools/': 'Goose Control for HOAs, Parks & Schools',
   '/fire-ant-control/': 'Fire Ant Control & Treatment in Aiken, SC',
   // Deep dive (3 Dec 2026): give overlapping pages their own search, add farm, tick and exterminator phrases.
-  '/pest-control-aiken-south-carolina/': 'Aiken Pest Control: Winter Colony to Woodside',
+  '/pest-control-aiken-south-carolina/': 'Pest Control & Exterminator in Aiken, SC', // Kim, 18 Dec 2026: lead with the search phrase
+  '/pest-control-north-augusta-sc/': 'Pest Control & Exterminator in North Augusta, SC',
   '/mosquito-control/': 'Mosquito & Tick Control in Aiken, SC, No Fogging',
   '/farm-rodent-control/': 'Rodent Control for Chicken Coops & Barns, Aiken SC',
   // Keystone audit (Dec 2026): titles under 30 characters
