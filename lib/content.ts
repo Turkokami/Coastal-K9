@@ -291,7 +291,7 @@ export const SERVICE_PESTS: Record<string, string[]> = {
 
 /** Pages kept separate on purpose (distinct intents) — each points to its sibling. */
 export const CROSS_LINKS: Record<string, string> = {
-  '/about/': 'Coastal K9 and Pest Solutions was formerly UCPaWS. <a href="/ucpaws/">Read about the name change</a>.',
+  '/about/': 'UCPaWS has rebranded to Coastal K9 and Pest Solutions. <a href="/ucpaws/">Read about the name change</a>.', // Kim, 17-18 Dec 2026: UCPaWS only as "rebranded to"
   '/bed-bug-control/': 'Not sure what to look for? Read <a href="/signs-of-bed-bugs-in-your-south-carolina-home-and-what-to-do-next/">signs of bed bugs in your South Carolina home</a>. We also serve <a href="/pest-control-greenville-sc/">Greenville</a> and <a href="/pest-control-charleston-sc/">Charleston</a>.',
   '/bed-bug-treatment/': 'Bed bug treatment is also available in <a href="/pest-control-greenville-sc/">Greenville</a> and <a href="/pest-control-charleston-sc/">Charleston</a>. Wondering if it is bed bugs? See <a href="/signs-of-bed-bugs-in-your-south-carolina-home-and-what-to-do-next/">the signs to look for</a>.',
   '/pest-control-aiken-south-carolina/': 'Near campus? See <a href="/pest-control-usc-aiken-sc/">pest control around USC Aiken</a>.',
