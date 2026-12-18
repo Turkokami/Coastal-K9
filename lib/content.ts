@@ -147,6 +147,8 @@ export const PEST_GROUPS: { label: string; slugs: string[] }[] = [
 
 // Hand-picked related pages where the automatic pick doesn't fit (fix-first review, Dec 2026).
 const RELATED_PICKS: Record<string, string[]> = {
+  // Assignment 004-A: the bat page links the related exclusion services and the two most practical bat articles
+  '/bat-removal/': ['/wildlife-removal/', '/rodent-control/', '/bird-exclusion/', '/repairs/', '/why-is-aiken-county-suddenly-full-of-bats/', '/bat-nest-boxes-why-bats-matter/'],
   '/tournament-week-rental-bed-bug-inspection/': ['/bed-bug-control/', '/bed-bug-treatment/', '/hotels-hospitality-pest-control/', '/k9-bed-bug-detection-aiken-sc/', '/k9-bed-bug-detection-north-augusta-sc/'],
 };
 
