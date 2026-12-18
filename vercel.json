@@ -1,4 +1,347 @@
 {
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/",
+      "permanent": true
+    },
+    {
+      "source": "/services-overview",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/services/",
+      "permanent": true
+    },
+    {
+      "source": "/services-overview/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/services/",
+      "permanent": true
+    },
+    {
+      "source": "/services",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/services/",
+      "permanent": true
+    },
+    {
+      "source": "/services/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/services/",
+      "permanent": true
+    },
+    {
+      "source": "/ucpaws-service-locations/commercial-wildlife-and-pest-services-in-florida",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/nationwide-k9-rodent-detection/",
+      "permanent": true
+    },
+    {
+      "source": "/ucpaws-service-locations/commercial-wildlife-and-pest-services-in-florida/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/nationwide-k9-rodent-detection/",
+      "permanent": true
+    },
+    {
+      "source": "/post/keeping-geese-away-a-smart-safe-approach-for-communities-businesses",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/goose-control/",
+      "permanent": true
+    },
+    {
+      "source": "/post/keeping-geese-away-a-smart-safe-approach-for-communities-businesses/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/goose-control/",
+      "permanent": true
+    },
+    {
+      "source": "/post/understanding-the-mole-problem-impact-and-solutions",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/mole-control/",
+      "permanent": true
+    },
+    {
+      "source": "/post/understanding-the-mole-problem-impact-and-solutions/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/mole-control/",
+      "permanent": true
+    },
+    {
+      "source": "/post/the-role-of-canine-detection-dogs-in-pest-control-a-game-changer-for-precision-and-efficiency",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/canine-scent-detection-science/",
+      "permanent": true
+    },
+    {
+      "source": "/post/the-role-of-canine-detection-dogs-in-pest-control-a-game-changer-for-precision-and-efficiency/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/canine-scent-detection-science/",
+      "permanent": true
+    },
+    {
+      "source": "/our-ferrets",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/ferrets-and-ratting-history/",
+      "permanent": true
+    },
+    {
+      "source": "/our-ferrets/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/ferrets-and-ratting-history/",
+      "permanent": true
+    },
+    {
+      "source": "/about",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/about/",
+      "permanent": true
+    },
+    {
+      "source": "/about/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/about/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/about/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/about/",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/contact/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/book-online",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/book-online/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/coastal-k9-blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/coastal-k9-blog/",
+      "permanent": true
+    },
+    {
+      "source": "/ucpaws-service-locations/:rest*",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/service-areas/",
+      "permanent": true
+    },
+    {
+      "source": "/post/:rest*",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/coastal-k9-blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:rest*",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/coastal-k9-blog/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?ucpaws\\.com"
+        }
+      ],
+      "destination": "https://ck9ps.com/",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/llms.txt",
