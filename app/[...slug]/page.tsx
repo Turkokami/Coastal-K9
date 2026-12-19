@@ -216,12 +216,12 @@ export default async function Route({ params }: { params: Promise<{ slug: string
                 <a className="btn btn-primary" href={SITE.phoneHref}>Call {SITE.phone}</a>
                 <Link className="btn btn-outline-light" href="/contact/#inspection">Request an Inspection</Link>
               </div>
-              {/* ChatGPT audit (Dec 2026): promote the Four Seasons Home Plan on home-owner pages. Wording from /home-pest-plan/. */}
+              {/* ChatGPT audit (Dec 2026): promote the Four Seasons Home Pest Plans on home-owner pages. Wording from /home-pest-plan/. */}
               {['service', 'city', 'neighborhood', 'pest'].includes(p.kind) && p.path !== '/home-pest-plan/' && !/goose|bird|nationwide|commercial/.test(p.path) ? (
                 <div className="side-box side-plan">
-                  <h2>Four Seasons Home Plan</h2>
-                  <p>Year-round protection from 30+ common pests, priced by the size of your yard, with free call-backs between visits.</p>
-                  <Link className="btn btn-teal" href="/home-pest-plan/">See the plan</Link>
+                  <h2>Four Seasons Home Pest Plans</h2>
+                  <p>Quarterly full pest control with free callbacks. Choose Four Seasons Home Basic or Four Seasons Home Advantage.</p>
+                  <Link className="btn btn-teal" href="/home-pest-plan/">See the plans</Link>
                 </div>
               ) : null}
               {showToc ? (

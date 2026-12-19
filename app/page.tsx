@@ -12,7 +12,7 @@ const home = getPage('/')!;
 export const metadata: Metadata = {
   // Kept under ~60 characters so Google shows it whole (deep dive, 8 Dec 2026). The brand is spelled out on the page and in schema.
   title: { absolute: 'Pest Control Aiken SC: Bed Bugs & Rodents | Coastal K9' },
-  description: "Pest control in Aiken, SC from bed bug and rodent specialists: K9 bed bug inspections, rodent removal for homes, barns and coops, and a Four Seasons Home Plan.",
+  description: "Pest control in Aiken, SC from bed bug and rodent specialists: K9 bed bug inspections, rodent removal for homes, barns and coops, and Four Seasons Home Basic and Home Advantage pest plans.",
   alternates: { canonical: '/' },
   openGraph: { url: '/', images: [{ url: '/brand/og-default.jpg' }] },
 };
@@ -23,7 +23,7 @@ const DIVISIONS: { href: string; img: string; video?: string; poster?: string; t
   { href: '/bed-bug-control/', img: 'dog-insp-bb', video: '/video/banner-desktop.mp4', poster: '/video/banner-poster.webp', title: 'K9 Bed Bug Detection', text: 'Certified dogs find live bugs and viable eggs room by room. Discreet, documented and fast.' },
   { href: '/rodent-control/', img: 'img-4512', title: 'Rodent Removal & Exclusion', text: 'We remove rats and mice, seal the gaps they use to get in, and check that it held.' },
   { href: '/farm-rodent-control/', img: 'kim-rats-4', title: 'Chicken Coops, Barns & Hobby Farms', text: 'Rodent extermination around coops, feed rooms and hay lofts, without spreading poison where your animals live.' },
-  { href: '/home-pest-plan/', img: 'img-8828', title: 'General Pest Control: Four Seasons Home Plan', text: 'Year-round home pest control for ants, roaches, spiders, wasps and 30+ common household pests, four visits a year. Priced by yard size.' },
+  { href: '/home-pest-plan/', img: 'img-8828', title: 'General Pest Control: Four Seasons Home Pest Plans', text: 'Quarterly home pest control for ants, roaches, spiders and other common household pests, with free callbacks. Four Seasons Home Basic from $49 a month, or Four Seasons Home Advantage at $75 a month.' },
 ];
 
 // Checklist (Kim, 12 Dec 2026): General Pest Control chip first so the homepage links /pest-control/.
