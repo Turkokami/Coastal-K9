@@ -17,7 +17,7 @@ import { SpeedInsights } from '@vercel/speed-insights/next';
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: { default: `Bed Bug & Rodent Specialists in Aiken, SC | ${SITE.name}`, template: `%s | ${SITE.name}` },
-  description: 'Certified K9 bed bug and rodent detection in Aiken, North Augusta and the CSRA — detection before treatment, every time.',
+  description: 'Certified K9 bed bug and rodent detection in Aiken, North Augusta and the CSRA. SC Pest Control License B0004241.',
   openGraph: { siteName: SITE.name, locale: 'en_US', type: 'website' },
   twitter: { card: 'summary_large_image' },
   formatDetection: { telephone: false },

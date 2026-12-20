@@ -12,7 +12,7 @@ const home = getPage('/')!;
 export const metadata: Metadata = {
   // Kept under ~60 characters so Google shows it whole (deep dive, 8 Dec 2026). The brand is spelled out on the page and in schema.
   title: { absolute: 'Pest Control Aiken SC: Bed Bugs & Rodents | Coastal K9' },
-  description: "Aiken, SC bed bug and rodent specialists: K9 bed bug inspections, rodent removal for homes, barns and coops, and Four Season Home Protection Plans.",
+  description: "Aiken, SC bed bug and rodent specialists: K9 bed bug inspections and rodent removal for homes and farms. SC Pest Control License B0004241.",
   alternates: { canonical: '/' },
   openGraph: { url: '/', images: [{ url: '/brand/og-default.jpg' }] },
 };
