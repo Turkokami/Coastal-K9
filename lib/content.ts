@@ -203,7 +203,7 @@ const TITLE_OVERRIDES: Record<string, string> = {
   // Keyword pass (Kim, 30 Nov 2026): use the phrases people search, e.g. removal and inspection.
   '/rodent-control/': 'Rodent Exterminator: Control, Removal & Trapping, Aiken SC',
   // Revision 3-B (13 Dec 2026): detection intent on the K9 page, exterminator/treatment intent on the treatment page.
-  '/bed-bug-control/': 'K9 Bed Bug Inspection: Sniffing Dog Detection, Aiken SC',
+  '/bed-bug-control/': 'Nationwide K9 Bed Bug Inspections & Detection',
   '/bed-bug-treatment/': 'Bed Bug Exterminator & Treatment in Aiken, SC',
   '/hotels-hospitality-pest-control/': 'Hotel Bed Bug Inspections with K9s in South Carolina',
   '/services/': 'Our Services: Bed Bug & Rodent Specialists',
@@ -213,7 +213,7 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/k9-bed-bug-detection-columbia-sc/': 'K9 Bed Bug Detection & Inspection in Columbia, SC',
   '/k9-rodent-detection-lexington-sc/': 'Rat & Mouse Removal in Lexington, SC',
   '/k9-bed-bug-detection-lexington-sc/': 'K9 Bed Bug Detection & Inspection in Lexington, SC',
-  '/k9-rodent-detection-north-augusta-sc/': 'Rat & Mouse Removal in North Augusta, SC',
+  '/k9-rodent-detection-north-augusta-sc/': 'K9 Rodent Detection & Control in North Augusta, SC',
   '/k9-bed-bug-detection-north-augusta-sc/': 'K9 Bed Bug Detection & Inspection in North Augusta, SC',
   '/pest-control-graniteville-sc/': 'Pest Control & Rodent Removal in Graniteville, SC',
   '/pest-library/eastern-mole/': 'Eastern Mole: Signs, Look-Alikes & Control',
@@ -222,7 +222,7 @@ const TITLE_OVERRIDES: Record<string, string> = {
   // Kim, 18 Dec 2026: stop this page competing with the Aiken town page for "pest control aiken sc".
   '/pest-control/': 'Home Pest Control: Ants, Roaches, Spiders & Wasps',
   '/rat-mouse-control/': 'Rats in the Attic or Mice in the Walls? Aiken SC',
-  '/bird-exclusion/': 'Bird Control & Exclusion, Aiken SC',
+  '/bird-exclusion/': 'Bird Control & Exclusion in South Carolina',
   '/goose-control/': 'Canada Goose Control in South Carolina', // Revision 3-B: statewide goose policy
   '/hoa-golf-course-goose-management/': 'Goose Management for HOAs & Golf Courses in SC',
   '/repairs/': 'Rodent Exclusion & Repairs, Nationwide and SC',
