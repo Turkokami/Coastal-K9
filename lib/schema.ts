@@ -24,10 +24,10 @@ export function imageNode(name: string | null | undefined, pageUrl: string) {
 export function coreNodes() {
   return [
     {
-      '@type': ['LocalBusiness', 'ProfessionalService'], '@id': LB_ID, name: SITE.name, alternateName: [...SITE.alternateNames], url: U('/'),
+      '@type': ['LocalBusiness', 'ProfessionalService'], '@id': LB_ID, name: SITE.name, url: U('/'),
       logo: { '@type': 'ImageObject', url: U(SITE.logo) }, image: U('/brand/og-default.jpg'),
       slogan: SITE.tagline,
-      description: 'Family-owned and woman-owned K9 detection and pest solutions company in Windsor, SC, with certified detection dogs — general pest control within about 50 miles of Windsor (Aiken, North Augusta, Graniteville, Columbia and Lexington), bed bug treatment, K9 goose management, bird exclusion, mole control and armadillo removal and exclusion across South Carolina, bat removal and exclusion in Aiken County and Lexington County only, plus K9 bed bug inspections, falconry bird abatement (through a qualified partner) and all rodent services (K9 rodent detection and abatement, rat and mouse control, farm and agricultural rodent control, rodent exclusion and repairs, and plumbing smoke testing) nationwide.',
+      description: 'Family-owned and woman-owned K9 detection and pest solutions company in Windsor, SC, with certified detection dogs — general pest control within about 50 miles of Windsor (Aiken, North Augusta, Graniteville, Columbia and Lexington), bed bug treatment, K9 goose management, bird exclusion and mole control across South Carolina, bat and armadillo removal and exclusion in Aiken County and Lexington County only, plus K9 bed bug inspections, falconry bird abatement (through a qualified partner) and all rodent services (K9 rodent detection and abatement, rat and mouse control, farm and agricultural rodent control, rodent exclusion and repairs, and plumbing smoke testing) nationwide.',
       telephone: '+1-' + SITE.phone, email: SITE.email, priceRange: '$$',
       address: { '@type': 'PostalAddress', addressLocality: SITE.address.city, addressRegion: SITE.address.region, postalCode: SITE.address.zip, addressCountry: SITE.address.country },
       openingHoursSpecification: SITE.hours.filter((h) => h.days.length).map((h) => ({ '@type': 'OpeningHoursSpecification', dayOfWeek: h.days, opens: h.opens, closes: h.closes })),
@@ -39,7 +39,7 @@ export function coreNodes() {
       hasCredential: { '@type': 'EducationalOccupationalCredential', credentialCategory: 'license', name: SITE.license.name, identifier: SITE.license.number, validIn: { '@type': 'AdministrativeArea', name: 'South Carolina' }, recognizedBy: { '@type': 'GovernmentOrganization', name: SITE.license.issuer, url: SITE.license.issuerUrl } },
       // the business's own profiles plus its Google Maps listing; Kim's personal LinkedIn stays on the founder node
       hasMap: SITE.readReviewsUrl,
-      sameAs: [...SITE.social.filter((s) => s.name !== 'LinkedIn').map((s) => s.url), SITE.readReviewsUrl, SITE.bbb.url],
+      sameAs: [...SITE.social.filter((s) => s.name !== 'LinkedIn').map((s) => s.url), SITE.readReviewsUrl], // BBB profile left out until it is corrected and re-verified (Assignment 004-D)
       knowsAbout: ['Canine scent detection', 'Bed bug detection', 'Rodent detection', 'Mole control', 'Norway rat burrow mitigation', 'Integrated pest management', 'Canada goose management', 'Bird exclusion', 'Rodent exclusion', 'Bat exclusion'],
       // Revision 3-B.4: cumulative service territories (Kim, 13 Dec 2026) — nationwide, plus South Carolina, plus the ~50-mile local area
       hasOfferCatalog: offerCatalog(),

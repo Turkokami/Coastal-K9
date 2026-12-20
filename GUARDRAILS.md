@@ -26,7 +26,7 @@ Excluded from the build on purpose: two images that look AI-generated presented 
 ## Service scope (confirmed by Kristofer, 8 Nov 2026)
 | Service | In scope? | How the site says it |
 |---|---|---|
-| Wildlife inspection + exclusion | NO as of 13 Dec 2026 (Kim, final 3-B.5: removed as an advertised service; was yes per Assignment 002, 11 Dec) | /wildlife-removal/ is now the armadillo-only page (humane trapping, removal + exclusion by Kim's own crew, SC-wide; Kim 20:57 UTC). /bite-and-pest-monitoring/ 301s to /bed-bug-control/. Formerly: our team inspects and seals entry points. Name no species and give no pricing (unconfirmed). |
+| Wildlife inspection + exclusion | NO as of 13 Dec 2026 (Kim, final 3-B.5: removed as an advertised service; was yes per Assignment 002, 11 Dec) | /wildlife-removal/ is now the armadillo-only page (humane trapping, removal + exclusion by Kim's own crew; Aiken County and Lexington County only per Assignment 004-D, 20 Dec 2026; was SC-wide 13–20 Dec). /bite-and-pest-monitoring/ 301s to /bed-bug-control/. Formerly: our team inspects and seals entry points. Name no species and give no pricing (unconfirmed). |
 | Bat removal and exclusion | **YES, Aiken County and Lexington County, SC only** (Kim, Assignment 004-A, 17 Dec 2026; supersedes the 13 Dec removal). Was NO 13–17 Dec 2026. | /bat-removal/ (own crew, not a partner). Non-lethal only: inspection, one-way exits, then seal; follow-up visit. No one-way exits 1 May–31 July (SCDNR maternity season; in August confirm young are flying), and none while bats are inactive in cold weather. Never kill, poison, trap, spray or use repellents. Possible listed species: stop and contact SCDNR/USFWS. Bat in a living space with a possible exposure: not released, DPH guidance. Never advertise bat work statewide, nationwide or in Georgia; never call it K9 work; no permanent guarantees; price after inspection. Do not claim a state bat permit or licence (none needed for non-lethal exclusion per our research; Kim to confirm). Not yet claimed (Kim to confirm first): capturing loose bats, guano clean-up, NWCOA Bat Standards certification. |
 | Wildlife trapping | Through a qualified partner only (Assignment 002, Kim 11 Dec 2026) | Never say or imply Coastal K9 and Pest Solutions traps wildlife (armadillos are our own work, see the matrix; bats are excluded, never trapped). Do not name the partner. The raccoon, squirrel and opossum library entries still redirect; /pest-library/bat/ now redirects to /bat-removal/ (004-A). Rodent (rats/mice) work stays ours. |
 | Mosquito & tick treatment | Yes | Seasonal yard/perimeter treatment under IPM |
@@ -53,7 +53,7 @@ Territories build on each other; they are not separate or mutually exclusive. Ev
 | K9 goose management | No | Yes | Yes |
 | Bird exclusion | No | Yes | Yes |
 | Mole control | No | Yes | Yes |
-| Humane armadillo trapping, removal and exclusion (own crew; Kim 20:56-21:12 UTC; /wildlife-removal/ URL) | No | Yes | Yes |
+| Humane armadillo trapping, removal and exclusion (own crew; /wildlife-removal/ URL). SUPERSEDED 20 Dec 2026 by Assignment 004-D: Aiken County and Lexington County only, same as bats | No | No (Aiken County and Lexington County only) | Only the parts of the local area in Aiken County and Lexington County |
 | General pest control (incl. ant, cockroach, spider, mosquito and fly control) | No | No | Yes |
 | Bite and pest monitoring (as an advertised service) | Never | Never | Never |
 | Bat removal and exclusion (own crew; Assignment 004-A, Kim 17 Dec 2026) | No | No (Aiken County and Lexington County only) | Only the parts of the local area in Aiken County and Lexington County (not Columbia/Richland, Orangeburg, Edgefield, Barnwell) |
@@ -81,3 +81,11 @@ Territories build on each other; they are not separate or mutually exclusive. Ev
 - Town and neighborhood coverage blocks list bat removal only for towns in those counties (county map in `lib/territory.ts`). Columbia (Richland) and other counties never show it.
 - Regulatory basis checked 17 Dec 2026: SCDNR (bats protected; exclusion with one-way exits; no exclusion May through July while pups cannot fly; best March–April and August–October; never kill, poison or harm bats; no effective repellents; WCO lists). SC DPH (bat in a room with a sleeping person, child or pet: assume exposure, do not release, test). Federal: northern long-eared bat endangered (2023), tricolored bat proposed endangered (2022).
 
+
+## Assignment 004-D — consolidated corrections (Kim, 20 Dec 2026)
+- Armadillo removal and exclusion: Aiken County and Lexington County, SC ONLY (supersedes the 13 Dec SC-wide decision). Lives in `COUNTY_SERVICES` with bats; `SERVICE_TIER['/wildlife-removal/'] = 'counties'`. Never advertise it statewide or nationwide.
+- Former name: UCPaWS is mentioned only as "UCPaWS has rebranded to Coastal K9 and Pest Solutions" (About page, /ucpaws/). No "Formerly UCPaWS" footer link, no "listed as UCPaWS", no schema alternateName.
+- BBB: the profile is still under the former name, so the proof-strip line and the schema sameAs link are OFF until BBB lists Coastal K9 and Pest Solutions and the profile is checked for accuracy and privacy. `SITE.bbb` is kept for that.
+- Bed bug wording: an inspection documents the findings within the accessible areas inspected at the time of service. Never say a dog "clears" or "confirms a room is clear", and never imply guaranteed absence, permanent clearance, who brought them in, future prevention or legal protection.
+- Plumbing smoke testing: the follow-up smoke test after repairs is included in the original service price. We do not do plumbing repairs (the customer's licensed plumber does).
+- Bats: no permit or licence claim either way (SCDNR publishes recommendations for wildlife control operators; no state permit requirement confirmed). Kim to confirm with SCDNR before any claim.
