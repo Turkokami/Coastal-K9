@@ -11,10 +11,10 @@ export function ServiceCoverage({ place, tier, bats = false }: { place?: string;
   return (
     <section aria-labelledby="coverage-h" className="k-intro k-coverage" style={{ marginTop: 32 }}>
       <h2 id="coverage-h" style={{ marginTop: 0 }}>{place ? `Services available ${where}` : 'Where we offer each service'}</h2>
-      {tier === 'all' ? <p>Our service areas build on each other: South Carolina gets every nationwide service, and our local area adds general pest control. The one exception is bat removal and exclusion, which we offer in Aiken County and Lexington County only.</p> : null}
+      {tier === 'all' ? <p>Our service areas build on each other: South Carolina gets every nationwide service, and our local area adds general pest control. The exceptions are bat removal and exclusion and mole control, which we offer in Aiken County and Lexington County only.</p> : null}
       <h3>K9 bed bug inspections, all rodent services and falconry bird abatement{tier === 'all' ? ' (nationwide)' : ''}</h3>
       <Chips list={NATIONWIDE} />
-      <h3>Bed bug treatment, goose, bird, mole and armadillo services{tier === 'all' ? ' (anywhere in South Carolina)' : ''}</h3>
+      <h3>Bed bug treatment, goose, bird and armadillo services{tier === 'all' ? ' (anywhere in South Carolina)' : ''}</h3>
       <Chips list={SOUTH_CAROLINA} />
       {tier === 'sc' ? (
         <p>General pest control, including ants, cockroaches, spiders, mosquitoes and flies, is offered {LOCAL_AREA_TEXT}.</p>
@@ -28,7 +28,7 @@ export function ServiceCoverage({ place, tier, bats = false }: { place?: string;
       {/* Assignment 004-A: bat removal is Aiken County and Lexington County only, so it shows on the all-areas view and on town pages in those counties */}
       {tier === 'all' || bats ? (
         <>
-          <h3>Bat removal and exclusion{tier === 'all' ? ` (${COUNTY_AREA_TEXT})` : ''}</h3>
+          <h3>Bat removal and exclusion, and mole control{tier === 'all' ? ` (${COUNTY_AREA_TEXT})` : ''}</h3>
           <Chips list={COUNTY_SERVICES} />
         </>
       ) : null}
@@ -42,8 +42,8 @@ export function coverageLine(path: string): string | null {
   const t = SERVICE_TIER[path];
   if (t === 'nationwide') return `Where we offer this: nationwide, including all of South Carolina (${SC_PLACES} and everywhere in between).`;
   if (t === 'sc') return `Where we offer this: anywhere in South Carolina, including ${SC_PLACES}. Our K9 bed bug inspections, falconry bird abatement (through a qualified partner) and all of our rodent services are also available nationwide.`;
-  if (t === 'counties') return `Where we offer this: ${COUNTY_AREA_TEXT}. We do not offer bat removal or exclusion in other counties, statewide or out of state.`;
-  if (t === 'local') return `Where we offer this: ${LOCAL_AREA_TEXT}. Customers here also get our South Carolina services (bed bug treatment, K9 goose management, bird exclusion, mole control and armadillo removal) and our nationwide services (K9 bed bug inspections, all rodent services and falconry bird abatement through a qualified partner).`;
+  if (t === 'counties') return `Where we offer this: ${COUNTY_AREA_TEXT}. We do not offer ${path === '/mole-control/' ? 'mole control' : 'bat removal or exclusion'} in other counties, statewide or out of state.`;
+  if (t === 'local') return `Where we offer this: ${LOCAL_AREA_TEXT}. Customers here also get our South Carolina services (bed bug treatment, K9 goose management, bird exclusion and armadillo removal) and our nationwide services (K9 bed bug inspections, all rodent services and falconry bird abatement through a qualified partner).`;
   return null;
 }
 

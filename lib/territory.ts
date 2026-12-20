@@ -6,6 +6,7 @@ import { SITE } from './site';
  * fly control local; armadillo removal + exclusion SC-wide (20:56 UTC). Bite & pest monitoring and other wildlife work are NOT offered.
  * Assignment 004-A (Kim, 17 Dec 2026): bat removal and exclusion by our own team, Aiken County and Lexington County, SC ONLY
  * (never statewide, nationwide or Georgia). No other wildlife is reinstated.
+ * Kim, 20 Dec 2026: mole control is Aiken County and Lexington County only (replaces SC-wide).
  * Territories build on each other: South Carolina gets every nationwide service plus the SC services;
  * the local area gets everything plus general pest control. See GUARDRAILS.md "Service territories".
  * Never offer termite services anywhere.
@@ -28,7 +29,6 @@ export const SOUTH_CAROLINA: Svc[] = [
   { label: 'Bed bug treatment', href: '/bed-bug-treatment/' },
   { label: 'K9 goose management', href: '/goose-control/' },
   { label: 'Bird exclusion', href: '/bird-exclusion/' },
-  { label: 'Mole control', href: '/mole-control/' },
   { label: 'Armadillo removal and exclusion', href: '/wildlife-removal/' },
 ];
 export const LOCAL: Svc[] = [
@@ -42,6 +42,7 @@ export const LOCAL: Svc[] = [
 /** Assignment 004-A: services limited to named counties (not a tier of the cumulative matrix; narrower than the local area). */
 export const COUNTY_SERVICES: Svc[] = [
   { label: 'Bat removal and exclusion', href: '/bat-removal/' },
+  { label: 'Mole control', href: '/mole-control/' }, // Kim, 20 Dec 2026: mole control Aiken and Lexington counties only
 ];
 export const BAT_COUNTIES = ['Aiken', 'Lexington'] as const;
 export const COUNTY_AREA_TEXT = 'Aiken County and Lexington County, South Carolina only';
@@ -66,7 +67,7 @@ export const SC_TIER_TOWNS = new Set(['/pest-control-charleston-sc/', '/pest-con
 export const SERVICE_TIER: Record<string, Tier> = {
   '/bed-bug-control/': 'nationwide', '/rodent-control/': 'nationwide', '/repairs/': 'nationwide', '/nationwide-k9-rodent-detection/': 'nationwide',
   '/rat-mouse-control/': 'nationwide', '/farm-rodent-control/': 'nationwide', '/rodent-smoke-testing/': 'nationwide', '/tournament-week-rental-bed-bug-inspection/': 'nationwide',
-  '/falconry-bird-abatement/': 'nationwide', '/offshore-oil-rig-bed-bug-inspections/': 'nationwide', '/bird-exclusion/': 'sc', '/mole-control/': 'sc', '/wildlife-removal/': 'sc', '/fly-control/': 'local',
+  '/falconry-bird-abatement/': 'nationwide', '/offshore-oil-rig-bed-bug-inspections/': 'nationwide', '/bird-exclusion/': 'sc', '/mole-control/': 'counties', '/wildlife-removal/': 'sc', '/fly-control/': 'local',
   '/bat-removal/': 'counties',
   '/bed-bug-treatment/': 'sc', '/goose-control/': 'sc', '/hoa-golf-course-goose-management/': 'sc',
   '/pest-control/': 'local', '/home-pest-plan/': 'local', '/cockroach-control/': 'local', '/spider-control/': 'local', '/mosquito-control/': 'local', '/fire-ant-control/': 'local',

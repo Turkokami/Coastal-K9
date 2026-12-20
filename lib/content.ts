@@ -217,7 +217,7 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/k9-bed-bug-detection-north-augusta-sc/': 'K9 Bed Bug Detection & Inspection in North Augusta, SC',
   '/pest-control-graniteville-sc/': 'Pest Control & Rodent Removal in Graniteville, SC',
   '/pest-library/eastern-mole/': 'Eastern Mole: Signs, Look-Alikes & Control',
-  '/mole-control/': 'Mole Control & Removal in Aiken, SC',
+  '/mole-control/': 'Mole Control in Aiken & Lexington Counties, SC',
   '/restaurant-food-service-pest-control/': 'Restaurant Pest Control, Aiken & N. Augusta',
   // Kim, 18 Dec 2026: stop this page competing with the Aiken town page for "pest control aiken sc".
   '/pest-control/': 'Home Pest Control: Ants, Roaches, Spiders & Wasps',
