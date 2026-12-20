@@ -253,9 +253,12 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/k9-detection-video-library/': 'K9 Detection Videos: Bed Bug & Rodent Dogs at Work',
   '/media-and-press/': 'Media & Press: Kim Camera Interviews & Coverage',
 };
+/** Titles Kim approved word for word (Assignment 004-D, 20 Dec 2026): never trimmed. */
+const EXACT_TITLES = new Set(['/k9-rodent-detection-north-augusta-sc/']);
 /** Title tag: page title + short brand when it fits in ~65 chars; otherwise trimmed at a natural break. */
 export function seoTitle(p: Page): string {
   let t = (TITLE_OVERRIDES[p.path] || p.title).replace(/\s*\|\s*Coastal K9.*$/i, '').trim();
+  if (EXACT_TITLES.has(p.path)) return t; // owner-approved wording used as written, even past 60 characters
   if (t.length + BRAND.length <= 60) return t + BRAND;
   if (t.length <= 60) return t;
   const cut = t.slice(0, 60);
