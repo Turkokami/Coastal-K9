@@ -12,7 +12,7 @@ const home = getPage('/')!;
 export const metadata: Metadata = {
   // Kept under ~60 characters so Google shows it whole (deep dive, 8 Dec 2026). The brand is spelled out on the page and in schema.
   title: { absolute: 'Pest Control Aiken SC: Bed Bugs & Rodents | Coastal K9' },
-  description: "Pest control in Aiken, SC from bed bug and rodent specialists: K9 bed bug inspections, rodent removal for homes, barns and coops, and a Four Seasons Home Plan.",
+  description: "Aiken, SC bed bug and rodent specialists: K9 bed bug inspections, rodent removal for homes, barns and coops, and Four Season Home Protection Plans.",
   alternates: { canonical: '/' },
   openGraph: { url: '/', images: [{ url: '/brand/og-default.jpg' }] },
 };
@@ -23,7 +23,7 @@ const DIVISIONS: { href: string; img: string; video?: string; poster?: string; t
   { href: '/bed-bug-control/', img: 'dog-insp-bb', video: '/video/banner-desktop.mp4', poster: '/video/banner-poster.webp', title: 'K9 Bed Bug Detection', text: 'Certified dogs find live bugs and viable eggs room by room. Discreet, documented and fast.' },
   { href: '/rodent-control/', img: 'img-4512', title: 'Rodent Removal & Exclusion', text: 'We remove rats and mice, seal the gaps they use to get in, and check that it held.' },
   { href: '/farm-rodent-control/', img: 'kim-rats-4', title: 'Chicken Coops, Barns & Hobby Farms', text: 'Rodent extermination around coops, feed rooms and hay lofts, without spreading poison where your animals live.' },
-  { href: '/home-pest-plan/', img: 'img-8828', title: 'General Pest Control: Four Seasons Home Plan', text: 'Year-round home pest control for ants, roaches, spiders, wasps and 30+ common household pests, four visits a year. Priced by yard size.' },
+  { href: '/home-pest-plan/', img: 'img-8828', title: 'General Pest Control: Four Season Home Protection Plan', text: 'Year-round home pest control for ants, roaches, spiders, wasps and 30+ common household pests, four visits a year. Priced by yard size.' },
 ];
 
 // Checklist (Kim, 12 Dec 2026): General Pest Control chip first so the homepage links /pest-control/.
@@ -54,7 +54,7 @@ export default function Home() {
             <h1 className="hero-h1">Pest Control, Bed Bug &amp; Rodent Specialists in Aiken, SC</h1>
             <p className="hero-tag">A unique pest company that goes beyond pest control using K9 technology. Detection first, every time.</p>
             <p className="hero-what">Full-service residential and commercial pest control, certified K9 bed bug inspections, rodent removal and Canada goose management.</p>
-            <p className="hero-trust">Locally owned, woman-owned, licensed{SITE.insured ? ' and insured' : ''} (South Carolina Pest Control Business License No. {SITE.license.number}). Professional integrated pest management in Aiken and the CSRA (within about 50 miles of Windsor), bed bug treatment, K9 goose management, bird exclusion and mole control across South Carolina, bat and armadillo removal in Aiken and Lexington counties, and K9 bed bug inspections, all rodent services and falconry bird abatement (through a partner) nationwide.</p>
+            <p className="hero-trust">Locally owned, woman-owned, licensed{SITE.insured ? ' and insured' : ''} (South Carolina Pest Control Business License No. {SITE.license.number}). Professional integrated pest management in Aiken and the CSRA (within about 50 miles of Windsor), bed bug treatment, K9 goose management and bird exclusion across South Carolina, bat and armadillo removal and mole control in Aiken and Lexington counties, and K9 bed bug inspections, all rodent services and falconry bird abatement (through a partner) nationwide.</p>
             <div className="hero-ctas">
               <a className="btn btn-primary btn-lg" href={SITE.phoneHref}>Call or Text {SITE.phone}</a>
               <a className="btn btn-outline-light btn-lg" href="#inspection">Request an Inspection</a>
@@ -132,7 +132,7 @@ export default function Home() {
           <div className="section-head">
             <span className="kicker">Service area</span>
             <h2 id="h-area">Serving Aiken, the CSRA &amp; the SC Midlands</h2>
-            <p>Same-week service within about 60 miles of our Windsor base, plus scheduled service across South Carolina, including Greenville and Charleston. General pest control for homes and businesses is offered within about 50 miles of Windsor, including Aiken, North Augusta, Graniteville, Columbia and Lexington. Bed bug treatment, K9 goose management, bird exclusion and mole control are offered across South Carolina. Bat and armadillo removal and exclusion are offered in Aiken County and Lexington County only. Nationwide, we provide <Link href="/bed-bug-control/">K9 bed bug inspections</Link> and <Link href="/nationwide-k9-rodent-detection/">all of our rodent services</Link>: K9 rodent detection and abatement, rat and mouse control, farm and agricultural rodent control, rodent exclusion and repairs, and plumbing smoke testing. Falconry bird abatement is arranged nationwide through a qualified partner.</p>
+            <p>Same-week service within about 60 miles of our Windsor base, plus scheduled service across South Carolina, including Greenville and Charleston. General pest control for homes and businesses is offered within about 50 miles of Windsor, including Aiken, North Augusta, Graniteville, Columbia and Lexington. Bed bug treatment, K9 goose management and bird exclusion are offered across South Carolina. Bat and armadillo removal and exclusion, and mole control, are offered in Aiken County and Lexington County only. Nationwide, we provide <Link href="/bed-bug-control/">K9 bed bug inspections</Link> and <Link href="/nationwide-k9-rodent-detection/">all of our rodent services</Link>: K9 rodent detection and abatement, rat and mouse control, farm and agricultural rodent control, rodent exclusion and repairs, and plumbing smoke testing. Falconry bird abatement is arranged nationwide through a qualified partner.</p>
           </div>
           <ul className="chips">
             {AREAS.map(([n, h]) => <li key={n}><Link href={h}>{n}</Link></li>)}

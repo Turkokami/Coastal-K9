@@ -4,7 +4,7 @@ import { SITE } from '@/lib/site';
 
 // Every service with its own page is listed (independent deep dive, Dec 2026). The page's own service is preselected.
 // The inquiry route only repeats a service back to a customer if it is on this list (fix-first review, Dec 2026).
-export const SERVICES = ['Bed Bug Detection', 'Bed Bug Treatment', 'Vacation Rental & Event Bed Bug Inspection', 'Rodent Removal & Exclusion', 'Rodent Detection', 'Chicken Coop / Barn Rodents', 'Mouse Removal & Cleanup', 'Plumbing Smoke Testing', 'Four Seasons Home Plan', 'General Pest Control', 'Fire Ant Control', 'Mole Control', 'Bat Removal & Exclusion (Aiken & Lexington Co.)', 'Mosquito & Tick Control', 'Spider Control', 'Cockroach Control', 'Ant Control', 'Fly Control', 'Goose Management', 'Bird Exclusion', 'Falconry Bird Abatement (Partner)', 'Armadillo Removal & Exclusion (Aiken & Lexington Co.)', 'Nationwide Rodent Program', 'Pest Company Partnership', 'Multiple Services'];
+export const SERVICES = ['Bed Bug Detection', 'Bed Bug Treatment', 'Vacation Rental & Event Bed Bug Inspection', 'Rodent Removal & Exclusion', 'Rodent Detection', 'Chicken Coop / Barn Rodents', 'Mouse Removal & Cleanup', 'Plumbing Smoke Testing', 'Four Season Home Protection Plan', 'Four Season Home Advantage Protection Plan', 'General Pest Control', 'Fire Ant Control', 'Mole Control', 'Bat Removal & Exclusion (Aiken & Lexington Co.)', 'Mosquito & Tick Control', 'Spider Control', 'Cockroach Control', 'Ant Control', 'Fly Control', 'Goose Management', 'Bird Exclusion', 'Falconry Bird Abatement (Partner)', 'Armadillo Removal & Exclusion (Aiken & Lexington Co.)', 'Nationwide Rodent Program', 'Pest Company Partnership', 'Multiple Services'];
 
 /** What a page is about, for the form's preselected service and the prefilled text message. First match wins. */
 const TOPICS: { re: RegExp; service: string; sms: string }[] = [
@@ -14,7 +14,7 @@ const TOPICS: { re: RegExp; service: string; sms: string }[] = [
   { re: /smoke-testing/, service: 'Plumbing Smoke Testing', sms: 'plumbing smoke testing' },
   { re: /nationwide|independent-canine/, service: 'Nationwide Rodent Program', sms: 'nationwide rodent program' },
   { re: /rodent|(^|[/-])rats?([/-]|$)|mouse|mice|repairs/, service: 'Rodent Removal & Exclusion', sms: 'rodent' },
-  { re: /home-pest-plan/, service: 'Four Seasons Home Plan', sms: 'Four Seasons Home Plan' },
+  { re: /home-pest-plan/, service: 'Four Season Home Protection Plan', sms: 'Four Season Home Protection Plans' },
   { re: /fire-ant/, service: 'Fire Ant Control', sms: 'fire ant' },
   { re: /mole/, service: 'Mole Control', sms: 'mole' },
   { re: /mosquito|(^|[/-])ticks?([/-]|$)/, service: 'Mosquito & Tick Control', sms: 'mosquito and tick' },

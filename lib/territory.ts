@@ -8,6 +8,7 @@ import { SITE } from './site';
  * (never statewide, nationwide or Georgia). No other wildlife is reinstated.
  * Assignment 004-D (Kim, 20 Dec 2026): armadillo removal and exclusion is also Aiken County and Lexington County ONLY
  * (supersedes the 13 Dec SC-wide decision). Both live in COUNTY_SERVICES.
+ * Kim, 20 Dec 2026: mole control is Aiken County and Lexington County only (replaces SC-wide). Also in COUNTY_SERVICES.
  * Territories build on each other: South Carolina gets every nationwide service plus the SC services;
  * the local area gets everything plus general pest control. See GUARDRAILS.md "Service territories".
  * Never offer termite services anywhere.
@@ -30,7 +31,6 @@ export const SOUTH_CAROLINA: Svc[] = [
   { label: 'Bed bug treatment', href: '/bed-bug-treatment/' },
   { label: 'K9 goose management', href: '/goose-control/' },
   { label: 'Bird exclusion', href: '/bird-exclusion/' },
-  { label: 'Mole control', href: '/mole-control/' },
 ];
 export const LOCAL: Svc[] = [
   { label: 'General pest control', href: '/pest-control/' },
@@ -44,6 +44,7 @@ export const LOCAL: Svc[] = [
 export const COUNTY_SERVICES: Svc[] = [
   { label: 'Bat removal and exclusion', href: '/bat-removal/' },
   { label: 'Armadillo removal and exclusion', href: '/wildlife-removal/' },
+  { label: 'Mole control', href: '/mole-control/' }, // Kim, 20 Dec 2026: Aiken and Lexington counties only
 ];
 export const BAT_COUNTIES = ['Aiken', 'Lexington'] as const;
 export const COUNTY_AREA_TEXT = 'Aiken County and Lexington County, South Carolina only';
@@ -55,6 +56,19 @@ export const COUNTY: Record<string, string> = {
   Edgefield: 'Edgefield', Johnston: 'Edgefield', Trenton: 'Edgefield', Lexington: 'Lexington', Cayce: 'Lexington', 'West Columbia': 'Lexington',
   Gilbert: 'Lexington', Irmo: 'Lexington', 'Batesburg-Leesville': 'Lexington', Columbia: 'Richland', Orangeburg: 'Orangeburg',
   Charleston: 'Charleston', Greenville: 'Greenville',
+};
+/** Assignment 004-E: towns that cross a county line. County-limited services cover only the part named here; we confirm the property's county at booking (city or ZIP is not enough). */
+export const SPLIT_COUNTY: Record<string, string> = {
+  'North Augusta': 'the Aiken County part of North Augusta (part of the city is in Edgefield County)',
+  Irmo: 'the Lexington County part of Irmo (part of the town is in Richland County)',
+  Cayce: 'the Lexington County part of Cayce (part of the city is in Richland County)',
+  'Batesburg-Leesville': 'the Lexington County part of Batesburg-Leesville (part of the town is in Saluda County)',
+};
+export const splitCountyNote = (place: string | undefined): string | undefined => {
+  if (!place) return undefined;
+  const key = place.replace(/,\s*(SC|South Carolina)$/i, '').replace(/-/g, ' ').toLowerCase();
+  const hit = Object.keys(SPLIT_COUNTY).find((t) => t.replace(/-/g, ' ').toLowerCase() === key);
+  return hit ? SPLIT_COUNTY[hit] : undefined;
 };
 /** True when a town page is in Aiken County or Lexington County (bat and armadillo removal are offered there only). */
 export const inBatCounty = (town: string | undefined) => !!town && (BAT_COUNTIES as readonly string[]).includes(COUNTY[town] ?? '');
@@ -68,7 +82,7 @@ export const SC_TIER_TOWNS = new Set(['/pest-control-charleston-sc/', '/pest-con
 export const SERVICE_TIER: Record<string, Tier> = {
   '/bed-bug-control/': 'nationwide', '/rodent-control/': 'nationwide', '/repairs/': 'nationwide', '/nationwide-k9-rodent-detection/': 'nationwide',
   '/rat-mouse-control/': 'nationwide', '/farm-rodent-control/': 'nationwide', '/rodent-smoke-testing/': 'nationwide', '/tournament-week-rental-bed-bug-inspection/': 'nationwide',
-  '/falconry-bird-abatement/': 'nationwide', '/offshore-oil-rig-bed-bug-inspections/': 'nationwide', '/bird-exclusion/': 'sc', '/mole-control/': 'sc', '/wildlife-removal/': 'counties', '/fly-control/': 'local',
+  '/falconry-bird-abatement/': 'nationwide', '/offshore-oil-rig-bed-bug-inspections/': 'nationwide', '/bird-exclusion/': 'sc', '/mole-control/': 'counties', '/wildlife-removal/': 'counties', '/fly-control/': 'local',
   '/bat-removal/': 'counties',
   '/bed-bug-treatment/': 'sc', '/goose-control/': 'sc', '/hoa-golf-course-goose-management/': 'sc',
   '/pest-control/': 'local', '/home-pest-plan/': 'local', '/cockroach-control/': 'local', '/spider-control/': 'local', '/mosquito-control/': 'local', '/fire-ant-control/': 'local',

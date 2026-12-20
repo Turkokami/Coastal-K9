@@ -52,7 +52,7 @@ Territories build on each other; they are not separate or mutually exclusive. Ev
 | Bed bug treatment | No | Yes | Yes |
 | K9 goose management | No | Yes | Yes |
 | Bird exclusion | No | Yes | Yes |
-| Mole control | No | Yes | Yes |
+| Mole control (Kim, 20 Dec 2026: Aiken County and Lexington County, SC only; supersedes SC-wide) | No | No (Aiken County and Lexington County only) | Only the parts of the local area in Aiken County and Lexington County |
 | Humane armadillo trapping, removal and exclusion (own crew; /wildlife-removal/ URL). SUPERSEDED 20 Dec 2026 by Assignment 004-D: Aiken County and Lexington County only, same as bats | No | No (Aiken County and Lexington County only) | Only the parts of the local area in Aiken County and Lexington County |
 | General pest control (incl. ant, cockroach, spider, mosquito and fly control) | No | No | Yes |
 | Bite and pest monitoring (as an advertised service) | Never | Never | Never |
@@ -64,6 +64,7 @@ Territories build on each other; they are not separate or mutually exclusive. Ev
 - Boundary basis (Rev 3-B.5): straight-line distance from Windsor town centre; every town page except Charleston (~104 mi) and Greenville (~107 mi) is inside 50 miles (Irmo ~46, Columbia ~45, Orangeburg ~38). Kim confirmed 13 Dec 2026 (21:12 UTC): Orangeburg and Irmo are in the local area. The ~60-mile same-week wording never widens the general pest area.
 - Final 3-B.5 (Kim, 13 Dec 2026, 20:29 UTC): do not restrict conventional rodent work to local markets. Service names: "Plumbing Smoke Testing" (URL /rodent-smoke-testing/ kept) and "K9 Bed Bug Inspections for Vacation Rentals, Sporting and Special Events" (URL /tournament-week-rental-bed-bug-inspection/ kept). Services not in this matrix (moles, birds, flies, wildlife inspection/exclusion, bite monitoring, falconry partner) keep their current wording until Kim assigns a territory.
 - Final owner decisions (Kim, 13 Dec 2026, 20:49 UTC): falconry nationwide (partner delivers), bird exclusion and moles SC-wide, flies local. Bite and pest monitoring and general wildlife removal/exclusion are removed as advertised services; retain rodent exclusion, rodent repairs and bird exclusion. Bats were part of wildlife exclusion and were not advertised 13–17 Dec. SUPERSEDED for bats only by Assignment 004-A (Kim, 17 Dec 2026): bat removal and exclusion in Aiken County and Lexington County only, by our own team; no other wildlife reinstated. All eight bat articles stay and link /bat-removal/.
+- Kim, 20 Dec 2026: mole control is Aiken County and Lexington County only (replaces SC-wide). Residential plans are named "Four Season Home Protection Plan" and "Four Season Home Advantage Protection Plan" (replaces "Four Seasons Home Plan"; URL /home-pest-plan/ kept).
 - Statewide pages name Charleston, Greenville, Myrtle Beach, Hilton Head Island, Columbia, Lexington, Aiken, North Augusta, Graniteville, Wagener and Williston as examples; the services cover all of South Carolina.
 - Structured data: name places only. Never publish coordinates, a map point or a GeoCircle centre for the business (privacy, Rev 3-B.5).
 - South Carolina pages must not leave out nationwide services because they are "national". Local pages must not leave out specialty services because they are "pest control" pages.
@@ -89,3 +90,10 @@ Territories build on each other; they are not separate or mutually exclusive. Ev
 - Bed bug wording: an inspection documents the findings within the accessible areas inspected at the time of service. Never say a dog "clears" or "confirms a room is clear", and never imply guaranteed absence, permanent clearance, who brought them in, future prevention or legal protection.
 - Plumbing smoke testing: the follow-up smoke test after repairs is included in the original service price. We do not do plumbing repairs (the customer's licensed plumber does).
 - Bats: no permit or licence claim either way (SCDNR publishes recommendations for wildlife control operators; no state permit requirement confirmed). Kim to confirm with SCDNR before any claim.
+
+## Assignment 004-E (20 Dec 2026)
+- Plan names (Kim, 20 Dec 2026): "Four Season Home Protection Plan" and "Four Season Home Advantage Protection Plan". Do not invent Advantage benefits or prices beyond what Kim approved.
+- County-limited services (bat, armadillo, mole: Aiken County and Lexington County only) cover only the in-county part of towns that cross a county line (North Augusta, Irmo, Cayce, Batesburg-Leesville; see SPLIT_COUNTY in lib/territory.ts). Confirm the property's county at booking.
+- Report wording: say "no indication at the time of inspection", never "clear room" or "bed bug-free".
+- Plumbing smoke testing: no "non-toxic", "odorless" or "clears quickly" claims; the follow-up test is included; the customer's own qualified plumber does repairs; not every leak is rodent-sized.
+- Falconry: unchanged, pending Kim's decision.
