@@ -213,7 +213,7 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/k9-bed-bug-detection-columbia-sc/': 'K9 Bed Bug Detection & Inspection in Columbia, SC',
   '/k9-rodent-detection-lexington-sc/': 'Rat & Mouse Removal in Lexington, SC',
   '/k9-bed-bug-detection-lexington-sc/': 'K9 Bed Bug Detection & Inspection in Lexington, SC',
-  '/k9-rodent-detection-north-augusta-sc/': 'Rat & Mouse Removal in North Augusta, SC',
+  '/k9-rodent-detection-north-augusta-sc/': 'K9 Rodent Detection & Rat and Mouse Removal in North Augusta, SC', // Assignment 004-D (Kim, 20 Dec 2026)
   '/k9-bed-bug-detection-north-augusta-sc/': 'K9 Bed Bug Detection & Inspection in North Augusta, SC',
   '/pest-control-graniteville-sc/': 'Pest Control & Rodent Removal in Graniteville, SC',
   '/pest-library/eastern-mole/': 'Eastern Mole: Signs, Look-Alikes & Control',

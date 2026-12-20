@@ -5,7 +5,7 @@ export const SITE = {
   shortName: 'Coastal K9 and Pest Solutions',
   // Legal entity exactly as printed on SC license B0004241. The public brand name stays `name`.
   legalName: 'Coastal K9 & Pest Solutions LLC',
-  // Former name (rebrand). Shown in the footer, the About page and /ucpaws/, and as schema alternateName.
+  // Former name (rebrand). Assignment 004-D (Kim, 20 Dec 2026): mentioned only as "UCPaWS has rebranded to Coastal K9 and Pest Solutions" (About page and /ucpaws/). Not in the footer or schema.
   formerName: 'UCPaWS',
   alternateNames: ['UCPaWS'],
   renamePath: '/ucpaws/',
@@ -34,6 +34,7 @@ export const SITE = {
   readReviewsUrl: 'https://g.page/r/CRcfoVO_d_WOEBE',
   leaveReviewUrl: 'https://g.page/r/CRcfoVO_d_WOEBE/review',
   // BBB profile is still under the former name (Kim, 4 Dec 2026). A+, accredited since 3/14/2022.
+  // NOT SHOWN anywhere (Assignment 004-D, 20 Dec 2026): restore the proof-strip line and schema sameAs only after BBB lists Coastal K9 and Pest Solutions and the profile is checked for accuracy and privacy.
   bbb: { url: 'https://www.bbb.org/us/sc/windsor/profile/education/urban-canine-pest-and-wildlife-solutions-0743-112922', listedAs: 'UCPaWS' },
   founder: {
     name: 'Kimberly Camera',
@@ -141,7 +142,7 @@ export const NAV: NavItem[] = [
       { label: 'Fire Ant Control', href: '/fire-ant-control/' },
       { label: 'Fly Control', href: '/fly-control/' },
       { label: 'Mole Specialist', href: '/mole-control/' },
-      { label: 'Armadillo Removal & Exclusion', href: '/wildlife-removal/' },
+      { label: 'Armadillo Removal (Aiken & Lexington Co.)', href: '/wildlife-removal/' },
       { label: 'Bat Removal (Aiken & Lexington Co.)', href: '/bat-removal/' },
       { label: 'All Services', href: '/services/' },
     ],

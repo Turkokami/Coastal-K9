@@ -6,9 +6,7 @@ export default function ProofStrip() {
     <div className="proofstrip">
       <ul className="wrap proofstrip-in" tabIndex={0} aria-label="Why Coastal K9 and Pest Solutions">
         {items.map((t) => <li key={t}>{t}</li>)}
-        <li>
-          <a href={SITE.bbb.url} target="_blank" rel="noopener">BBB A+ accredited</a> (listed as {SITE.bbb.listedAs})
-        </li>
+        {/* Assignment 004-D (Kim, 20 Dec 2026): BBB line removed until the profile is corrected to Coastal K9 and Pest Solutions and re-verified (SITE.bbb). */}
       </ul>
     </div>
   );
