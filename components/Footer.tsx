@@ -43,7 +43,7 @@ export default function Footer() {
       </div>
       <div className="wrap foot-legal">
         <span>© {year} {SITE.name}. All rights reserved.</span>
-        <span>General pest control within about 50 miles of Windsor. Bed bug treatment, K9 goose management and bird exclusion across South Carolina. Bat and armadillo removal and exclusion, and mole control, in Aiken and Lexington counties only. K9 bed bug inspections, all rodent services and falconry bird abatement (partner) nationwide.</span>
+        <span>General pest control within about 50 miles of Windsor. Bed bug treatment, K9 goose management and bird exclusion across South Carolina. Bat and armadillo removal and exclusion, and mole control, in Aiken and Lexington counties only. K9 bed bug inspections and all rodent services nationwide.</span>
       </div>
     </footer>
   );

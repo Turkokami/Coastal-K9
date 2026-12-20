@@ -96,4 +96,4 @@ Territories build on each other; they are not separate or mutually exclusive. Ev
 - County-limited services (bat, armadillo, mole: Aiken County and Lexington County only) cover only the in-county part of towns that cross a county line (North Augusta, Irmo, Cayce, Batesburg-Leesville; see SPLIT_COUNTY in lib/territory.ts). Confirm the property's county at booking.
 - Report wording: say "no indication at the time of inspection", never "clear room" or "bed bug-free".
 - Plumbing smoke testing: no "non-toxic", "odorless" or "clears quickly" claims; the follow-up test is included; the customer's own qualified plumber does repairs; not every leak is rodent-sized.
-- Falconry: unchanged, pending Kim's decision.
+- Falconry REMOVED (Kim, 20 Dec 2026: "Take falconry out"). Not offered at all, not even through a partner. /falconry-bird-abatement/ redirects to /bird-exclusion/. Kim's own falconry background may still be mentioned in her biography. Supersedes the falconry rows above.
