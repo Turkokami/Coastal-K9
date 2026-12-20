@@ -50,7 +50,7 @@ export const SITE = {
     { name: 'Facebook', url: 'https://www.facebook.com/Ck9ps' },
     { name: 'Instagram', url: 'https://www.instagram.com/coastalk9ps/' },
     // Kim's new Nextdoor business page (8 Dec 2026). The old 'Urban Canine...' Nextdoor page is being reported closed.
-    { name: 'Nextdoor', url: 'https://nextdoor.com/page/coastal-k9-and-pest-solutions-windsor-sc' },
+    { name: 'Nextdoor', url: 'https://nextdoor.com/pages/coastal-k9-and-pest-solutions-windsor-sc/' },
     { name: 'LinkedIn', url: 'https://www.linkedin.com/in/kimberly-camera-7bb49b259/' },
   ],
   credentials: [
@@ -129,13 +129,12 @@ export const NAV: NavItem[] = [
     label: 'Birds & Geese', href: '/goose-control/', children: [
       { label: 'Canada Goose Management', href: '/goose-control/' },
       { label: 'Bird Control & Exclusion', href: '/bird-exclusion/' },
-      { label: 'Falconry (Partner Service)', href: '/falconry-bird-abatement/' },
     ],
   },
   {
     label: 'Pest Control', href: '/pest-control/', children: [
       { label: 'Integrated Pest Management', href: '/pest-control/' },
-      { label: 'Four Seasons Home Plan', href: '/home-pest-plan/' },
+      { label: 'Four Season Home Protection Plans', href: '/home-pest-plan/' },
       { label: 'Spider Control', href: '/spider-control/' },
       { label: 'Cockroach Control', href: '/cockroach-control/' },
       { label: 'Mosquito Control (No Fogging)', href: '/mosquito-control/' },

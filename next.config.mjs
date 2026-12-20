@@ -14,10 +14,12 @@ const nextConfig = {
       { source: '/wp-sitemap-:rest(.+).xml', destination: '/sitemap.xml', permanent: true },
       { source: '/pest-library/eastern-subterranean-termite/', destination: '/pest-library/', permanent: true },
       // Wildlife: inspection & exclusion by Coastal K9 and Pest Solutions, trapping through a qualified partner
-      // (Assignment 002, Kim 11 Dec 2026). /wildlife-removal/ and /falconry-bird-abatement/ are live pages again.
+      // (Assignment 002, Kim 11 Dec 2026). /wildlife-removal/ is a live page again (falconry removed 20 Dec 2026, see below).
       // Old species addresses: armadillo goes to the armadillo page (/wildlife-removal/); the rest are retired (see below).
       // Kim, final 3-B.5 (13 Dec 2026): general wildlife removal/exclusion and bite & pest monitoring are no longer offered.
       // /bite-and-pest-monitoring/ redirects (GSC: 0 queries). /wildlife-removal/ is now the armadillo page (Kim, 20:56 UTC).
+      // Kim, 20 Dec 2026 (Assignment 004-E): falconry is no longer offered, even through a partner
+      { source: '/falconry-bird-abatement/', destination: '/bird-exclusion/', permanent: true },
       { source: '/bite-and-pest-monitoring/', destination: '/bed-bug-control/', permanent: true },
       { source: '/armadillo-removal/', destination: '/wildlife-removal/', permanent: true },
       // Kim, final 3-B.5 (13 Dec 2026, sec. 4): no relevant replacement exists for opossum, raccoon, squirrel, snake, beaver,

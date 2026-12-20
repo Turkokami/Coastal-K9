@@ -217,7 +217,7 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/k9-bed-bug-detection-north-augusta-sc/': 'K9 Bed Bug Detection & Inspection in North Augusta, SC',
   '/pest-control-graniteville-sc/': 'Pest Control & Rodent Removal in Graniteville, SC',
   '/pest-library/eastern-mole/': 'Eastern Mole: Signs, Look-Alikes & Control',
-  '/mole-control/': 'Mole Control & Removal in Aiken, SC',
+  '/mole-control/': 'Mole Control in Aiken & Lexington Counties, SC',
   '/restaurant-food-service-pest-control/': 'Restaurant Pest Control, Aiken & N. Augusta',
   // Kim, 18 Dec 2026: stop this page competing with the Aiken town page for "pest control aiken sc".
   '/pest-control/': 'Home Pest Control: Ants, Roaches, Spiders & Wasps',
@@ -253,9 +253,12 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/k9-detection-video-library/': 'K9 Detection Videos: Bed Bug & Rodent Dogs at Work',
   '/media-and-press/': 'Media & Press: Kim Camera Interviews & Coverage',
 };
+/** Titles Kim approved word for word (Assignment 004-D, 20 Dec 2026): never trimmed. */
+const EXACT_TITLES = new Set(['/k9-rodent-detection-north-augusta-sc/']);
 /** Title tag: page title + short brand when it fits in ~65 chars; otherwise trimmed at a natural break. */
 export function seoTitle(p: Page): string {
   let t = (TITLE_OVERRIDES[p.path] || p.title).replace(/\s*\|\s*Coastal K9.*$/i, '').trim();
+  if (EXACT_TITLES.has(p.path)) return t; // owner-approved wording used as written, even past 60 characters
   if (t.length + BRAND.length <= 60) return t + BRAND;
   if (t.length <= 60) return t;
   const cut = t.slice(0, 60);
