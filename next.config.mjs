@@ -34,6 +34,9 @@ const nextConfig = {
       { source: '/masters-rental-bed-bug-inspection/', destination: '/tournament-week-rental-bed-bug-inspection/', permanent: true },
       // Gregg Park folded into Graniteville (Kim, 11 Dec 2026)
       { source: '/pest-control-gregg-park-aiken-sc/', destination: '/pest-control-graniteville-sc/', permanent: true },
+      // Assignment 004-F: old addresses ChatGPT's audit found returning 404 (never pages in this build). Same rules as above: Gregg Park -> Graniteville; termite -> library index (no termite services).
+      { source: '/gregg-park-aiken-sc/', destination: '/pest-control-graniteville-sc/', permanent: true },
+      { source: '/pest-library/:slug(termite|termites)/', destination: '/pest-library/', permanent: true },
       { source: '/nationwide-rodent-mitigation/', destination: '/nationwide-k9-rodent-detection/', permanent: true },
       { source: '/bed-bugs-hotels-multifamily-playbook/', destination: '/hotels-hospitality-pest-control/', permanent: true },
       { source: '/profile/kim-camera/', destination: '/about/', permanent: true },
