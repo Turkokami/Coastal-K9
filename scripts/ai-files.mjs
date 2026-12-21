@@ -450,17 +450,19 @@ function businessFacts(pages) {
 
   // Services: from the business offer catalog, makesOffer, and every Service node on the site.
   const services = new Map();
-  const addSvc = (s) => {
+  const addSvc = (s, where = '') => {
     s = resolve(s);
     if (!s || typeof s !== 'object') return;
     const item = resolve(s.itemOffered) || s;
     const nm = nameOf(item);
     if (!nm || /^https?:/.test(nm)) return;
     const url = item.url || s.url || '';
-    const desc = clean(item.description || s.description || '');
+    // Keep the territory of a nested offer catalog (e.g. "Aiken County and Lexington County, SC only") so AI readers
+    // never see a county-limited or South Carolina-only service as available everywhere (Assignment 004-D).
+    const desc = clean(item.description || s.description || '') || (where ? clean(where) : '');
     if (!services.has(nm)) services.set(nm, { url, desc });
   };
-  const walkCatalog = (c) => { c = resolve(c); if (!c) return; for (const el of asArr(c.itemListElement)) { const e = resolve(el); if (e && (e.itemListElement)) walkCatalog(e); else addSvc(e?.item ? e.item : e); } };
+  const walkCatalog = (c, where = '') => { c = resolve(c); if (!c) return; for (const el of asArr(c.itemListElement)) { const e = resolve(el); if (e && (e.itemListElement)) walkCatalog(e, nameOf(e) || where); else addSvc(e?.item ? e.item : e, where); } };
   walkCatalog(biz.hasOfferCatalog);
   asArr(biz.makesOffer).forEach(addSvc);
   for (const n of byId.values()) if (typesOf(n).some((t) => t === 'Service')) addSvc(n);
