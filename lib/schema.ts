@@ -1,6 +1,6 @@
 import { SITE } from './site';
 import { MEDIA, Page, plain, PAGES } from './content';
-import { offerCatalog, SERVICE_TIER, COUNTY, countyAreas } from './territory';
+import { offerCatalog, SERVICE_TIER, COUNTY, countyAreas, moleAreas } from './territory';
 
 const U = (p: string) => SITE.url + p;
 export const LB_ID = U('/#localbusiness');
@@ -27,7 +27,7 @@ export function coreNodes() {
       '@type': ['LocalBusiness', 'ProfessionalService'], '@id': LB_ID, name: SITE.name, url: U('/'),
       logo: { '@type': 'ImageObject', url: U(SITE.logo) }, image: U('/brand/og-default.jpg'),
       slogan: SITE.tagline,
-      description: 'Family-owned and woman-owned K9 detection and pest solutions company in Windsor, SC, with certified detection dogs — general pest control within about 50 miles of Windsor (Aiken, North Augusta, Graniteville, Columbia and Lexington), bed bug treatment, K9 goose management and bird exclusion across South Carolina, bat and armadillo removal and exclusion and mole control in Aiken County and Lexington County only, plus K9 bed bug inspections and all rodent services (K9 rodent detection and abatement, rat and mouse control, farm and agricultural rodent control, rodent exclusion and repairs, and plumbing smoke testing) nationwide.',
+      description: 'Family-owned and woman-owned K9 detection and pest solutions company in Windsor, SC, with certified detection dogs — general pest control within about 50 miles of Windsor (Aiken, North Augusta, Graniteville, Columbia and Lexington), bed bug treatment, K9 goose management and bird exclusion across South Carolina, bat and armadillo removal and exclusion in Aiken County and Lexington County only, mole control in Aiken County, Lexington County and North Augusta only, plus K9 bed bug inspections and all rodent services (K9 rodent detection and abatement, rat and mouse control, farm and agricultural rodent control, rodent exclusion and repairs, and plumbing smoke testing) nationwide.',
       telephone: '+1-' + SITE.phone, email: SITE.email, priceRange: '$$',
       address: { '@type': 'PostalAddress', addressLocality: SITE.address.city, addressRegion: SITE.address.region, postalCode: SITE.address.zip, addressCountry: SITE.address.country },
       openingHoursSpecification: SITE.hours.filter((h) => h.days.length).map((h) => ({ '@type': 'OpeningHoursSpecification', dayOfWeek: h.days, opens: h.opens, closes: h.closes })),
@@ -103,6 +103,7 @@ function areaServed(p: Page) {
   if (SERVICE_TIER[p.path] === 'nationwide') return { '@type': 'Country', name: 'United States' };
   if (SERVICE_TIER[p.path] === 'sc') return { '@type': 'State', name: 'South Carolina' };
   // Assignment 004-A: bat removal and exclusion, Aiken County and Lexington County only
+  if (p.path === '/mole-control/') return moleAreas(); // 004-G: plus all of North Augusta
   if (SERVICE_TIER[p.path] === 'counties') return countyAreas();
   if (p.area === 'United States') return { '@type': 'Country', name: 'United States' };
   if (p.area === 'South Carolina') return { '@type': 'State', name: 'South Carolina' };

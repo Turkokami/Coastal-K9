@@ -26,6 +26,8 @@ export const SITE = {
     { label: 'Saturday', value: '10:00 AM – 3:00 PM', days: ['Saturday'], opens: '10:00', closes: '15:00' },
     { label: 'Sunday', value: '1:00 PM – 5:00 PM', days: ['Sunday'], opens: '13:00', closes: '17:00' },
   ],
+  // Emergency line answered until midnight, NOT 24 hours (Kim, 24 Dec 2026; replaces the 004-G "24-hour" wording). Never say 24-hour or imply immediate dispatch.
+  hotline: 'Emergency calls answered until midnight: 803-226-3155. Call for availability and scheduling. Routine service is booked during business hours.',
   hoursShort: 'Mon–Fri 8–7, Sat 10–3, Sun 1–5',
   // Count left off (listings audit, Dec 2026): the linked Google listing shows 9 reviews; 18 more sit on the closed UCPaWS listing until Google merges them.
   rating: { value: '5.0' },
@@ -140,7 +142,7 @@ export const NAV: NavItem[] = [
       { label: 'Mosquito Control (No Fogging)', href: '/mosquito-control/' },
       { label: 'Fire Ant Control', href: '/fire-ant-control/' },
       { label: 'Fly Control', href: '/fly-control/' },
-      { label: 'Mole Specialist', href: '/mole-control/' },
+      { label: 'Mole Specialist (Aiken & Lexington Co., N. Augusta)', href: '/mole-control/' },
       { label: 'Armadillo Removal (Aiken & Lexington Co.)', href: '/wildlife-removal/' },
       { label: 'Bat Removal (Aiken & Lexington Co.)', href: '/bat-removal/' },
       { label: 'All Services', href: '/services/' },
