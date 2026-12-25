@@ -195,7 +195,7 @@ export default async function Route({ params }: { params: Promise<{ slug: string
             ? <div key={i} dangerouslySetInnerHTML={{ __html: s }} />
             : s === 'founder' ? <FounderCard key={i} />
             : s === 'reviews' ? <ReviewCards key={i} />
-            : s === 'request' ? <section key={i} className="hero-card k-bottom-form" aria-label="Request an inspection"><InspectionForm compact anchor heading="Request an inspection" /></section>
+            : s === 'request' ? <section key={i} id="inspection" className="hero-card k-bottom-form" style={{ scrollMarginTop: 50 }} aria-label="Request an inspection"><InspectionForm compact heading="Request an inspection" /></section>
             : null)
             : <><div dangerouslySetInnerHTML={{ __html: body }} />{listing}</>}
           {own ? <Byline modified={p.modified} label="Reviewed by" /> : null}
