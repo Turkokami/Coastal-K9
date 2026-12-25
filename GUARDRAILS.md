@@ -97,3 +97,10 @@ Territories build on each other; they are not separate or mutually exclusive. Ev
 - Report wording: say "no indication at the time of inspection", never "clear room" or "bed bug-free".
 - Plumbing smoke testing: no "non-toxic", "odorless" or "clears quickly" claims; the follow-up test is included; the customer's own qualified plumber does repairs; not every leak is rodent-sized.
 - Falconry REMOVED (Kim, 20 Dec 2026: "Take falconry out"). Not offered at all, not even through a partner. /falconry-bird-abatement/ redirects to /bird-exclusion/. Kim's own falconry background may still be mentioned in her biography. Supersedes the falconry rows above.
+
+## Assignment 004-F (21 Dec 2026)
+- Columbia (mostly Richland County) does not list mole control; its At a glance names all three county-limited services and says we confirm the property's county at booking.
+- Menu and homepage labels for mole control carry "(Aiken & Lexington Co.)", like bats and armadillos. Plan add-ons and fire-ant cross-links say mole control is Aiken County and Lexington County only.
+- Plan page: the yearly bat and rodent inspection is part of both plans wherever the plan is offered; it documents signs of activity. Bat removal and exclusion stays a separate service, Aiken County and Lexington County only. Prices unchanged (Kim's 19 Dec membership doc).
+- Location page wording: findings are written as "no indication at the time of inspection", never "clear".
+- /gregg-park-aiken-sc/ 308 to /pest-control-graniteville-sc/; /pest-library/termite/ and /termites/ 308 to /pest-library/.
