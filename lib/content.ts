@@ -16,6 +16,8 @@ export type Page = {
   toc: { id: string; text: string }[]; citations: { name: string; url: string }[]; images: string[];
   date: string; modified: string; excerpt: string; words: number; noindex: boolean;
   citySvc?: { service: string; city: string };
+  /** The body sets the order of every section on the page: founder, reviews and request-form blocks go where `<!--block:name-->` sits (Aiken page, Kim, 25 Dec 2026). */
+  ownBlocks?: boolean;
   /** Delivered by a partner, not by Coastal K9 and Pest Solutions: no Service node naming us as provider. */
   partner?: boolean;
   /** Service area for the Service schema when it is wider than the CSRA/Midlands default: 'South Carolina' or 'United States' (nationwide K9 detection) (Revision 3-B). */
@@ -298,7 +300,6 @@ export const CROSS_LINKS: Record<string, string> = {
   '/about/': 'UCPaWS has rebranded to Coastal K9 and Pest Solutions. <a href="/ucpaws/">Read about the name change</a>.', // Kim, 17-18 Dec 2026: UCPaWS only as "rebranded to"
   '/bed-bug-control/': 'Not sure what to look for? Read <a href="/signs-of-bed-bugs-in-your-south-carolina-home-and-what-to-do-next/">signs of bed bugs in your South Carolina home</a>. We also serve <a href="/pest-control-greenville-sc/">Greenville</a> and <a href="/pest-control-charleston-sc/">Charleston</a>.',
   '/bed-bug-treatment/': 'Bed bug treatment is also available in <a href="/pest-control-greenville-sc/">Greenville</a> and <a href="/pest-control-charleston-sc/">Charleston</a>. Wondering if it is bed bugs? See <a href="/signs-of-bed-bugs-in-your-south-carolina-home-and-what-to-do-next/">the signs to look for</a>.',
-  '/pest-control-aiken-south-carolina/': 'Near campus? See <a href="/pest-control-usc-aiken-sc/">pest control around USC Aiken</a>.',
   '/pest-control-lexington-sc/': 'Also serving nearby <a href="/pest-control-gilbert-sc/">Gilbert, SC</a>.',
   '/norway-rat-burrow-mitigation/': 'This is our field guide to Norway rat burrows for homes and local properties. Running a food plant, farm or multi-site operation? See our <a href="/nationwide-k9-rodent-detection/norway-rat-burrow-mitigation/">commercial Norway rat burrow mitigation program</a>.',
   '/nationwide-k9-rodent-detection/norway-rat-burrow-mitigation/': 'This page covers our commercial and nationwide burrow program. For a plain-language guide to spotting and dealing with Norway rat burrows around a home, read our <a href="/norway-rat-burrow-mitigation/">Norway rat burrow field guide</a>.',

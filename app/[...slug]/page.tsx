@@ -8,7 +8,7 @@ import { pageGraph } from '@/lib/schema';
 import Hero from '@/components/Hero';
 import BannerVideo from '@/components/BannerVideo';
 import JsonLd from '@/components/JsonLd';
-import CtaBand from '@/components/CtaBand';
+import CtaBand, { ReviewCards } from '@/components/CtaBand';
 import Byline from '@/components/Byline';
 import Related, { CardGrid } from '@/components/Related';
 import InspectionForm from '@/components/InspectionForm';
@@ -93,6 +93,8 @@ export default async function Route({ params }: { params: Promise<{ slug: string
   }
   if (p.kind === 'hub-pests') raw = raw.split('<h2')[0];
   const body = renderBody(raw);
+  // Pages that set their own section order (p.ownBlocks): text and shared blocks alternate.
+  const own = p.ownBlocks ? body.split(/<!--block:(\w+)-->/) : null;
   const rel = related(p);
   const showToc = p.toc.length >= 4 && LONGFORM.has(p.kind) && !p.body.includes('k-toc');
 
@@ -186,15 +188,22 @@ export default async function Route({ params }: { params: Promise<{ slug: string
       {p.bannerAfterHero ? banner : null}
       <div className={`wrap page${wide ? ' single' : ''}`}>
         <article className="content">
-          {LONGFORM.has(p.kind) || p.kind === 'pest' ? <Byline modified={p.modified} label="Reviewed by" /> : null}
+          {!own && (LONGFORM.has(p.kind) || p.kind === 'pest') ? <Byline modified={p.modified} label="Reviewed by" /> : null}
           {localCall(p) ? <p className="local-call" dangerouslySetInnerHTML={{ __html: localCall(p)! }} /> : null}
           {CROSS_LINKS[p.path] ? <p className="k-xref" dangerouslySetInnerHTML={{ __html: CROSS_LINKS[p.path] }} /> : null}
-          {p.kind === 'hub-blog' ? <>{listing}<div dangerouslySetInnerHTML={{ __html: body }} /></> : <><div dangerouslySetInnerHTML={{ __html: body }} />{listing}</>}
+          {p.kind === 'hub-blog' ? <>{listing}<div dangerouslySetInnerHTML={{ __html: body }} /></> : own ? own.map((s, i) => i % 2 === 0
+            ? <div key={i} dangerouslySetInnerHTML={{ __html: s }} />
+            : s === 'founder' ? <FounderCard key={i} />
+            : s === 'reviews' ? <ReviewCards key={i} />
+            : s === 'request' ? <section key={i} className="hero-card k-bottom-form" aria-label="Request an inspection"><InspectionForm compact anchor heading="Request an inspection" /></section>
+            : null)
+            : <><div dangerouslySetInnerHTML={{ __html: body }} />{listing}</>}
+          {own ? <Byline modified={p.modified} label="Reviewed by" /> : null}
           {/* Revision 3-B.4: cumulative service territories (Kim, 13 Dec 2026). */}
           {coverageLine(p.path) ? <p className="k-area k-coverage-line">{coverageLine(p.path)}</p> : null}
-          {coverageTier(p) ? <ServiceCoverage tier={coverageTier(p)!} place={placeName(p)} bats={batTown(p)} /> : null}
+          {coverageTier(p) && !own ? <ServiceCoverage tier={coverageTier(p)!} place={placeName(p)} bats={batTown(p)} /> : null}
           {['commercial', 'nationwide'].includes(p.kind) ? <p className="k-docs">Professional licensing, insurance documentation and applicable K9 certifications are available upon request.</p> : null}
-          {['service', 'city-service', 'commercial', 'city', 'neighborhood', 'nationwide'].includes(p.kind) ? <FounderCard /> : null}
+          {['service', 'city-service', 'commercial', 'city', 'neighborhood', 'nationwide'].includes(p.kind) && !own ? <FounderCard /> : null}
           {SERVICE_PESTS[p.path] ? (
             <section aria-labelledby="pests-h" className="k-intro" style={{ marginTop: 32 }}>
               <h2 id="pests-h" style={{ marginTop: 0 }}>Pests this service covers</h2>
@@ -246,7 +255,7 @@ export default async function Route({ params }: { params: Promise<{ slug: string
         </div></section>
       ) : null}
       {rel.length && !wide && !(/bed.?bug/i.test(p.path) && p.body.includes('id="related-services"')) ? <Related title={RELATED_TITLE[p.kind] || 'Related'} pages={rel} /> : null}
-      <CtaBand />
+      {own ? null : <CtaBand />}
       <JsonLd data={pageGraph(p, crumbs)} />
     </>
   );
