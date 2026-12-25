@@ -104,3 +104,10 @@ Territories build on each other; they are not separate or mutually exclusive. Ev
 - Plan page: the yearly bat and rodent inspection is part of both plans wherever the plan is offered; it documents signs of activity. Bat removal and exclusion stays a separate service, Aiken County and Lexington County only. Prices unchanged (Kim's 19 Dec membership doc).
 - Location page wording: findings are written as "no indication at the time of inspection", never "clear".
 - /gregg-park-aiken-sc/ 308 to /pest-control-graniteville-sc/; /pest-library/termite/ and /termites/ 308 to /pest-library/.
+
+## Assignments 004-G and 004-H (Kim, 21 and 24 Dec 2026) — supersede earlier rows where they conflict
+- Mole control: Aiken County, Lexington County and ALL of North Augusta, SC (including the Edgefield County part). Never statewide. Bats and armadillos still stop at the two county lines.
+- Wildlife trapping: not offered at all, not even through a partner. Armadillo work is described as removal and exclusion only. Rat and mouse trapping is rodent work and stays.
+- 24-hour emergency hotline approved: `SITE.hotline`. Never imply immediate dispatch or 24-hour routine service.
+- Coverage: same-week K9 inspections and rodent service within about 60 miles; general pest control within about 50 miles. The 60-mile wording never widens general pest control.
+- Plumbing smoke testing: the follow-up test after repairs is always described as included in the original price.
