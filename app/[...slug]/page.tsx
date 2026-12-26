@@ -111,6 +111,7 @@ export default async function Route({ params }: { params: Promise<{ slug: string
               <a href={SITE.phoneHref}>{SITE.phone}</a> · <a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
             <p>{SITE.hours.map((h) => `${h.label}: ${h.value}`).join(' · ')}</p>
             <p>Browse our services in <Link href="/pest-control-aiken-south-carolina/">Aiken</Link> and <Link href="/pest-control-lexington-sc/">Lexington</Link>.</p>
+            <p>{SITE.hotline}</p>
             <p>South Carolina Pest Control Business License No. {SITE.license.number}, held by {SITE.legalName} and issued by {SITE.license.issuer}. <a href={SITE.license.issuerUrl} target="_blank" rel="noopener">Verify licensing</a></p>
             <iframe loading="lazy" title="Map: Coastal K9 and Pest Solutions, Windsor SC" src="https://www.google.com/maps?q=Windsor,+SC+29856&output=embed" style={{ width: '100%', minHeight: 360, border: 0, borderRadius: 14 }} />
           </article>
