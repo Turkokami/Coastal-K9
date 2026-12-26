@@ -252,7 +252,7 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/pest-control-aiken-south-carolina/': 'Pest Control & Exterminator in Aiken, SC', // Kim, 18 Dec 2026: lead with the search phrase
   '/pest-control-north-augusta-sc/': 'Pest Control & Exterminator in North Augusta, SC',
   '/pest-control-edgefield-sc/': 'Pest Control & Exterminator in Edgefield, SC', // Deep dive 19 Dec 2026: shown at position 6-7 for "pest control near me" with no clicks
-  '/mosquito-control/': 'Mosquito & Tick Control in Aiken, SC, No Fogging',
+  '/mosquito-control/': 'Mosquito & Tick Control in Aiken, SC, Botanical Fogging',
   '/farm-rodent-control/': 'Rodent Control for Chicken Coops & Barns, Aiken SC',
   // Keystone audit (Dec 2026): titles under 30 characters
   '/k9-detection-video-library/': 'K9 Detection Videos: Bed Bug & Rodent Dogs at Work',
