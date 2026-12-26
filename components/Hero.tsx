@@ -15,7 +15,7 @@ export default function Hero({ p, crumbs, aside = 'auto' }: { p: Page; crumbs: {
     .filter((c) => c.label.length < 40)
     .map((c) => (c.href.startsWith('tel:') ? { ...c, href: 'tel' } : c))
     .filter((c) => (seen.has(c.href) ? false : (seen.add(c.href), true)))
-    .slice(0, 2);
+    .slice(0, p.ownBlocks ? 3 : 2);
   const hasCall = ctas.some((c) => c.href === 'tel');
   return (
     <section className="hero">
@@ -31,6 +31,7 @@ export default function Hero({ p, crumbs, aside = 'auto' }: { p: Page; crumbs: {
             {hasCall ? null : <a className="btn btn-primary btn-lg" href={SITE.phoneHref}>Call {SITE.phone}</a>}
             {ctas.map((c, i) => c.href === 'tel'
               ? <a key={i} className="btn btn-primary btn-lg" href={SITE.phoneHref}>Call {SITE.phone}</a>
+              : c.href.startsWith('sms:') ? <a key={i} className="btn btn-teal btn-lg" href={SITE.smsHref}>{c.label}</a>
               : <Link key={i} className="btn btn-outline-light btn-lg" href={c.href.startsWith('/contact') ? '/contact/#inspection' : c.href}>{c.label}</Link>)}
             {ctas.every((c) => c.href === 'tel') ? <Link className="btn btn-outline-light btn-lg" href="/contact/#inspection">Request an Inspection</Link> : null}
           </div>
