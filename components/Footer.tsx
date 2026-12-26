@@ -18,6 +18,7 @@ export default function Footer() {
           <dl className="hours">
             {SITE.hours.map((h) => (<div key={h.label}><dt>{h.label}</dt><dd>{h.value}</dd></div>))}
           </dl>
+          <p className="foot-tag">{SITE.hotline}</p>
           <ul className="social">
             {SITE.social.map((s) => (<li key={s.name}><a href={s.url} rel="noopener me" target="_blank">{s.name}</a></li>))}
           </ul>
@@ -43,7 +44,7 @@ export default function Footer() {
       </div>
       <div className="wrap foot-legal">
         <span>© {year} {SITE.name}. All rights reserved.</span>
-        <span>General pest control within about 50 miles of Windsor. Bed bug treatment, K9 goose management and bird exclusion across South Carolina. Bat and armadillo removal and exclusion, and mole control, in Aiken and Lexington counties only. K9 bed bug inspections and all rodent services nationwide.</span>
+        <span>General pest control within about 50 miles of Windsor. Bed bug treatment, K9 goose management and bird exclusion across South Carolina. Bat and armadillo removal and exclusion in Aiken and Lexington counties only. Mole control in Aiken and Lexington counties and North Augusta only. K9 bed bug inspections and all rodent services nationwide.</span>
       </div>
     </footer>
   );

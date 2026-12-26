@@ -44,8 +44,10 @@ export const LOCAL: Svc[] = [
 export const COUNTY_SERVICES: Svc[] = [
   { label: 'Bat removal and exclusion', href: '/bat-removal/' },
   { label: 'Armadillo removal and exclusion', href: '/wildlife-removal/' },
-  { label: 'Mole control', href: '/mole-control/' }, // Kim, 20 Dec 2026: Aiken and Lexington counties only
 ];
+/** Assignments 004-G and 004-H (Kim, 21 and 24 Dec 2026): Aiken County, Lexington County and ALL of North Augusta, SC, including the Edgefield County part. */
+export const MOLE_SERVICES: Svc[] = [{ label: 'Mole control', href: '/mole-control/' }];
+export const MOLE_AREA_TEXT = 'Aiken County, Lexington County and North Augusta, South Carolina only';
 export const BAT_COUNTIES = ['Aiken', 'Lexington'] as const;
 export const COUNTY_AREA_TEXT = 'Aiken County and Lexington County, South Carolina only';
 
@@ -100,6 +102,9 @@ export const LOCAL_TOWNS = SITE.areaServed.filter((c) => c !== 'Charleston' && c
 /** Aiken County and Lexington County as schema.org places (Assignment 004-A). */
 export const countyAreas = () => BAT_COUNTIES.map((c) => ({ '@type': 'AdministrativeArea', name: `${c} County, SC`, containedInPlace: { '@type': 'State', name: 'South Carolina' } }));
 
+/** Mole control area: the two counties plus the whole city of North Augusta (004-G). */
+export const moleAreas = () => [...countyAreas(), { '@type': 'City', name: 'North Augusta, SC' }];
+
 export function offerCatalog() {
   const cat = (name: string, area: object, list: Svc[]) => ({
     '@type': 'OfferCatalog', name, areaServed: area,
@@ -112,6 +117,7 @@ export function offerCatalog() {
       cat('South Carolina services (in addition to all nationwide services)', { '@type': 'State', name: 'South Carolina' }, SOUTH_CAROLINA),
       cat('Local services within about 50 miles of Windsor, SC (in addition to all nationwide and South Carolina services)', LOCAL_TOWNS.map((c) => ({ '@type': 'City', name: `${c}, SC` })), LOCAL),
       cat('Aiken County and Lexington County, SC only', countyAreas(), COUNTY_SERVICES),
+      cat('Aiken County, Lexington County and North Augusta, SC only', moleAreas(), MOLE_SERVICES),
     ],
   };
 }
