@@ -149,6 +149,9 @@ export const PEST_GROUPS: { label: string; slugs: string[] }[] = [
 
 // Hand-picked related pages where the automatic pick doesn't fit (fix-first review, Dec 2026).
 const RELATED_PICKS: Record<string, string[]> = {
+  // Assignment 005: the two county hubs show nearby towns, not the first cities in the alphabet
+  '/pest-control-aiken-south-carolina/': ['/pest-control-graniteville-sc/', '/pest-control-warrenville-sc/', '/pest-control-new-ellenton-sc/', '/pest-control-windsor-sc/', '/pest-control-beech-island-sc/', '/pest-control-north-augusta-sc/'],
+  '/pest-control-lexington-sc/': ['/pest-control-west-columbia-sc/', '/pest-control-cayce-sc/', '/pest-control-irmo-sc/', '/pest-control-gilbert-sc/', '/pest-control-batesburg-leesville-sc/', '/columbia-sc-pest-control/'],
   // Assignment 004-A: the bat page links the related exclusion services and the two most practical bat articles
   '/bat-removal/': ['/wildlife-removal/', '/rodent-control/', '/bird-exclusion/', '/repairs/', '/why-is-aiken-county-suddenly-full-of-bats/', '/bat-nest-boxes-why-bats-matter/'],
   '/tournament-week-rental-bed-bug-inspection/': ['/bed-bug-control/', '/bed-bug-treatment/', '/hotels-hospitality-pest-control/', '/k9-bed-bug-detection-aiken-sc/', '/k9-bed-bug-detection-north-augusta-sc/'],
@@ -299,8 +302,10 @@ export const SERVICE_PESTS: Record<string, string[]> = {
 export const CROSS_LINKS: Record<string, string> = {
   '/about/': 'UCPaWS has rebranded to Coastal K9 and Pest Solutions. <a href="/ucpaws/">Read about the name change</a>.', // Kim, 17-18 Dec 2026: UCPaWS only as "rebranded to"
   '/bed-bug-control/': 'Not sure what to look for? Read <a href="/signs-of-bed-bugs-in-your-south-carolina-home-and-what-to-do-next/">signs of bed bugs in your South Carolina home</a>. We also serve <a href="/pest-control-greenville-sc/">Greenville</a> and <a href="/pest-control-charleston-sc/">Charleston</a>.',
-  '/bed-bug-treatment/': 'Bed bug treatment is also available in <a href="/pest-control-greenville-sc/">Greenville</a> and <a href="/pest-control-charleston-sc/">Charleston</a>. Wondering if it is bed bugs? See <a href="/signs-of-bed-bugs-in-your-south-carolina-home-and-what-to-do-next/">the signs to look for</a>.',
-  '/rodent-control/': 'In or near Aiken? See everything we offer for <a href="/pest-control-aiken-south-carolina/">pest control in Aiken, SC</a>.', // Assignment 005: this page already shows in Google for Aiken rodent searches
+  '/bed-bug-treatment/': 'For every pest we treat locally, see <a href="/pest-control-aiken-south-carolina/">Aiken</a> or <a href="/pest-control-lexington-sc/">Lexington</a>. Bed bug treatment is also available in <a href="/pest-control-greenville-sc/">Greenville</a> and <a href="/pest-control-charleston-sc/">Charleston</a>. Wondering if it is bed bugs? See <a href="/signs-of-bed-bugs-in-your-south-carolina-home-and-what-to-do-next/">the signs to look for</a>.',
+  '/rodent-control/': 'In or near Aiken? See everything we offer for <a href="/pest-control-aiken-south-carolina/">pest control in Aiken, SC</a>. We also serve <a href="/pest-control-lexington-sc/">Lexington, SC</a> and nearby towns.', // Assignment 005: this page already shows in Google for Aiken rodent searches
+  '/repairs/': 'We do this work in your area: see <a href="/pest-control-aiken-south-carolina/">Aiken pest control and rodent exclusion</a>, or <a href="/pest-control-lexington-sc/">Lexington pest control</a>.',
+  '/commercial-pest-control/': 'Local business? See our <a href="/pest-control-aiken-south-carolina/">Aiken</a> and <a href="/pest-control-lexington-sc/">Lexington</a> pest control pages.',
   '/pest-control-lexington-sc/': 'Also serving nearby <a href="/pest-control-gilbert-sc/">Gilbert, SC</a>.',
   '/norway-rat-burrow-mitigation/': 'This is our field guide to Norway rat burrows for homes and local properties. Running a food plant, farm or multi-site operation? See our <a href="/nationwide-k9-rodent-detection/norway-rat-burrow-mitigation/">commercial Norway rat burrow mitigation program</a>.',
   '/nationwide-k9-rodent-detection/norway-rat-burrow-mitigation/': 'This page covers our commercial and nationwide burrow program. For a plain-language guide to spotting and dealing with Norway rat burrows around a home, read our <a href="/norway-rat-burrow-mitigation/">Norway rat burrow field guide</a>.',
