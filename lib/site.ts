@@ -35,9 +35,9 @@ export const SITE = {
   // Google reviews: Kim's Coastal K9 and Pest Solutions Google Maps listing (Nov 26 2026). leaveReviewUrl = Kim's Google Business Profile "Ask for reviews" link (sent Nov 29 2026).
   readReviewsUrl: 'https://g.page/r/CRcfoVO_d_WOEBE',
   leaveReviewUrl: 'https://g.page/r/CRcfoVO_d_WOEBE/review',
-  // BBB profile is still under the former name (Kim, 4 Dec 2026). A+, accredited since 3/14/2022.
-  // NOT SHOWN anywhere (Assignment 004-D, 20 Dec 2026): restore the proof-strip line and schema sameAs only after BBB lists Coastal K9 and Pest Solutions and the profile is checked for accuracy and privacy.
-  bbb: { url: 'https://www.bbb.org/us/sc/windsor/profile/education/urban-canine-pest-and-wildlife-solutions-0743-112922', listedAs: 'UCPaWS' },
+  // BBB lists the business as "Coastal K9 & Pest Solutions", Pest Control Services, accredited, A+ (Kim's screenshot, 30 Dec 2026). Accredited since 3/14/2022.
+  // The address of the profile still carries the former name; BBB sets it. Shown in the proof strip and schema sameAs.
+  bbb: { url: 'https://www.bbb.org/us/sc/windsor/profile/education/urban-canine-pest-and-wildlife-solutions-0743-112922' },
   founder: {
     name: 'Kimberly Camera',
     jobTitle: 'Founder & Operations Field Director',

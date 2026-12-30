@@ -39,7 +39,7 @@ export function coreNodes() {
       hasCredential: { '@type': 'EducationalOccupationalCredential', credentialCategory: 'license', name: SITE.license.name, identifier: SITE.license.number, validIn: { '@type': 'AdministrativeArea', name: 'South Carolina' }, recognizedBy: { '@type': 'GovernmentOrganization', name: SITE.license.issuer, url: SITE.license.issuerUrl } },
       // the business's own profiles plus its Google Maps listing; Kim's personal LinkedIn stays on the founder node
       hasMap: SITE.readReviewsUrl,
-      sameAs: [...SITE.social.filter((s) => s.name !== 'LinkedIn').map((s) => s.url), SITE.readReviewsUrl], // BBB profile left out until it is corrected and re-verified (Assignment 004-D)
+      sameAs: [...SITE.social.filter((s) => s.name !== 'LinkedIn').map((s) => s.url), SITE.readReviewsUrl, SITE.bbb.url],
       knowsAbout: ['Canine scent detection', 'Bed bug detection', 'Rodent detection', 'Mole control', 'Norway rat burrow mitigation', 'Integrated pest management', 'Canada goose management', 'Bird exclusion', 'Rodent exclusion', 'Bat exclusion'],
       // Revision 3-B.4: cumulative service territories (Kim, 13 Dec 2026) — nationwide, plus South Carolina, plus the ~50-mile local area
       hasOfferCatalog: offerCatalog(),
