@@ -111,3 +111,9 @@ Territories build on each other; they are not separate or mutually exclusive. Ev
 - Emergency line: `SITE.hotline`. Calls are answered until midnight, NOT 24 hours a day (Kim, 24 Dec 2026; replaces the 004-G "24-hour hotline" approval). Never say 24-hour hotline or imply immediate dispatch.
 - Coverage: same-week K9 inspections and rodent service within about 60 miles; general pest control within about 50 miles. The 60-mile wording never widens general pest control.
 - Plumbing smoke testing: the follow-up test after repairs is always described as included in the original price.
+
+## Farm & Barn Annual Protection Plan (Kim, 30 Dec 2026)
+- Name: "Farm & Barn Annual Protection Plan" (Kim: "Farm and barn let's call it"; not "Farm & Homestead"). Shown on /pest-control-aiken-south-carolina/ only, inside the general pest control local area.
+- No prices, station counts or acreage on the site; the plan is quoted after an on-site inspection.
+- Included: quarterly general pest control with free callbacks for covered pests, fire ants within 6 feet of the home, walkways and driveway, exterior web brushing on home and barn, rodent monitoring (non-toxic bait and a trap), monthly rodent deterrent fogging, fly bait stations.
+- Never list snakes or other nuisance wildlife with it. Never call the deterrent fogging "safe" or "harmless".
