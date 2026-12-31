@@ -1,20 +1,20 @@
 import Link from 'next/link';
-import { NATIONWIDE, SOUTH_CAROLINA, LOCAL, LOCAL_AREA_TEXT, SERVICE_TIER, SC_TIER_TOWNS, SC_PLACES, COUNTY_SERVICES, COUNTY_AREA_TEXT, MOLE_SERVICES, MOLE_AREA_TEXT, splitCountyNote } from '@/lib/territory';
+import { NATIONWIDE, SOUTH_CAROLINA, LOCAL, LOCAL_AREA_TEXT, SERVICE_TIER, SC_TIER_TOWNS, SC_PLACES, COUNTY_SERVICES, COUNTY_AREA_TEXT, MOLE_SERVICES, MOLE_AREA_TEXT, GOOSE_SERVICES, GOOSE_AREA_TEXT, splitCountyNote } from '@/lib/territory';
 
 const Chips = ({ list }: { list: { label: string; href: string }[] }) => (
   <ul className="chips">{list.map((s) => <li key={s.label}><Link href={s.href}>{s.label}</Link></li>)}</ul>
 );
 
 /** Revision 3-B.4: cumulative service territories (Kim, 13 Dec 2026). Shown on town, neighborhood, town-service, commercial and nationwide pages. */
-export function ServiceCoverage({ place, tier, bats = false }: { place?: string; tier: 'local' | 'sc' | 'all'; bats?: boolean }) {
+export function ServiceCoverage({ place, tier, bats = false, geese = false }: { place?: string; tier: 'local' | 'sc' | 'all'; bats?: boolean; geese?: boolean }) {
   const where = place ? `in ${place}` : '';
   return (
     <section aria-labelledby="coverage-h" className="k-intro k-coverage" style={{ marginTop: 32 }}>
       <h2 id="coverage-h" style={{ marginTop: 0 }}>{place ? `Services available ${where}` : 'Where we offer each service'}</h2>
-      {tier === 'all' ? <p>Our service areas build on each other: South Carolina gets every nationwide service, and our local area adds general pest control. The exceptions are bat and armadillo removal and exclusion, which we offer in Aiken County and Lexington County only, and mole control, which we offer in Aiken County, Lexington County and North Augusta only.</p> : null}
+      {tier === 'all' ? <p>Our service areas build on each other: South Carolina gets every nationwide service, and our local area adds general pest control. The exceptions are bat and armadillo removal and exclusion, which we offer in Aiken County and Lexington County only; mole control, which we offer in Aiken County, Lexington County and North Augusta only; and goose management, which we offer in Aiken County, Lexington County, Richland County and North Augusta only.</p> : null}
       <h3>K9 bed bug inspections and all rodent services{tier === 'all' ? ' (nationwide)' : ''}</h3>
       <Chips list={NATIONWIDE} />
-      <h3>Bed bug treatment, goose and bird services{tier === 'all' ? ' (anywhere in South Carolina)' : ''}</h3>
+      <h3>Bed bug treatment and bird exclusion{tier === 'all' ? ' (anywhere in South Carolina)' : ''}</h3>
       <Chips list={SOUTH_CAROLINA} />
       {tier === 'sc' ? (
         <p>General pest control, including ants, cockroaches, spiders, mosquitoes and flies, is offered {LOCAL_AREA_TEXT}.</p>
@@ -25,6 +25,13 @@ export function ServiceCoverage({ place, tier, bats = false }: { place?: string;
           {tier === 'all' ? <p>Local means {LOCAL_AREA_TEXT}.</p> : null}
         </>
       )}
+      {/* Kim, 30 Dec 2026: goose management is Aiken, Lexington and Richland counties plus North Augusta only */}
+      {tier === 'all' || geese ? (
+        <>
+          <h3>K9 goose management{tier === 'all' ? ` (${GOOSE_AREA_TEXT})` : ''}</h3>
+          <Chips list={GOOSE_SERVICES} />
+        </>
+      ) : null}
       {/* Assignment 004-A/004-D: bat and armadillo removal are Aiken County and Lexington County only, so it shows on the all-areas view and on town pages in those counties */}
       {tier === 'all' || bats ? (
         <>
@@ -47,10 +54,11 @@ export function coverageLine(path: string): string | null {
   if (t === 'nationwide') return `Where we offer this: nationwide, including all of South Carolina (${SC_PLACES} and everywhere in between).`;
   if (t === 'sc') return `Where we offer this: anywhere in South Carolina, including ${SC_PLACES}. Our K9 bed bug inspections and all of our rodent services are also available nationwide.`;
   if (t === 'counties') {
-    const what = path === '/wildlife-removal/' ? 'armadillo removal or exclusion' : path === '/mole-control/' ? 'mole control' : 'bat removal or exclusion';
-    return `Where we offer this: ${path === '/mole-control/' ? MOLE_AREA_TEXT : COUNTY_AREA_TEXT}. We do not offer ${what} in other counties, statewide or out of state.`;
+    const goose = path.includes('goose');
+    const what = goose ? 'goose management' : path === '/wildlife-removal/' ? 'armadillo removal or exclusion' : path === '/mole-control/' ? 'mole control' : 'bat removal or exclusion';
+    return `Where we offer this: ${goose ? GOOSE_AREA_TEXT : path === '/mole-control/' ? MOLE_AREA_TEXT : COUNTY_AREA_TEXT}. We do not offer ${what} in other counties, statewide or out of state.`;
   }
-  if (t === 'local') return `Where we offer this: ${LOCAL_AREA_TEXT}. Customers here also get our South Carolina services (bed bug treatment, K9 goose management and bird exclusion) and our nationwide services (K9 bed bug inspections and all rodent services).`;
+  if (t === 'local') return `Where we offer this: ${LOCAL_AREA_TEXT}. Customers here also get our South Carolina services (bed bug treatment and bird exclusion) and our nationwide services (K9 bed bug inspections and all rodent services).`;
   return null;
 }
 

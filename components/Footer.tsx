@@ -44,7 +44,7 @@ export default function Footer() {
       </div>
       <div className="wrap foot-legal">
         <span>© {year} {SITE.name}. All rights reserved.</span>
-        <span>General pest control within about 50 miles of Windsor. Bed bug treatment, K9 goose management and bird exclusion across South Carolina. Bat and armadillo removal and exclusion in Aiken and Lexington counties only. Mole control in Aiken and Lexington counties and North Augusta only. K9 bed bug inspections and all rodent services nationwide.</span>
+        <span>General pest control within about 50 miles of Windsor. Bed bug treatment and bird exclusion across South Carolina. K9 goose management in Aiken, Lexington and Richland counties and North Augusta only. Bat and armadillo removal and exclusion in Aiken and Lexington counties only. Mole control in Aiken and Lexington counties and North Augusta only. K9 bed bug inspections and all rodent services nationwide.</span>
       </div>
     </footer>
   );

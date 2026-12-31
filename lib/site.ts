@@ -129,7 +129,7 @@ export const NAV: NavItem[] = [
   },
   {
     label: 'Birds & Geese', href: '/goose-control/', children: [
-      { label: 'Canada Goose Management', href: '/goose-control/' },
+      { label: 'Goose Management (Aiken, Lexington, Richland Co. & N. Augusta)', href: '/goose-control/' },
       { label: 'Bird Control & Exclusion', href: '/bird-exclusion/' },
     ],
   },

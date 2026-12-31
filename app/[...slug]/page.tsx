@@ -13,7 +13,7 @@ import Byline from '@/components/Byline';
 import Related, { CardGrid } from '@/components/Related';
 import InspectionForm from '@/components/InspectionForm';
 import { ServiceCoverage, coverageLine, coverageTier } from '@/components/ServiceCoverage';
-import { inBatCounty } from '@/lib/territory';
+import { inBatCounty, inGooseArea } from '@/lib/territory';
 
 export const dynamicParams = false;
 
@@ -203,7 +203,7 @@ export default async function Route({ params }: { params: Promise<{ slug: string
           {own ? <Byline modified={p.modified} label="Reviewed by" /> : null}
           {/* Revision 3-B.4: cumulative service territories (Kim, 13 Dec 2026). */}
           {coverageLine(p.path) ? <p className="k-area k-coverage-line">{coverageLine(p.path)}</p> : null}
-          {coverageTier(p) && !own ? <ServiceCoverage tier={coverageTier(p)!} place={placeName(p)} bats={batTown(p)} /> : null}
+          {coverageTier(p) && !own ? <ServiceCoverage tier={coverageTier(p)!} place={placeName(p)} bats={batTown(p)} geese={p.kind === 'neighborhood' || inGooseArea(placeName(p)?.replace(/,\s*(SC|South Carolina)$/i, ''))} /> : null}
           {['commercial', 'nationwide'].includes(p.kind) ? <p className="k-docs">Professional licensing, insurance documentation and applicable K9 certifications are available upon request.</p> : null}
           {['service', 'city-service', 'commercial', 'city', 'neighborhood', 'nationwide'].includes(p.kind) && !own ? <FounderCard /> : null}
           {SERVICE_PESTS[p.path] ? (

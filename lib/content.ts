@@ -228,8 +228,8 @@ const TITLE_OVERRIDES: Record<string, string> = {
   '/pest-control/': 'Home Pest Control: Ants, Roaches, Spiders & Wasps',
   '/rat-mouse-control/': 'Rats in the Attic or Mice in the Walls? Aiken SC',
   '/bird-exclusion/': 'Bird Control & Exclusion, Aiken SC',
-  '/goose-control/': 'Canada Goose Control in South Carolina', // Revision 3-B: statewide goose policy
-  '/hoa-golf-course-goose-management/': 'Goose Management for HOAs & Golf Courses in SC',
+  '/goose-control/': 'Goose Control: Aiken, Lexington & Richland Co., SC', // Kim, 30 Dec 2026: three counties plus North Augusta
+  '/hoa-golf-course-goose-management/': 'HOA & Golf Course Goose Control, Aiken & Columbia',
   '/repairs/': 'Rodent Exclusion & Repairs, Nationwide and SC',
   '/coastal-k9-blog/': 'K9 Detection & Pest Control Blog',
   '/norway-rat-burrow-mitigation/': 'Norway Rat Burrows: Signs, Behavior & Prevention',
