@@ -29,7 +29,6 @@ export const NATIONWIDE: Svc[] = [
 ];
 export const SOUTH_CAROLINA: Svc[] = [
   { label: 'Bed bug treatment', href: '/bed-bug-treatment/' },
-  { label: 'K9 goose management', href: '/goose-control/' },
   { label: 'Bird exclusion', href: '/bird-exclusion/' },
 ];
 export const LOCAL: Svc[] = [
@@ -48,6 +47,10 @@ export const COUNTY_SERVICES: Svc[] = [
 /** Assignments 004-G and 004-H (Kim, 21 and 24 Dec 2026): Aiken County, Lexington County and ALL of North Augusta, SC, including the Edgefield County part. */
 export const MOLE_SERVICES: Svc[] = [{ label: 'Mole control', href: '/mole-control/' }];
 export const MOLE_AREA_TEXT = 'Aiken County, Lexington County and North Augusta, South Carolina only';
+/** Kim, 30 Dec 2026: goose management is Aiken, Lexington and Richland counties plus ALL of North Augusta, SC (replaces SC-wide). */
+export const GOOSE_SERVICES: Svc[] = [{ label: 'K9 goose management', href: '/goose-control/' }];
+export const GOOSE_COUNTIES = ['Aiken', 'Lexington', 'Richland'] as const;
+export const GOOSE_AREA_TEXT = 'Aiken County, Lexington County, Richland County and North Augusta, South Carolina only';
 export const BAT_COUNTIES = ['Aiken', 'Lexington'] as const;
 export const COUNTY_AREA_TEXT = 'Aiken County and Lexington County, South Carolina only';
 
@@ -75,6 +78,9 @@ export const splitCountyNote = (place: string | undefined): string | undefined =
 /** True when a town page is in Aiken County or Lexington County (bat and armadillo removal are offered there only). */
 export const inBatCounty = (town: string | undefined) => !!town && (BAT_COUNTIES as readonly string[]).includes(COUNTY[town] ?? '');
 
+/** True when a town page is in the goose management area (Kim, 30 Dec 2026). */
+export const inGooseArea = (town: string | undefined) => !!town && (GOOSE_COUNTIES as readonly string[]).includes(COUNTY[town] ?? '');
+
 export const LOCAL_AREA_TEXT = 'within about 50 miles of our Windsor base, including Aiken, North Augusta, Graniteville, Columbia and Lexington';
 
 /** Town pages outside the local area (South Carolina tier). Every other SC town page on the site is inside the local area. */
@@ -86,7 +92,7 @@ export const SERVICE_TIER: Record<string, Tier> = {
   '/rat-mouse-control/': 'nationwide', '/farm-rodent-control/': 'nationwide', '/rodent-smoke-testing/': 'nationwide', '/tournament-week-rental-bed-bug-inspection/': 'nationwide',
   '/offshore-oil-rig-bed-bug-inspections/': 'nationwide', '/bird-exclusion/': 'sc', '/mole-control/': 'counties', '/wildlife-removal/': 'counties', '/fly-control/': 'local',
   '/bat-removal/': 'counties',
-  '/bed-bug-treatment/': 'sc', '/goose-control/': 'sc', '/hoa-golf-course-goose-management/': 'sc',
+  '/bed-bug-treatment/': 'sc', '/goose-control/': 'counties', '/hoa-golf-course-goose-management/': 'counties',
   '/pest-control/': 'local', '/home-pest-plan/': 'local', '/cockroach-control/': 'local', '/spider-control/': 'local', '/mosquito-control/': 'local', '/fire-ant-control/': 'local',
 };
 
@@ -105,6 +111,9 @@ export const countyAreas = () => BAT_COUNTIES.map((c) => ({ '@type': 'Administra
 /** Mole control area: the two counties plus the whole city of North Augusta (004-G). */
 export const moleAreas = () => [...countyAreas(), { '@type': 'City', name: 'North Augusta, SC' }];
 
+/** Goose management area: the three counties plus the whole city of North Augusta (Kim, 30 Dec 2026). */
+export const gooseAreas = () => [...GOOSE_COUNTIES.map((c) => ({ '@type': 'AdministrativeArea', name: `${c} County, SC`, containedInPlace: { '@type': 'State', name: 'South Carolina' } })), { '@type': 'City', name: 'North Augusta, SC' }];
+
 export function offerCatalog() {
   const cat = (name: string, area: object, list: Svc[]) => ({
     '@type': 'OfferCatalog', name, areaServed: area,
@@ -118,6 +127,7 @@ export function offerCatalog() {
       cat('Local services within about 50 miles of Windsor, SC (in addition to all nationwide and South Carolina services)', LOCAL_TOWNS.map((c) => ({ '@type': 'City', name: `${c}, SC` })), LOCAL),
       cat('Aiken County and Lexington County, SC only', countyAreas(), COUNTY_SERVICES),
       cat('Aiken County, Lexington County and North Augusta, SC only', moleAreas(), MOLE_SERVICES),
+      cat('Aiken County, Lexington County, Richland County and North Augusta, SC only', gooseAreas(), GOOSE_SERVICES),
     ],
   };
 }

@@ -50,7 +50,7 @@ Territories build on each other; they are not separate or mutually exclusive. Ev
 | ALL rodent services (Kim, final 3-B.5, 13 Dec 2026): K9 rodent detection and abatement, conventional rodent control, rat and mouse control, farm and agricultural rodent control, rodent exclusion and repairs, plumbing smoke testing; residential, commercial and industrial | Yes | Yes | Yes |
 | Falconry bird abatement (through a qualified partner) | Yes | Yes | Yes |
 | Bed bug treatment | No | Yes | Yes |
-| K9 goose management | No | Yes | Yes |
+| K9 goose management (Kim, 30 Dec 2026: Aiken, Lexington and Richland counties and ALL of North Augusta, SC only; supersedes SC-wide everywhere in this file) | No | No (those counties and North Augusta only) | Only those counties and North Augusta |
 | Bird exclusion | No | Yes | Yes |
 | Mole control (Kim, 20 Dec 2026: Aiken County and Lexington County, SC only; supersedes SC-wide) | No | No (Aiken County and Lexington County only) | Only the parts of the local area in Aiken County and Lexington County |
 | Humane armadillo trapping, removal and exclusion (own crew; /wildlife-removal/ URL). SUPERSEDED 20 Dec 2026 by Assignment 004-D: Aiken County and Lexington County only, same as bats | No | No (Aiken County and Lexington County only) | Only the parts of the local area in Aiken County and Lexington County |
