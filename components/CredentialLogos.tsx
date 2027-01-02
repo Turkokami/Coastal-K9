@@ -5,7 +5,6 @@ import { SITE } from '@/lib/site';
 const certs = [
   { src: '/media/logos/cpda.webp', w: 360, h: 183, alt: 'Canine Pest Detection Association (CPDA)' },
   { src: '/media/logos/icrwda.webp', w: 240, h: 240, alt: 'International Casino & Resort Working Dog Association (ICRWDA)' },
-  { src: '/media/logos/scapp.webp', w: 265, h: 240, alt: 'South Carolina Certified Commercial Pesticide Applicator' },
 ];
 const members = [
   { src: '/media/logos/scpca.webp', w: 563, h: 200, alt: 'South Carolina Pest Control Association' },
@@ -37,6 +36,7 @@ export default function CredentialLogos({ onHome = false }: { onHome?: boolean }
           <h3>Certifications</h3>
           <ul className="logo-row">
             {certs.map((l) => <li key={l.src}><img src={l.src} alt={l.alt} width={l.w} height={l.h} loading="lazy" /></li>)}
+            <li><span className="logo-licensed"><img src="/media/logos/scpca.webp" alt="South Carolina Pest Control Association" width={563} height={200} loading="lazy" /><b>Fully licensed</b></span></li>
           </ul>
         </div>
         <div className="logo-group">

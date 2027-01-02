@@ -569,3 +569,7 @@ a.card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); color:
 .content .k-coverage ul.chips li { margin: 0; padding: 0; list-style: none; }
 .content .k-coverage ul.chips li::before { content: none; }
 .content .k-coverage h3 { font-size: 1rem; margin: 14px 0 8px; }
+.logo-licensed { display: flex; flex-direction: column; align-items: center; gap: 6px; max-width: 100%; }
+.logo-row .logo-licensed img { height: auto; max-width: 100%; max-height: 74px; }
+.logo-licensed b { font-family: var(--font-h); font-weight: 800; font-size: 1.05rem; line-height: 1.1; color: var(--navy-900); white-space: nowrap; }
+@media (max-width: 600px) { .logo-licensed { gap: 3px; } .logo-licensed b { font-size: .62rem; } }
